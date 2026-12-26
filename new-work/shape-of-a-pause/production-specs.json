@@ -1,0 +1,166 @@
+{
+  "project": {
+    "slug": "shape-of-a-pause",
+    "title": "The Shape of a Pause",
+    "short": "The Shape of a Pause",
+    "kind": "experiment",
+    "category": "experimental",
+    "deck": "A little order. A little chance. Enough room to breathe.",
+    "concept": "A generative print series in which a gap is the most deliberate part of the composition.",
+    "audience": "People exploring the boundary between a designed system and an unexpected result.",
+    "question": "How can a rule make room for surprise?",
+    "idea": "Repeated curved strokes gather around an empty interval. A seed changes the rhythm, density changes the field, and the pause stays protected.",
+    "decisions": [
+      "Define a clear generative rule instead of random decoration.",
+      "Keep the empty interval as a stable compositional constraint.",
+      "Use deterministic seeds so an output can be reproduced.",
+      "Export vector paths at poster proportions."
+    ],
+    "process": [
+      "Compared unbounded noise, a regular grid, and a field organized around an interval.",
+      "Selected the interval as the concept and limited the system to curved strokes.",
+      "Generated three compositions with recorded seeds and different densities.",
+      "Built Fold, Drift, and Interference fields with recorded seeds, density, gap, and tension; matched the browser generator and SVG exports to the native poster rule."
+    ],
+    "next": "Print the series together and compare rhythm and quiet at the intended viewing distance; select fewer marks if the gap loses priority.",
+    "palette": [
+      "#17252E",
+      "#CEDDDB",
+      "#592C58"
+    ],
+    "type": "Fraunces editorial display, Atkinson Hyperlegible Next poster headings, and DM Sans interface captions.",
+    "status": "Self-initiated generative graphic-design study. Creative direction and iterative review with AI-assisted artwork, code, and production.",
+    "outputs": [
+      "Three A3 generative posters",
+      "Recorded seed and rule definitions",
+      "Three-mode generator with curve tension",
+      "Vector SVG export"
+    ],
+    "demo": "Generative poster instrument",
+    "scope": "Deterministic local generation; all controls and downloads work without an external service.",
+    "visualDevelopment": "Fold, Drift, and Interference introduce different wave structures around a protected empty interval. Curvature and density create more complex fields, including a reversed dark composition; recorded settings reproduce each poster.",
+    "developmentContext": "Creative direction and iterative review with AI-assisted artwork, code, and production."
+  },
+  "artwork": [
+    {
+      "name": "system",
+      "svg": "new-work/shape-of-a-pause/artwork/system.svg",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "name": "concepts",
+      "svg": "new-work/shape-of-a-pause/artwork/concepts.svg",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "name": "poster-1",
+      "svg": "new-work/shape-of-a-pause/artwork/poster-1.svg",
+      "width": 600,
+      "height": 840
+    },
+    {
+      "name": "poster-2",
+      "svg": "new-work/shape-of-a-pause/artwork/poster-2.svg",
+      "width": 600,
+      "height": 840
+    },
+    {
+      "name": "poster-3",
+      "svg": "new-work/shape-of-a-pause/artwork/poster-3.svg",
+      "width": 600,
+      "height": 840
+    },
+    {
+      "name": "hero",
+      "svg": "new-work/shape-of-a-pause/artwork/hero.svg",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "name": "visual-development",
+      "svg": "new-work/shape-of-a-pause/artwork/visual-development.svg",
+      "width": 1200,
+      "height": 900
+    }
+  ],
+  "printFiles": [
+    {
+      "file": "new-work/shape-of-a-pause/production/poster-1.pdf",
+      "trimMm": [
+        297,
+        420
+      ],
+      "bleedMm": 3
+    },
+    {
+      "file": "new-work/shape-of-a-pause/production/poster-2.pdf",
+      "trimMm": [
+        297,
+        420
+      ],
+      "bleedMm": 3
+    },
+    {
+      "file": "new-work/shape-of-a-pause/production/poster-3.pdf",
+      "trimMm": [
+        297,
+        420
+      ],
+      "bleedMm": 3
+    }
+  ],
+  "productionState": "Exported vector masters and dimensioned proofs. Not physically manufactured or client approved.",
+  "presentation": {
+    "card": "Let the lines wander. Keep the gap.",
+    "storyTitle": "Give chance a place to stop.",
+    "lead": "The most deliberate part of these posters is the part without marks. Curved strokes gather, drift, and interfere around an empty interval. A seed changes their rhythm; the pause keeps the composition from becoming only a field of lines.",
+    "story": [
+      "Fold, Drift, and Interference use different wave structures. Density and curve tension change how tightly the strokes collect, including a reversed composition that turns the interval into a dark opening.",
+      "The system records its settings. The same seed, density, gap, mode, and tension reproduce the same paths in the browser and the native artwork."
+    ],
+    "role": "Generative composition rules, three recorded poster fields, a seeded local instrument, and matching vector exports.",
+    "heads": {
+      "approach": "Set the interval before releasing the lines.",
+      "gallery": "Fold, drift, interfere. Leave the center open.",
+      "system": "A repeatable field with a protected absence.",
+      "next": "Print the fields together and stand back.",
+      "process": "Designing the boundary of the unexpected.",
+      "production": "Record the seed. Keep the vector.",
+      "demo": "How much movement can a pause hold?"
+    },
+    "order": [
+      "brief",
+      "gallery",
+      "demo",
+      "process",
+      "system",
+      "production",
+      "next"
+    ],
+    "pdf": {
+      "angle": "The empty interval holds the field together.",
+      "summary": "Seeded curves move through Fold, Drift, and Interference while an empty central interval stays protected. Recorded settings make each field reproducible.",
+      "useTitle": "Let the field gather around an absence.",
+      "useCaption": "The Fold poster gives curved strokes a common interval to stop at. Their rhythm changes across the width while the unmarked center stays open.",
+      "actionTitle": "Change what surrounds it.",
+      "actionCopy": "Choose a wave structure and adjust seed, density, gap, and curve tension. Save a vector field whose settings can be repeated exactly.",
+      "productionNote": "Three A3 posters record their mode, seed, density, gap, and tension. Native artwork and browser generation share the same path rule. RGB vector proofs include 3 mm bleed; check how fine strokes reproduce on the chosen stock."
+    },
+    "figures": {
+      "visual-development": [
+        "Fold, Drift, Interference: three kinds of gathering.",
+        "Different wave structures and densities change the line fields around the same protected interval. The reversed third poster makes the pause read as a dark opening."
+      ],
+      "system": [
+        "The seed changes the rhythm, not the rule.",
+        "A bounded field supplies the repeatable structure. The central gap remains part of the composition rather than an accidental break."
+      ],
+      "concepts": [
+        "What does an interval change?",
+        "Unbounded strokes, regular repetition, and a protected gap compare three ways of organizing a generative field."
+      ]
+    }
+  }
+}

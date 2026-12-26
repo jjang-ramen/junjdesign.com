@@ -1,0 +1,258 @@
+{
+  "project": {
+    "slug": "loop-room",
+    "title": "Loop Room",
+    "short": "Loop Room",
+    "kind": "branding",
+    "category": "identity",
+    "deck": "Keep good things going.",
+    "concept": "A repair workshop identity built around the moment a broken line becomes useful again.",
+    "audience": "People with everyday objects they want to repair, and first-time workshop visitors.",
+    "question": "Can repair feel welcoming without hiding the practical work?",
+    "idea": "Two open-ended loops meet at a repair stitch. The gap is visible: a repair is something to be proud of, not something to disguise.",
+    "decisions": [
+      "Use a continuous rounded stroke and a contrasting repair stitch.",
+      "Keep the primary mark legible in a single ink and at small size.",
+      "Build tags around item, task, and next step instead of decorative copy.",
+      "Give the workshop tool a clear session choice and a repair plan that can be saved locally."
+    ],
+    "process": [
+      "Defined the nouns: loop, mend, join, bench, return. Excluded recycling arrows because the service is repair.",
+      "Drew three digital directions: joined loops, a stitched L, and a bench-shaped wordmark.",
+      "Selected the joined loops for its open silhouette; refined the gap and equalized apparent stroke weight.",
+      "Drew everyday repair objects and developed a three-poster campaign, stitched application layouts, and a working session planner."
+    ],
+    "next": "Check the 16 mm mark on a printed tag, then ask a first-time visitor to choose a session without an explanation.",
+    "palette": [
+      "#30233E",
+      "#D6ED57",
+      "#E2D6FA"
+    ],
+    "type": "Atkinson Hyperlegible Next for bold campaign type; DM Sans for practical labels and navigation.",
+    "status": "Self-initiated identity for a fictional repair workshop. Creative direction and iterative review with AI-assisted artwork, code, and production.",
+    "outputs": [
+      "Three monochrome concept studies",
+      "Primary, stacked, and one-color marks",
+      "Repair tag, 70 × 120 mm",
+      "Appointment card, 85 × 55 mm",
+      "Three A3 repair-campaign posters",
+      "Working session planner"
+    ],
+    "demo": "Session planner",
+    "scope": "An original fictional identity; session names and availability are demonstration content.",
+    "visualDevelopment": "The repair stitch grows into a graphic seam. Original line drawings of a jacket, chair, and umbrella give the identity a recognizable campaign voice across three posters and practical repair tags.",
+    "developmentContext": "Creative direction and iterative review with AI-assisted artwork, code, and production."
+  },
+  "artwork": [
+    {
+      "name": "concepts",
+      "svg": "new-work/loop-room/artwork/concepts.svg",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "name": "system",
+      "svg": "new-work/loop-room/artwork/system.svg",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "name": "repair-tag",
+      "svg": "new-work/loop-room/artwork/repair-tag.svg",
+      "width": 350,
+      "height": 600
+    },
+    {
+      "name": "appointment-card",
+      "svg": "new-work/loop-room/artwork/appointment-card.svg",
+      "width": 850,
+      "height": 550
+    },
+    {
+      "name": "workshop-poster",
+      "svg": "new-work/loop-room/artwork/workshop-poster.svg",
+      "width": 600,
+      "height": 840
+    },
+    {
+      "name": "logo-primary",
+      "svg": "new-work/loop-room/artwork/logo-primary.svg",
+      "width": 900,
+      "height": 210
+    },
+    {
+      "name": "logo-stacked",
+      "svg": "new-work/loop-room/artwork/logo-stacked.svg",
+      "width": 500,
+      "height": 430
+    },
+    {
+      "name": "symbol",
+      "svg": "new-work/loop-room/artwork/symbol.svg",
+      "width": 360,
+      "height": 230
+    },
+    {
+      "name": "symbol-reverse",
+      "svg": "new-work/loop-room/artwork/symbol-reverse.svg",
+      "width": 360,
+      "height": 230
+    },
+    {
+      "name": "usage-guide",
+      "svg": "new-work/loop-room/artwork/usage-guide.svg",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "name": "hero",
+      "svg": "new-work/loop-room/artwork/hero.svg",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "name": "campaign-1",
+      "svg": "new-work/loop-room/artwork/campaign-1.svg",
+      "width": 600,
+      "height": 840
+    },
+    {
+      "name": "campaign-2",
+      "svg": "new-work/loop-room/artwork/campaign-2.svg",
+      "width": 600,
+      "height": 840
+    },
+    {
+      "name": "campaign-3",
+      "svg": "new-work/loop-room/artwork/campaign-3.svg",
+      "width": 600,
+      "height": 840
+    },
+    {
+      "name": "visual-development",
+      "svg": "new-work/loop-room/artwork/visual-development.svg",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "name": "applications",
+      "svg": "new-work/loop-room/artwork/applications.svg",
+      "width": 1200,
+      "height": 900
+    }
+  ],
+  "printFiles": [
+    {
+      "file": "new-work/loop-room/production/repair-tag.pdf",
+      "trimMm": [
+        70,
+        120
+      ],
+      "bleedMm": 3
+    },
+    {
+      "file": "new-work/loop-room/production/appointment-card.pdf",
+      "trimMm": [
+        85,
+        55
+      ],
+      "bleedMm": 3
+    },
+    {
+      "file": "new-work/loop-room/production/workshop-poster.pdf",
+      "trimMm": [
+        297,
+        420
+      ],
+      "bleedMm": 3
+    },
+    {
+      "file": "new-work/loop-room/production/usage-guide.pdf",
+      "trimMm": [
+        297,
+        210
+      ],
+      "bleedMm": 3
+    },
+    {
+      "file": "new-work/loop-room/production/campaign-1.pdf",
+      "trimMm": [
+        297,
+        420
+      ],
+      "bleedMm": 3
+    },
+    {
+      "file": "new-work/loop-room/production/campaign-2.pdf",
+      "trimMm": [
+        297,
+        420
+      ],
+      "bleedMm": 3
+    },
+    {
+      "file": "new-work/loop-room/production/campaign-3.pdf",
+      "trimMm": [
+        297,
+        420
+      ],
+      "bleedMm": 3
+    }
+  ],
+  "productionState": "Exported vector masters and dimensioned proofs. Not physically manufactured or client approved.",
+  "presentation": {
+    "card": "Let the repair show.",
+    "storyTitle": "A good repair leaves a story.",
+    "lead": "The stitch in Loop Room’s mark is meant to be seen. This fictional repair workshop treats a mend as another chapter in an object’s life, from a torn jacket to a chair worth keeping.",
+    "story": [
+      "Two open loops meet at that visible join. Across the campaign, a stitched line connects plain-spoken invitations with original drawings of familiar objects.",
+      "The practical pieces get straight to the task: what the item is, what needs attention, and what happens next. The workshop planner turns that information into a note to bring along."
+    ],
+    "role": "Original workshop identity, object drawings, repair campaign, print templates, and a local session planner for a fictional service.",
+    "heads": {
+      "approach": "Start with the join, then follow the seam.",
+      "gallery": "Three objects with more life in them.",
+      "system": "A stitch you can recognize in one ink.",
+      "next": "A small tag and a first-time visitor.",
+      "process": "Drawing a repair into the identity.",
+      "production": "Tags for the object. Posters for the workshop.",
+      "demo": "What needs a little attention?"
+    },
+    "order": [
+      "brief",
+      "gallery",
+      "process",
+      "system",
+      "demo",
+      "production",
+      "next"
+    ],
+    "pdf": {
+      "angle": "The mend is part of the mark.",
+      "summary": "Joined loops and a visible stitch give a fictional repair workshop its signature. Everyday object drawings extend that idea into a welcoming campaign.",
+      "useTitle": "Useful objects deserve useful information.",
+      "useCaption": "The repair tag names the item, task, and next step. An appointment card and drawn object family keep the same workshop voice across smaller formats.",
+      "actionTitle": "Plan the repair.",
+      "actionCopy": "Choose a demonstration session, name your item, and save a repair plan. The tool prepares a local note without making a booking.",
+      "productionNote": "A 70 × 120 mm repair tag, 85 × 55 mm appointment card, and A3 campaign posters share the stitched-loop identity. The editable vectors and RGB proofs include 3 mm bleed; check the small mark on a paper tag."
+    },
+    "figures": {
+      "visual-development": [
+        "Keep it. Mend it. Make it yours.",
+        "A jacket, chair, and umbrella give the three-poster campaign something familiar to speak about. The repair stitch stays visible across lime, lilac, and dark ink."
+      ],
+      "applications": [
+        "At the workbench.",
+        "Tags and appointment information have clear fields for the practical details. The object drawings connect those small pieces to the larger campaign."
+      ],
+      "system": [
+        "The join stays visible.",
+        "The primary and reversed marks keep their open loops and repair stitch at reduced size."
+      ],
+      "concepts": [
+        "Loop, stitch, or bench?",
+        "Joined loops, a stitched initial, and a bench-shaped mark compare three possible signatures before the open-loop direction is selected."
+      ]
+    }
+  }
+}

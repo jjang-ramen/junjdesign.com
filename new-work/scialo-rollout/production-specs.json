@@ -1,0 +1,177 @@
+{
+  "project": {
+    "slug": "scialo-rollout",
+    "title": "Scialo Bros. — The Everyday Rollout",
+    "short": "Scialo Bros.",
+    "kind": "branding",
+    "category": "identity",
+    "deck": "A little piece of Federal Hill, from the counter to the kitchen.",
+    "concept": "Carry the approved pastry-fold identity into the small, useful moments of a neighborhood bakery.",
+    "audience": "Bakery visitors choosing something to share, and staff handing it over.",
+    "question": "How can the same identity feel warm on a bag and clear on a practical order card?",
+    "idea": "The Rolled Fold stays the signature. A fold-derived border frames a short message; calm cream fields leave the practical details easy to find.",
+    "decisions": [
+      "Preserve the exact approved Rolled Fold and outlined lockups.",
+      "Separate brand expression from the writable order information.",
+      "Use tomato and cream for appetite, oven green for quieter messages.",
+      "Make a useful physical family: gift note, order slip, sleeve, and return card."
+    ],
+    "process": [
+      "Recovered the selected vector masters, type settings, palette, and provenance from the existing branding project.",
+      "Mapped the handoff from choosing a pastry to giving a box, and identified information each touchpoint needs.",
+      "Compared a large signature, a repeated fold field, and a quiet information-first layout.",
+      "Extended the approved mark into repeating pastry wrap, layered paper compositions, a gift insert, and a working gift-note composer."
+    ],
+    "next": "Print the sleeve around an actual box and check the writing fields with bakery staff before manufacture.",
+    "palette": [
+      "#9B3028",
+      "#F5F0DF",
+      "#3C4832"
+    ],
+    "type": "Approved Fraunces lockups; Fraunces display and DM Sans utility.",
+    "status": "Independent extension of an existing rebranding concept. No bakery commission or implementation claimed. Creative direction and iterative review with AI-assisted artwork, code, and production.",
+    "outputs": [
+      "Approved identity source collection",
+      "Pastry sleeve, A4 artwork",
+      "Gift card, 148 × 105 mm",
+      "Counter order slip, A5",
+      "Working gift-note composer"
+    ],
+    "demo": "Gift-note composer",
+    "scope": "The mark, lockup spacing, core colors, and original master artwork remain unchanged.",
+    "visualDevelopment": "Layered pastry-fold wrapping, a quieter gift insert, and oversized editorial copy develop the approved mark into a fuller paper family. The original logo contours, spacing, and colors are preserved.",
+    "developmentContext": "Creative direction and iterative review with AI-assisted artwork, code, and production."
+  },
+  "artwork": [
+    {
+      "name": "system",
+      "svg": "new-work/scialo-rollout/artwork/system.svg",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "name": "counter-slip",
+      "svg": "new-work/scialo-rollout/artwork/counter-slip.svg",
+      "width": 595,
+      "height": 842
+    },
+    {
+      "name": "concepts",
+      "svg": "new-work/scialo-rollout/artwork/concepts.svg",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "name": "hero",
+      "svg": "new-work/scialo-rollout/artwork/hero.svg",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "name": "gift-card",
+      "svg": "new-work/scialo-rollout/artwork/gift-card.svg",
+      "width": 740,
+      "height": 525
+    },
+    {
+      "name": "applications",
+      "svg": "new-work/scialo-rollout/artwork/applications.svg",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "name": "pastry-sleeve",
+      "svg": "new-work/scialo-rollout/artwork/pastry-sleeve.svg",
+      "width": 842,
+      "height": 595
+    },
+    {
+      "name": "visual-development",
+      "svg": "new-work/scialo-rollout/artwork/visual-development.svg",
+      "width": 1200,
+      "height": 900
+    }
+  ],
+  "printFiles": [
+    {
+      "file": "new-work/scialo-rollout/production/counter-slip.pdf",
+      "trimMm": [
+        148,
+        210
+      ],
+      "bleedMm": 3
+    },
+    {
+      "file": "new-work/scialo-rollout/production/gift-card.pdf",
+      "trimMm": [
+        148,
+        105
+      ],
+      "bleedMm": 3
+    },
+    {
+      "file": "new-work/scialo-rollout/production/pastry-sleeve.pdf",
+      "trimMm": [
+        297,
+        210
+      ],
+      "bleedMm": 3
+    }
+  ],
+  "productionState": "Exported vector masters and dimensioned proofs. Not physically manufactured or client approved.",
+  "presentation": {
+    "card": "From the counter to someone’s kitchen.",
+    "storyTitle": "Still warm. Already a gift.",
+    "lead": "A box of pastries changes hands: across the counter, into a kitchen, onto someone else’s table. This Scialo Bros. extension follows that small journey, carrying the approved Rolled Fold identity onto the paper that travels with it.",
+    "story": [
+      "The fold repeats across wrapping and makes room for a quieter gift insert. A counter slip has a different job, so its writable fields stay clear of the expressive pattern.",
+      "Tomato, bakery cream, and oven green keep the family recognizable. The original logo contours and lockup spacing remain the anchor."
+    ],
+    "role": "Application design, pastry-fold patterns, print proofs, and a gift-note composer extending the approved Scialo identity.",
+    "heads": {
+      "approach": "The fold earns its place on the paper.",
+      "gallery": "Wrap it. Write a note. Pass it on.",
+      "system": "Tomato, cream, and a little oven green.",
+      "next": "Before the first box is wrapped.",
+      "process": "From the selected mark to the bakery handoff.",
+      "production": "Paper pieces for the counter and the gift.",
+      "demo": "Make the gift personal."
+    },
+    "order": [
+      "brief",
+      "gallery",
+      "system",
+      "process",
+      "demo",
+      "production",
+      "next"
+    ],
+    "pdf": {
+      "angle": "An identity that leaves with the pastries.",
+      "summary": "The approved Rolled Fold moves onto wrapping, a gift insert, and a counter slip. Each piece balances a bakery signature with something useful to write.",
+      "useTitle": "From the counter to someone’s kitchen.",
+      "useCaption": "A repeating fold carries the bakery voice. The gift insert and order slip leave practical room for a name, a message, or a collection note.",
+      "actionTitle": "Write the little note.",
+      "actionCopy": "A few personal words finish the handoff. Change the recipient, message, and sender, then save a Scialo gift-note SVG.",
+      "productionNote": "The A4 pastry wrap, 148 × 105 mm gift insert, and A5 counter slip use the approved source masters. Vector proofs include 3 mm bleed; check the actual box fit and printer profile before manufacture."
+    },
+    "figures": {
+      "visual-development": [
+        "Fold, repeat, wrap, share.",
+        "The same approved fold becomes an all-over wrap and a compact signature. A quieter insert makes room for the person receiving the gift."
+      ],
+      "applications": [
+        "Paper for the handoff.",
+        "The cream gift insert and repeated pastry-fold sheet form a related family, with different amounts of information on each piece."
+      ],
+      "system": [
+        "The bakery’s existing ingredients.",
+        "The approved wordmark, Fraunces lettering, and tomato, cream, and oven-green palette remain the basis of the extension."
+      ],
+      "concepts": [
+        "Three ways to carry a fold.",
+        "A large signature, a repeated pattern, and a restrained writable layout explore different jobs for the approved identity."
+      ]
+    }
+  }
+}

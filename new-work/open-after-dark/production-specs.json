@@ -1,0 +1,166 @@
+{
+  "project": {
+    "slug": "open-after-dark",
+    "title": "Open After Dark",
+    "short": "Open After Dark",
+    "kind": "experiment",
+    "category": "experimental",
+    "deck": "A poster that changes its mind after sunset.",
+    "concept": "An experimental exhibition identity in which overlapping letters become a night-time landscape.",
+    "audience": "People encountering an exhibition invitation on a street or a screen.",
+    "question": "How much can a poster change while keeping its invitation readable?",
+    "idea": "One stable title is surrounded by a moving field of repeated letter contours. A time control changes the atmosphere, not the essential information.",
+    "decisions": [
+      "Keep the event title and information outside the moving graphic field.",
+      "Build three print compositions from the same letter geometry.",
+      "Let a time slider change contrast and overlap without autoplay.",
+      "Offer a static composition and honor reduced motion."
+    ],
+    "process": [
+      "Started from the repeated open counter in the letter O.",
+      "Compared concentric rings, offset letter shadows, and a clipped typographic landscape.",
+      "Developed aperture, afterimage, and interference as three complementary visual states.",
+      "Built three experimental compositions from enlarged counters, rotated outlines, and repeated type; added live visual-state controls and SVG export."
+    ],
+    "next": "Review the three posters at A3 size and check whether the title is the first readable message at a distance.",
+    "palette": [
+      "#190E2B",
+      "#FFB9DF",
+      "#F4E748"
+    ],
+    "type": "Bold Atkinson Hyperlegible Next letterforms in the print series; DM Sans in the interactive light study.",
+    "status": "Self-initiated exhibition and interaction study. Event content is fictional. Creative direction and iterative review with AI-assisted artwork, code, and production.",
+    "outputs": [
+      "Three A3 posters",
+      "Vector contour master",
+      "Three-state poster instrument and SVG export",
+      "Static reduced-motion composition"
+    ],
+    "demo": "Day-to-night poster",
+    "scope": "A fictional exhibition; no event attendance or production outcome is claimed.",
+    "visualDevelopment": "Aperture, Afterimage, and Interference push the same letters into three distinct compositions. Dense contours and deliberate cropping are balanced by a stable title and footer; the browser instrument exports each visual state.",
+    "developmentContext": "Creative direction and iterative review with AI-assisted artwork, code, and production."
+  },
+  "artwork": [
+    {
+      "name": "system",
+      "svg": "new-work/open-after-dark/artwork/system.svg",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "name": "concepts",
+      "svg": "new-work/open-after-dark/artwork/concepts.svg",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "name": "poster-1",
+      "svg": "new-work/open-after-dark/artwork/poster-1.svg",
+      "width": 600,
+      "height": 840
+    },
+    {
+      "name": "poster-2",
+      "svg": "new-work/open-after-dark/artwork/poster-2.svg",
+      "width": 600,
+      "height": 840
+    },
+    {
+      "name": "poster-3",
+      "svg": "new-work/open-after-dark/artwork/poster-3.svg",
+      "width": 600,
+      "height": 840
+    },
+    {
+      "name": "hero",
+      "svg": "new-work/open-after-dark/artwork/hero.svg",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "name": "visual-development",
+      "svg": "new-work/open-after-dark/artwork/visual-development.svg",
+      "width": 1200,
+      "height": 900
+    }
+  ],
+  "printFiles": [
+    {
+      "file": "new-work/open-after-dark/production/poster-1.pdf",
+      "trimMm": [
+        297,
+        420
+      ],
+      "bleedMm": 3
+    },
+    {
+      "file": "new-work/open-after-dark/production/poster-2.pdf",
+      "trimMm": [
+        297,
+        420
+      ],
+      "bleedMm": 3
+    },
+    {
+      "file": "new-work/open-after-dark/production/poster-3.pdf",
+      "trimMm": [
+        297,
+        420
+      ],
+      "bleedMm": 3
+    }
+  ],
+  "productionState": "Exported vector masters and dimensioned proofs. Not physically manufactured or client approved.",
+  "presentation": {
+    "card": "After dark, type starts misbehaving.",
+    "storyTitle": "An O becomes an atmosphere.",
+    "lead": "Enlarge an O until it becomes an aperture. Rotate its outline until it leaves an afterimage. Repeat DARK until the letters interfere with themselves. This fictional exhibition identity lets typography become the atmosphere.",
+    "story": [
+      "The poster’s title and supporting information stay outside the restless field. That fixed edge gives the experiment room to become dense, cropped, and a little disorienting.",
+      "Aperture, Afterimage, and Interference are three compositions from the same letter-based rule. The browser study lets a visitor change their state and save the result."
+    ],
+    "role": "Exhibition concept, experimental letter compositions, three A3 posters, and an interactive light-and-type instrument.",
+    "heads": {
+      "approach": "Keep the invitation steady; disturb the field.",
+      "gallery": "Aperture. Afterimage. Interference.",
+      "system": "Night ink, pink light, a yellow interruption.",
+      "next": "Stand back from the A3 proof.",
+      "process": "How an O became a light source.",
+      "production": "Three static states of a restless poster.",
+      "demo": "Move the light through the letters."
+    },
+    "order": [
+      "brief",
+      "gallery",
+      "demo",
+      "process",
+      "system",
+      "production",
+      "next"
+    ],
+    "pdf": {
+      "angle": "Type becomes the night-time atmosphere.",
+      "summary": "Apertures, rotated outlines, and repeated letters make three unstable graphic fields. A fixed invitation gives the experiment a readable edge.",
+      "useTitle": "Let an O fill the room.",
+      "useCaption": "The aperture composition crops an enlarged counter into a field of fine contours. The small title and footer remain steady around the experiment.",
+      "actionTitle": "Change the afterimage.",
+      "actionCopy": "Switch between three visual states and move the time slider. The graphic changes under your control; save a chosen composition as SVG.",
+      "productionNote": "Three A3 vector posters record the aperture, afterimage, and interference states. Contour masters remain editable paths, with RGB proofs and 3 mm bleed. Inspect fine-line reproduction and title visibility on the intended paper."
+    },
+    "figures": {
+      "visual-development": [
+        "Three ways for letters to lose their edges.",
+        "A cropped counter, rotated O outlines, and a repeated DARK field push the poster in different directions while its invitation remains fixed."
+      ],
+      "system": [
+        "Something steady at the edge of the noise.",
+        "The information zone stays calm while repeated contours gather in the image field. That separation makes the dense compositions possible."
+      ],
+      "concepts": [
+        "An aperture, an offset shadow, a clipped landscape.",
+        "These digital studies compare ways to turn a repeated letter into an atmosphere rather than a conventional headline."
+      ]
+    }
+  }
+}

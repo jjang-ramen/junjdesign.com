@@ -1,0 +1,166 @@
+{
+  "project": {
+    "slug": "a-word-has-weight",
+    "title": "A Word Has Weight",
+    "short": "A Word Has Weight",
+    "kind": "experiment",
+    "category": "experimental",
+    "deck": "Say the same thing. Feel something different.",
+    "concept": "A typographic instrument for exploring how weight and space change the tone of a short message.",
+    "audience": "Design students and people curious about what typography communicates beyond words.",
+    "question": "What changes when the words stay the same?",
+    "idea": "A short user-written phrase becomes the material. Weight, spacing, and physical-form controls change how the words occupy space; each specimen can be downloaded.",
+    "decisions": [
+      "Make weight, spacing, and spatial form visible as separate typographic decisions.",
+      "Keep the phrase editable and constrain its length for a usable specimen.",
+      "Offer clear presets as starting points, not a score of good or bad typography.",
+      "Export an SVG with the chosen type settings and a named font requirement."
+    ],
+    "process": [
+      "Set a fixed phrase as a control and compared light, dense, and widely spaced readings.",
+      "Built a black-and-white specimen with weight as the dominant variable.",
+      "Added tracking as an independent control.",
+      "Produced three expressive type posters and added straight, wave, echo, and orbit forms to the editable variable-type instrument and SVG exporter."
+    ],
+    "next": "Ask readers to describe the tone of each specimen before showing its settings; compare their interpretations.",
+    "palette": [
+      "#171717",
+      "#F8F7F3",
+      "#CFE8DD"
+    ],
+    "type": "Atkinson Hyperlegible Next variable font; weight 200–800.",
+    "status": "Self-initiated typography and interface experiment. Creative direction and iterative review with AI-assisted artwork, code, and production.",
+    "outputs": [
+      "Three A3 type specimens",
+      "Variable-type interface",
+      "SVG specimen export",
+      "Preset comparison sheet"
+    ],
+    "demo": "Type instrument",
+    "scope": "The exported live-text SVG uses an OFL font included with the source package.",
+    "visualDevelopment": "Repetition, distortion, and orbit treat letters as physical material. The specimen series contrasts a repeated whisper, an oversized shout, and an open circular reading; the instrument adds wave, echo, and orbit arrangements.",
+    "developmentContext": "Creative direction and iterative review with AI-assisted artwork, code, and production."
+  },
+  "artwork": [
+    {
+      "name": "system",
+      "svg": "new-work/a-word-has-weight/artwork/system.svg",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "name": "concepts",
+      "svg": "new-work/a-word-has-weight/artwork/concepts.svg",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "name": "specimen-1",
+      "svg": "new-work/a-word-has-weight/artwork/specimen-1.svg",
+      "width": 600,
+      "height": 840
+    },
+    {
+      "name": "specimen-2",
+      "svg": "new-work/a-word-has-weight/artwork/specimen-2.svg",
+      "width": 600,
+      "height": 840
+    },
+    {
+      "name": "specimen-3",
+      "svg": "new-work/a-word-has-weight/artwork/specimen-3.svg",
+      "width": 600,
+      "height": 840
+    },
+    {
+      "name": "hero",
+      "svg": "new-work/a-word-has-weight/artwork/hero.svg",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "name": "visual-development",
+      "svg": "new-work/a-word-has-weight/artwork/visual-development.svg",
+      "width": 1200,
+      "height": 900
+    }
+  ],
+  "printFiles": [
+    {
+      "file": "new-work/a-word-has-weight/production/specimen-1.pdf",
+      "trimMm": [
+        297,
+        420
+      ],
+      "bleedMm": 3
+    },
+    {
+      "file": "new-work/a-word-has-weight/production/specimen-2.pdf",
+      "trimMm": [
+        297,
+        420
+      ],
+      "bleedMm": 3
+    },
+    {
+      "file": "new-work/a-word-has-weight/production/specimen-3.pdf",
+      "trimMm": [
+        297,
+        420
+      ],
+      "bleedMm": 3
+    }
+  ],
+  "productionState": "Exported vector masters and dimensioned proofs. Not physically manufactured or client approved.",
+  "presentation": {
+    "card": "hello. Now say it another way.",
+    "storyTitle": "The word stays. Its body changes.",
+    "lead": "hello. Again, hello. Now heavier, farther apart, bent into a wave, or circling an empty center. A Word Has Weight treats a short phrase as material you can move around and hear differently in your head.",
+    "story": [
+      "The print specimens exaggerate repetition, distortion, and orbit. A repeated whisper becomes a dense texture; an oversized shout pushes against the page; an open circular reading leaves a different kind of pause.",
+      "The instrument puts weight, tracking, and spatial form in separate controls. Presets offer a way in, with no verdict about which tone is correct."
+    ],
+    "role": "Expressive type specimens, spatial letter arrangements, variable-type controls, and an SVG specimen exporter.",
+    "heads": {
+      "approach": "Weight, space, curve, echo.",
+      "gallery": "Three physical presences for hello.",
+      "system": "Let the type carry the tone.",
+      "next": "Listen to how readers describe the specimens.",
+      "process": "Holding the words still while changing their tone.",
+      "production": "Specimens on paper, settings in the export.",
+      "demo": "Put a phrase through its paces."
+    },
+    "order": [
+      "brief",
+      "demo",
+      "gallery",
+      "process",
+      "system",
+      "production",
+      "next"
+    ],
+    "pdf": {
+      "angle": "hello. Now say it another way.",
+      "summary": "Weight, spacing, repetition, and orbit give the same phrase different physical presences. The working instrument lets a visitor set the words and choose the tone.",
+      "useTitle": "A shout can press against the page.",
+      "useCaption": "Oversized letterforms push into the specimen’s edges. Repeated outlines leave an echo beneath them, turning the familiar greeting into a graphic field.",
+      "actionTitle": "Give the word a body.",
+      "actionCopy": "Write a phrase, adjust its weight and spacing, then choose a straight, wave, echo, or orbit form. Save the resulting type specimen.",
+      "productionNote": "Three A3 specimens use editable outlined artwork. The interactive export keeps live type and records its settings; Atkinson Hyperlegible Next is supplied with its OFL license. Print PDFs carry 3 mm bleed and require a printer-specific profile."
+    },
+    "figures": {
+      "visual-development": [
+        "Whisper, shout, open orbit.",
+        "The repeated greeting moves from accumulation to distortion to a circular reading. The wording is held constant so its physical presence can do the talking."
+      ],
+      "system": [
+        "The same word at a different volume.",
+        "Light and bold readings introduce weight as a variable before the instrument adds spacing and spatial form."
+      ],
+      "concepts": [
+        "A fixed phrase as the starting point.",
+        "These initial studies compare weight and tracking before the later wave, echo, and orbit arrangements."
+      ]
+    }
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "project": {
+    "slug": "one-minute-outside",
+    "title": "One Minute Outside",
+    "short": "One Minute Outside",
+    "kind": "experiment",
+    "category": "experimental",
+    "deck": "Less scrolling. A little more noticing.",
+    "concept": "A tiny digital field guide that gives one minute of attention a simple shape.",
+    "audience": "Anyone wanting a short, low-pressure invitation to notice their surroundings.",
+    "question": "Can an interface invite someone away from the screen?",
+    "idea": "A shrinking line measures a minute while three short prompts move from looking, to listening, to noticing a detail. Pause and skip remain available.",
+    "decisions": [
+      "Keep instructions short enough to remember after looking away.",
+      "Use an explicit start button; the timer never starts by itself.",
+      "Keep the prompts useful without sound, location access, or tracking.",
+      "Carry the same sequence onto a printable pocket sheet."
+    ],
+    "process": [
+      "Reduced the activity to three ordinary verbs: look, listen, notice.",
+      "Compared a countdown dial with a quiet line, then combined a clock illustration with a linear progress indicator.",
+      "Wrote three brief prompts and designed the fold sequence around them.",
+      "Developed a clock illustration, three observation diagrams, a new pocket-guide layout, and a controlled one-minute interface."
+    ],
+    "next": "Observe whether someone can use the pocket sheet without the website and whether the minute feels optional rather than demanding.",
+    "palette": [
+      "#143B4D",
+      "#C9E4E6",
+      "#EF6B41"
+    ],
+    "type": "Atkinson Hyperlegible Next for clear prompts; large tabular numerals.",
+    "status": "Self-initiated attention and editorial experiment. Creative direction and iterative review with AI-assisted artwork, code, and production.",
+    "outputs": [
+      "A4 pocket-guide sheet",
+      "Three A6 prompt cards",
+      "Working 60-second guide",
+      "Pause, restart, and manual navigation"
+    ],
+    "demo": "One-minute guide",
+    "scope": "A creative observation activity, not a therapeutic intervention or measured wellbeing claim.",
+    "visualDevelopment": "An orange clock and a measured field of ticks give time a visible shape. Simple eye, sound, and focus diagrams carry the three prompts onto a pocket guide, while the interface keeps its explicit start and pause controls.",
+    "developmentContext": "Creative direction and iterative review with AI-assisted artwork, code, and production."
+  },
+  "artwork": [
+    {
+      "name": "prompt-1",
+      "svg": "new-work/one-minute-outside/artwork/prompt-1.svg",
+      "width": 525,
+      "height": 740
+    },
+    {
+      "name": "prompt-2",
+      "svg": "new-work/one-minute-outside/artwork/prompt-2.svg",
+      "width": 525,
+      "height": 740
+    },
+    {
+      "name": "prompt-3",
+      "svg": "new-work/one-minute-outside/artwork/prompt-3.svg",
+      "width": 525,
+      "height": 740
+    },
+    {
+      "name": "system",
+      "svg": "new-work/one-minute-outside/artwork/system.svg",
+      "width": 842,
+      "height": 595
+    },
+    {
+      "name": "concepts",
+      "svg": "new-work/one-minute-outside/artwork/concepts.svg",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "name": "hero",
+      "svg": "new-work/one-minute-outside/artwork/hero.svg",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "name": "pocket-guide",
+      "svg": "new-work/one-minute-outside/artwork/pocket-guide.svg",
+      "width": 842,
+      "height": 595
+    },
+    {
+      "name": "visual-development",
+      "svg": "new-work/one-minute-outside/artwork/visual-development.svg",
+      "width": 842,
+      "height": 595
+    }
+  ],
+  "printFiles": [
+    {
+      "file": "new-work/one-minute-outside/production/prompt-1.pdf",
+      "trimMm": [
+        105,
+        148
+      ],
+      "bleedMm": 3
+    },
+    {
+      "file": "new-work/one-minute-outside/production/prompt-2.pdf",
+      "trimMm": [
+        105,
+        148
+      ],
+      "bleedMm": 3
+    },
+    {
+      "file": "new-work/one-minute-outside/production/prompt-3.pdf",
+      "trimMm": [
+        105,
+        148
+      ],
+      "bleedMm": 3
+    },
+    {
+      "file": "new-work/one-minute-outside/production/pocket-guide.pdf",
+      "trimMm": [
+        297,
+        210
+      ],
+      "bleedMm": 3
+    }
+  ],
+  "productionState": "Exported vector masters and dimensioned proofs. Not physically manufactured or client approved.",
+  "presentation": {
+    "card": "A little interface. Then look away.",
+    "storyTitle": "The useful part happens away from the interface.",
+    "lead": "Start the minute. Find a line. Listen near, then far. Keep one small detail in mind. One Minute Outside gives a short observation activity just enough interface to get going, then asks for very little attention.",
+    "story": [
+      "The orange clock gives time a shape; a quieter line shows how much remains. Nothing starts automatically, and the prompts can be paused or stepped through at a different pace.",
+      "A pocket sheet carries the same three verbs onto paper. Eye, sound, and focus diagrams make the sequence recognizable without needing the website beside it."
+    ],
+    "role": "Observation prompts, timer interface, original clock and diagram artwork, prompt cards, and a printable pocket guide.",
+    "heads": {
+      "approach": "Three verbs are enough to remember.",
+      "gallery": "A guide that can leave the screen too.",
+      "system": "An orange clock in a quiet blue field.",
+      "next": "Try the paper guide without the timer.",
+      "process": "Reducing the activity to one minute.",
+      "production": "A pocket sheet and three small prompts.",
+      "demo": "Take the minute at your own pace."
+    },
+    "order": [
+      "brief",
+      "demo",
+      "gallery",
+      "process",
+      "system",
+      "production",
+      "next"
+    ],
+    "pdf": {
+      "angle": "Enough interface to help you look away.",
+      "summary": "A minute holds three prompts: look, listen, notice. Explicit start, pause, and step controls leave the pace with the person using it.",
+      "useTitle": "Fold the prompts into your pocket.",
+      "useCaption": "Eye, sound, and focus diagrams carry the three-step sequence onto paper. Each panel gives one action and a short question to take outside.",
+      "actionTitle": "Start with a line.",
+      "actionCopy": "Run the minute or move through the prompts manually. The clock and progress line mark time while pause and restart stay available.",
+      "productionNote": "The A4 guide sheet and three A6 prompt cards translate the same activity into paper. Supplied vector masters and RGB proofs include 3 mm bleed. A folded paper dummy should check panel order and the size of the instructions."
+    },
+    "figures": {
+      "visual-development": [
+        "Look. Listen. Notice.",
+        "An eye, a sound field, and a point of focus give the three prompts a simple visual memory."
+      ],
+      "system": [
+        "A minute, broken into ordinary actions.",
+        "Short verbs and brief prompts make the sequence easier to carry away from the display."
+      ],
+      "concepts": [
+        "A countdown dial beside a quiet line.",
+        "The two timing studies informed a clock illustration paired with a linear progress indicator in the working guide."
+      ]
+    }
+  }
+}

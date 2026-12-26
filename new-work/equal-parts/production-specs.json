@@ -1,0 +1,180 @@
+{
+  "project": {
+    "slug": "equal-parts",
+    "title": "Equal Parts",
+    "short": "Equal Parts",
+    "kind": "experiment",
+    "category": "experimental",
+    "deck": "A fraction you can see, split, and put back together.",
+    "concept": "A tactile-looking information design system that turns abstract fractions into visible areas.",
+    "audience": "Curious learners encountering fractions through visual comparison.",
+    "question": "Can a simple diagram explain a relationship before a paragraph does?",
+    "idea": "The same whole can be divided into two, three, four, six, or eight parts. Changing the numerator lights up a matching amount in both a strip and a circle.",
+    "decisions": [
+      "Keep the whole the same size when the denominator changes.",
+      "Always pair the picture with its written fraction.",
+      "Use labels and outlines as well as color.",
+      "Put equivalent fractions beside one another on the print set."
+    ],
+    "process": [
+      "Compared a changing-area diagram with a fixed-whole diagram and kept the latter.",
+      "Built a common geometry for strip, circle, and fraction notation.",
+      "Composed three teaching posters around half, third, and quarter relationships.",
+      "Composed three bolder teaching posters and an equivalence board; added circle, strip, and combined views to the working fraction explorer."
+    ],
+    "next": "Use the cards with a teacher and learner to see whether the diagrams help explain equivalence without a verbal cue.",
+    "palette": [
+      "#213F77",
+      "#F5D34B",
+      "#D64A2F"
+    ],
+    "type": "Atkinson Hyperlegible Next for large print notation; DM Sans for interface controls and explanatory labels.",
+    "status": "Self-initiated information and interaction design study. Creative direction and iterative review with AI-assisted artwork, code, and production.",
+    "outputs": [
+      "Three A3 information posters",
+      "A4 fraction strips",
+      "Diagram SVG masters",
+      "Working fraction explorer"
+    ],
+    "demo": "Fraction explorer",
+    "scope": "An educational concept; no learning-outcome study or school adoption is claimed.",
+    "visualDevelopment": "Oversized fraction notation and a fixed circle turn the learning diagrams into clear poster compositions. The equivalence board compares one half, two quarters, and four eighths; the instrument offers circle, strip, or both.",
+    "developmentContext": "Creative direction and iterative review with AI-assisted artwork, code, and production."
+  },
+  "artwork": [
+    {
+      "name": "equivalent-strips",
+      "svg": "new-work/equal-parts/artwork/equivalent-strips.svg",
+      "width": 842,
+      "height": 595
+    },
+    {
+      "name": "system",
+      "svg": "new-work/equal-parts/artwork/system.svg",
+      "width": 842,
+      "height": 595
+    },
+    {
+      "name": "concepts",
+      "svg": "new-work/equal-parts/artwork/concepts.svg",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "name": "hero",
+      "svg": "new-work/equal-parts/artwork/hero.svg",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "name": "poster-1",
+      "svg": "new-work/equal-parts/artwork/poster-1.svg",
+      "width": 600,
+      "height": 840
+    },
+    {
+      "name": "poster-2",
+      "svg": "new-work/equal-parts/artwork/poster-2.svg",
+      "width": 600,
+      "height": 840
+    },
+    {
+      "name": "poster-3",
+      "svg": "new-work/equal-parts/artwork/poster-3.svg",
+      "width": 600,
+      "height": 840
+    },
+    {
+      "name": "visual-development",
+      "svg": "new-work/equal-parts/artwork/visual-development.svg",
+      "width": 1200,
+      "height": 900
+    }
+  ],
+  "printFiles": [
+    {
+      "file": "new-work/equal-parts/production/equivalent-strips.pdf",
+      "trimMm": [
+        297,
+        210
+      ],
+      "bleedMm": 3
+    },
+    {
+      "file": "new-work/equal-parts/production/poster-1.pdf",
+      "trimMm": [
+        297,
+        420
+      ],
+      "bleedMm": 3
+    },
+    {
+      "file": "new-work/equal-parts/production/poster-2.pdf",
+      "trimMm": [
+        297,
+        420
+      ],
+      "bleedMm": 3
+    },
+    {
+      "file": "new-work/equal-parts/production/poster-3.pdf",
+      "trimMm": [
+        297,
+        420
+      ],
+      "bleedMm": 3
+    }
+  ],
+  "productionState": "Exported vector masters and dimensioned proofs. Not physically manufactured or client approved.",
+  "presentation": {
+    "card": "Different divisions. Same whole.",
+    "storyTitle": "Change the pieces. Keep the reference.",
+    "lead": "One half, two quarters, four eighths: different divisions can describe the same amount. Equal Parts keeps the whole at a fixed size so that this relationship can be seen before it needs a long explanation.",
+    "story": [
+      "The circle and strip give two views of the same fraction. Large notation connects the picture to its written form, and outlines keep the divisions visible alongside the color.",
+      "The posters make one relationship the main event. The browser explorer lets a learner change the numerator and denominator, or look at just one diagram at a time."
+    ],
+    "role": "Fraction diagrams, equivalence studies, information posters, and an interactive numerator-and-denominator explorer.",
+    "heads": {
+      "approach": "The whole is the measuring stick.",
+      "gallery": "Different divisions, an amount you can compare.",
+      "system": "Outline the parts. Name the fraction.",
+      "next": "Put the diagrams beside a learner and a teacher.",
+      "process": "Finding the right thing to hold constant.",
+      "production": "Fractions for the wall and the desk.",
+      "demo": "Split the whole a different way."
+    },
+    "order": [
+      "brief",
+      "demo",
+      "gallery",
+      "system",
+      "process",
+      "production",
+      "next"
+    ],
+    "pdf": {
+      "angle": "Different parts can hold the same amount.",
+      "summary": "A fixed circle and strip make changing fractions comparable. Large notation and outlined divisions connect an abstract relationship to visible area.",
+      "useTitle": "Make one half the main event.",
+      "useCaption": "The poster pairs oversized notation with a fixed circular whole. Clear outlines separate the parts so the filled area can be compared with the unfilled area.",
+      "actionTitle": "Split it. Compare it.",
+      "actionCopy": "Choose the number of parts and how many to fill. Switch between a circle, a strip, or both without changing the size of the whole.",
+      "productionNote": "Three A3 information posters and A4 equivalence strips use fixed reference geometry. Editable diagram paths and RGB vector PDFs include 3 mm bleed. A paper review should check division lines, labels, and comparisons at teaching distance."
+    },
+    "figures": {
+      "visual-development": [
+        "One half, three ways to divide it.",
+        "One half, two quarters, and four eighths occupy the same area. The unchanged circle makes equivalence visible across the three diagrams."
+      ],
+      "system": [
+        "A stable whole for every comparison.",
+        "Aligned strips keep the reference length fixed while the divisions change."
+      ],
+      "concepts": [
+        "What stays still when a fraction changes?",
+        "The comparison studies keep the same total area instead of resizing the whole for each denominator."
+      ]
+    }
+  }
+}

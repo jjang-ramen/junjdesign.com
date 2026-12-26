@@ -1,0 +1,265 @@
+{
+  "project": {
+    "slug": "room-for-everyone",
+    "title": "Room for Everyone",
+    "short": "Room for Everyone",
+    "kind": "experiment",
+    "category": "print",
+    "deck": "Finding your way should feel ordinary.",
+    "concept": "A community-venue wayfinding study that gives every destination a name, an arrow, and a consistent place to live.",
+    "audience": "First-time visitors navigating a shared workshop and event space.",
+    "question": "What makes a sign useful before it becomes decorative?",
+    "idea": "A directional grammar combines a plain-language destination, a simple pictogram, and a large arrow. Color reinforces the destination but never carries it alone.",
+    "decisions": [
+      "Use consistent icon strokes and open counters.",
+      "Keep arrows in a stable column so scanning becomes predictable.",
+      "Use text labels alongside every pictogram.",
+      "Test each sign in one color and a narrow format."
+    ],
+    "process": [
+      "Mapped a fictional venue into arrival, gathering, making, quiet, and facilities.",
+      "Drew an original icon family on a shared 24-unit grid.",
+      "Compared left/right arrows and vertical sign arrangements at reduced scale.",
+      "Developed numbered portrait signs, three horizontal blades, and a matching two-format sign composer using the existing pictogram family."
+    ],
+    "next": "Print a full-size sign, review viewing distance and lighting, and consult local accessibility requirements before real installation.",
+    "palette": [
+      "#182C44",
+      "#FFFFFF",
+      "#D94732"
+    ],
+    "type": "Atkinson Hyperlegible Next with explicit destination labels.",
+    "status": "Self-initiated wayfinding study for a fictional venue. Creative direction and iterative review with AI-assisted artwork, code, and production.",
+    "outputs": [
+      "Eight original pictograms",
+      "Six A3 sign masters",
+      "Three horizontal blades, 400 × 120 mm",
+      "A4 placement diagram",
+      "Working sign composer with SVG export"
+    ],
+    "demo": "Sign composer",
+    "scope": "A design study, not certified accessible signage or construction documentation.",
+    "visualDevelopment": "A dark directional panel gives the arrow a stable home. Numbered portrait signs and horizontal blades extend the same pictogram family into two formats, with destination text and a red rule in consistent positions.",
+    "developmentContext": "Creative direction and iterative review with AI-assisted artwork, code, and production."
+  },
+  "artwork": [
+    {
+      "name": "system",
+      "svg": "new-work/room-for-everyone/artwork/system.svg",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "name": "placement-diagram",
+      "svg": "new-work/room-for-everyone/artwork/placement-diagram.svg",
+      "width": 842,
+      "height": 595
+    },
+    {
+      "name": "concepts",
+      "svg": "new-work/room-for-everyone/artwork/concepts.svg",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "name": "sign-1",
+      "svg": "new-work/room-for-everyone/artwork/sign-1.svg",
+      "width": 600,
+      "height": 840
+    },
+    {
+      "name": "sign-2",
+      "svg": "new-work/room-for-everyone/artwork/sign-2.svg",
+      "width": 600,
+      "height": 840
+    },
+    {
+      "name": "sign-3",
+      "svg": "new-work/room-for-everyone/artwork/sign-3.svg",
+      "width": 600,
+      "height": 840
+    },
+    {
+      "name": "sign-4",
+      "svg": "new-work/room-for-everyone/artwork/sign-4.svg",
+      "width": 600,
+      "height": 840
+    },
+    {
+      "name": "sign-5",
+      "svg": "new-work/room-for-everyone/artwork/sign-5.svg",
+      "width": 600,
+      "height": 840
+    },
+    {
+      "name": "sign-6",
+      "svg": "new-work/room-for-everyone/artwork/sign-6.svg",
+      "width": 600,
+      "height": 840
+    },
+    {
+      "name": "hero",
+      "svg": "new-work/room-for-everyone/artwork/hero.svg",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "name": "blade-1",
+      "svg": "new-work/room-for-everyone/artwork/blade-1.svg",
+      "width": 1000,
+      "height": 300
+    },
+    {
+      "name": "blade-2",
+      "svg": "new-work/room-for-everyone/artwork/blade-2.svg",
+      "width": 1000,
+      "height": 300
+    },
+    {
+      "name": "blade-3",
+      "svg": "new-work/room-for-everyone/artwork/blade-3.svg",
+      "width": 1000,
+      "height": 300
+    },
+    {
+      "name": "visual-development",
+      "svg": "new-work/room-for-everyone/artwork/visual-development.svg",
+      "width": 1200,
+      "height": 900
+    }
+  ],
+  "printFiles": [
+    {
+      "file": "new-work/room-for-everyone/production/placement-diagram.pdf",
+      "trimMm": [
+        297,
+        210
+      ],
+      "bleedMm": 3
+    },
+    {
+      "file": "new-work/room-for-everyone/production/sign-1.pdf",
+      "trimMm": [
+        297,
+        420
+      ],
+      "bleedMm": 3
+    },
+    {
+      "file": "new-work/room-for-everyone/production/sign-2.pdf",
+      "trimMm": [
+        297,
+        420
+      ],
+      "bleedMm": 3
+    },
+    {
+      "file": "new-work/room-for-everyone/production/sign-3.pdf",
+      "trimMm": [
+        297,
+        420
+      ],
+      "bleedMm": 3
+    },
+    {
+      "file": "new-work/room-for-everyone/production/sign-4.pdf",
+      "trimMm": [
+        297,
+        420
+      ],
+      "bleedMm": 3
+    },
+    {
+      "file": "new-work/room-for-everyone/production/sign-5.pdf",
+      "trimMm": [
+        297,
+        420
+      ],
+      "bleedMm": 3
+    },
+    {
+      "file": "new-work/room-for-everyone/production/sign-6.pdf",
+      "trimMm": [
+        297,
+        420
+      ],
+      "bleedMm": 3
+    },
+    {
+      "file": "new-work/room-for-everyone/production/blade-1.pdf",
+      "trimMm": [
+        400,
+        120
+      ],
+      "bleedMm": 3
+    },
+    {
+      "file": "new-work/room-for-everyone/production/blade-2.pdf",
+      "trimMm": [
+        400,
+        120
+      ],
+      "bleedMm": 3
+    },
+    {
+      "file": "new-work/room-for-everyone/production/blade-3.pdf",
+      "trimMm": [
+        400,
+        120
+      ],
+      "bleedMm": 3
+    }
+  ],
+  "productionState": "Exported vector masters and dimensioned proofs. Not physically manufactured or client approved.",
+  "presentation": {
+    "card": "You’re here. Let’s get you there.",
+    "storyTitle": "Welcome is also a direction.",
+    "lead": "You have just arrived. The gathering room is somewhere ahead; the quiet room is in another direction. Room for Everyone gives this fictional community venue a small, consistent grammar for helping a first-time visitor get there.",
+    "story": [
+      "An arrow, an original pictogram, and a plain-language destination each have a predictable place. The dark panel gives direction immediate weight, while the red rule finishes the destination field.",
+      "Portrait signs and horizontal blades speak the same grammar in different proportions. Labels stay alongside the icons, so recognizing a drawing is never the only route to the information."
+    ],
+    "role": "Original pictogram family, directional grammar, portrait signs, horizontal blades, a fictional placement study, and a sign composer.",
+    "heads": {
+      "approach": "A place for the arrow, the icon, and the name.",
+      "gallery": "The same instruction in two proportions.",
+      "system": "Direction first. Destination beside it.",
+      "next": "The real check is at the real viewing distance.",
+      "process": "Giving each destination a consistent address.",
+      "production": "Portrait signs and horizontal blades.",
+      "demo": "Give someone a direction."
+    },
+    "order": [
+      "brief",
+      "gallery",
+      "demo",
+      "system",
+      "process",
+      "production",
+      "next"
+    ],
+    "pdf": {
+      "angle": "A sign should help before it decorates.",
+      "summary": "Plain-language destinations, original pictograms, and a stable arrow panel give a fictional community venue one directional grammar in two sign formats.",
+      "useTitle": "Keep the direction where eyes expect it.",
+      "useCaption": "The portrait format gives the arrow a dark panel and the destination a separate reading field. The icon and text identify the same place together.",
+      "actionTitle": "Point to the next room.",
+      "actionCopy": "Choose a destination, arrow direction, and portrait or blade format. The composer keeps their positions consistent and exports a vector sign.",
+      "productionNote": "Six A3 portrait signs, three 400 × 120 mm blades, and an A4 placement study use the same pictogram paths. RGB proofs include 3 mm bleed. Full-size proofs, lighting checks, and local accessibility review are required before installation."
+    },
+    "figures": {
+      "visual-development": [
+        "An arrival grammar that fits a corridor.",
+        "The horizontal blades keep the arrow, icon, destination, and red rule in consistent positions across three room names."
+      ],
+      "system": [
+        "Eight pictograms on one shared grid.",
+        "Open counters and a consistent stroke connect the original icon family. Every destination still has a written name."
+      ],
+      "concepts": [
+        "Comparing the arrow and destination fields.",
+        "Reduced sign arrangements explore direction and information placement before the developed portrait and blade formats."
+      ]
+    }
+  }
+}

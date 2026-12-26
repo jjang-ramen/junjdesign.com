@@ -1,0 +1,35 @@
+{
+  "name": "Scialo Bros. Bakery — independent rebranding concept",
+  "concept": "A little piece of Federal Hill.",
+  "colors": {
+    "bakery-cream": "#F5F0DF",
+    "tomato-red": "#9B3028",
+    "oven-green": "#3C4832",
+    "pistachio": "#DCE2BE",
+    "crust-gold": "#C79751"
+  },
+  "type": {
+    "display": "Fraunces, variable, SOFT 75, WONK 1",
+    "wordmark": "Fraunces Roman 650 / SOFT 75 / WONK 1 / opsz 72, optically spaced and outlined",
+    "utility": "DM Sans"
+  },
+  "motif": "Rolled Fold: an asymmetric sfogliatella-inspired silhouette with two sweeping fold channels and a curled base",
+  "invariants": [
+    "Approved Rolled Fold path contours and proportions",
+    "Horizontal and stacked lockup lettering and spacing",
+    "Tomato red / bakery cream / oven green core palette",
+    "Separate photographic scenes and vector identity layers"
+  ],
+  "variables": [
+    "Approved palette pair",
+    "Photo subject and crop",
+    "Fold pattern density",
+    "Editorial layout and format"
+  ],
+  "source": "https://www.scialobakery1916.com/",
+  "status": "Independent concept; no client approval or commercial implementation claimed",
+  "selected_lockups": [
+    "01 Horizontal Signature",
+    "02 Centered Stack"
+  ]
+}

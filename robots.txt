@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://junjdesign.com/sitemap.xml

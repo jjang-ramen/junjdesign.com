@@ -1,0 +1,244 @@
+{
+  "project": {
+    "slug": "borrowed-time",
+    "title": "Borrowed Time",
+    "short": "Borrowed Time",
+    "kind": "experiment",
+    "category": "print",
+    "deck": "A small publication for a slower kind of reading.",
+    "concept": "An eight-page reading companion made from the language of book slips, marginal notes, and time spent together.",
+    "audience": "People who share books and want to remember more than a completion date.",
+    "question": "Can a reading log invite reflection without becoming a productivity tracker?",
+    "idea": "The book slip becomes a page structure: a place for a title, a remembered line, a question, and a note to the next reader. Empty space is part of the content.",
+    "decisions": [
+      "Pair clear headings and large folios with a generous writing field.",
+      "Give each spread one kind of response rather than many small fields.",
+      "Use a quiet two-ink palette and stable page furniture.",
+      "Make the digital companion a local printable note, with no account or reading score."
+    ],
+    "process": [
+      "Collected the ordinary structures of a lending slip: title, date, name, return.",
+      "Reframed return as a note to the next reader instead of a deadline.",
+      "Designed an eight-page sequence from arrival to handoff.",
+      "Refined all eight pages with larger folios, red rules, and a handoff stamp; rebuilt the four-side booklet imposition and reading-slip companion."
+    ],
+    "next": "Fold a paper dummy and check inside margins, page turns, and whether each prompt leaves enough room for handwriting.",
+    "palette": [
+      "#203D63",
+      "#F2E8D5",
+      "#A33A2D"
+    ],
+    "type": "Fraunces for the reading voice; DM Sans for the slip and running information.",
+    "status": "Self-initiated editorial and service-design study. Creative direction and iterative review with AI-assisted artwork, code, and production.",
+    "outputs": [
+      "Eight-page A5 booklet",
+      "A4 saddle-stitch imposition",
+      "Reading-slip artwork",
+      "Printable note composer"
+    ],
+    "demo": "Reading-slip composer",
+    "scope": "Prompts and text are newly authored for this project; no invented reader research.",
+    "visualDevelopment": "Larger folios, a restrained red rule, and a circular handoff stamp give the reading companion a more deliberate editorial rhythm. The eight-page sequence still leaves generous room for a reader’s own words.",
+    "developmentContext": "Creative direction and iterative review with AI-assisted artwork, code, and production."
+  },
+  "artwork": [
+    {
+      "name": "system",
+      "svg": "new-work/borrowed-time/artwork/system.svg",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "name": "concepts",
+      "svg": "new-work/borrowed-time/artwork/concepts.svg",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "name": "page-01",
+      "svg": "new-work/borrowed-time/artwork/page-01.svg",
+      "width": 595,
+      "height": 842
+    },
+    {
+      "name": "page-02",
+      "svg": "new-work/borrowed-time/artwork/page-02.svg",
+      "width": 595,
+      "height": 842
+    },
+    {
+      "name": "page-03",
+      "svg": "new-work/borrowed-time/artwork/page-03.svg",
+      "width": 595,
+      "height": 842
+    },
+    {
+      "name": "page-04",
+      "svg": "new-work/borrowed-time/artwork/page-04.svg",
+      "width": 595,
+      "height": 842
+    },
+    {
+      "name": "page-05",
+      "svg": "new-work/borrowed-time/artwork/page-05.svg",
+      "width": 595,
+      "height": 842
+    },
+    {
+      "name": "page-06",
+      "svg": "new-work/borrowed-time/artwork/page-06.svg",
+      "width": 595,
+      "height": 842
+    },
+    {
+      "name": "page-07",
+      "svg": "new-work/borrowed-time/artwork/page-07.svg",
+      "width": 595,
+      "height": 842
+    },
+    {
+      "name": "page-08",
+      "svg": "new-work/borrowed-time/artwork/page-08.svg",
+      "width": 595,
+      "height": 842
+    },
+    {
+      "name": "hero",
+      "svg": "new-work/borrowed-time/artwork/hero.svg",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "name": "visual-development",
+      "svg": "new-work/borrowed-time/artwork/visual-development.svg",
+      "width": 1200,
+      "height": 900
+    }
+  ],
+  "printFiles": [
+    {
+      "file": "new-work/borrowed-time/production/borrowed-time-imposed.pdf",
+      "trimMm": [
+        297,
+        210
+      ],
+      "imposition": "8/1, 2/7, 6/3, 4/5; duplex short-edge; confirm orientation with paper dummy"
+    },
+    {
+      "file": "new-work/borrowed-time/production/page-01.pdf",
+      "trimMm": [
+        148,
+        210
+      ],
+      "bleedMm": 3
+    },
+    {
+      "file": "new-work/borrowed-time/production/page-02.pdf",
+      "trimMm": [
+        148,
+        210
+      ],
+      "bleedMm": 3
+    },
+    {
+      "file": "new-work/borrowed-time/production/page-03.pdf",
+      "trimMm": [
+        148,
+        210
+      ],
+      "bleedMm": 3
+    },
+    {
+      "file": "new-work/borrowed-time/production/page-04.pdf",
+      "trimMm": [
+        148,
+        210
+      ],
+      "bleedMm": 3
+    },
+    {
+      "file": "new-work/borrowed-time/production/page-05.pdf",
+      "trimMm": [
+        148,
+        210
+      ],
+      "bleedMm": 3
+    },
+    {
+      "file": "new-work/borrowed-time/production/page-06.pdf",
+      "trimMm": [
+        148,
+        210
+      ],
+      "bleedMm": 3
+    },
+    {
+      "file": "new-work/borrowed-time/production/page-07.pdf",
+      "trimMm": [
+        148,
+        210
+      ],
+      "bleedMm": 3
+    },
+    {
+      "file": "new-work/borrowed-time/production/page-08.pdf",
+      "trimMm": [
+        148,
+        210
+      ],
+      "bleedMm": 3
+    }
+  ],
+  "productionState": "Exported vector masters and dimensioned proofs. Not physically manufactured or client approved.",
+  "presentation": {
+    "card": "The book goes back. A thought stays.",
+    "storyTitle": "A return date is not the whole story.",
+    "lead": "A lending slip records when a book should come back. Borrowed Time keeps another kind of record: a line that stayed with you, a question still open, and a note for whoever reads the book next.",
+    "story": [
+      "The eight-page sequence moves from arrival to handoff. Large folios make the turns clear; red rules and a circular stamp borrow the language of a small paper record.",
+      "Most of the page is still available for handwriting. The booklet offers a few places to begin rather than a reading score to complete."
+    ],
+    "role": "Eight-page reading companion, prompt sequence, editorial typography, two-sheet booklet imposition, and a reading-slip composer.",
+    "heads": {
+      "approach": "Arrival, a remembered line, a question, a handoff.",
+      "gallery": "Follow the marks a reader might leave.",
+      "system": "The vocabulary of slips, rules, and stamps.",
+      "next": "Fold a dummy and write into it.",
+      "process": "Turning the return into a handoff.",
+      "production": "Eight pages from two A4 sheets.",
+      "demo": "Leave a note for the next reader."
+    },
+    "order": [
+      "brief",
+      "gallery",
+      "system",
+      "demo",
+      "process",
+      "production",
+      "next"
+    ],
+    "pdf": {
+      "angle": "Leave a trace for the next reader.",
+      "summary": "A lending slip becomes an eight-page reading companion. A remembered line, an open question, and a personal note record more than a return date.",
+      "useTitle": "Keep a line, with room around it.",
+      "useCaption": "One prompt gives the page its purpose. Fine writing rules and a large folio make a place for the reader’s own words without dividing the page into tiny fields.",
+      "actionTitle": "Pass on a thought.",
+      "actionCopy": "Name a book and write something for its next reader to notice. The local composer turns that thought into a downloadable reading slip.",
+      "productionNote": "Eight A5 pages are imposed on two A4 sheets, four printed sides, for folding and saddle stitching. Individual page proofs include 3 mm bleed. Check a physical dummy for page order, inside margins, and handwriting space."
+    },
+    "figures": {
+      "visual-development": [
+        "A title. A trace. A question. A handoff.",
+        "The sequence changes the kind of response from page to page, while folios, red rules, and quiet typography hold the reading companion together."
+      ],
+      "system": [
+        "A few prompts, plenty of unwritten space.",
+        "The lending-slip structure becomes a place for reflection rather than a list of completed books."
+      ],
+      "concepts": [
+        "From a deadline to the next reader.",
+        "Selected pages show the initial editorial sequence: the book’s arrival, a line worth keeping, an open question, and the handoff."
+      ]
+    }
+  }
+}

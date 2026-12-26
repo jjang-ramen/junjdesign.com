@@ -1,0 +1,258 @@
+{
+  "project": {
+    "slug": "sideyard-field-club",
+    "title": "Sideyard Field Club",
+    "short": "Sideyard Field Club",
+    "kind": "branding",
+    "category": "identity",
+    "deck": "There is a whole world next door.",
+    "concept": "A neighborhood nature-learning identity that treats an ordinary patch of ground as an open field guide.",
+    "audience": "Curious families, local organizers, and people beginning to notice nearby nature.",
+    "question": "Can a conservation identity begin with curiosity instead of urgency?",
+    "idea": "Two open leaves make the pages of a field guide. The central gap is a path: the symbol invites someone into a place and a story.",
+    "decisions": [
+      "Pair a compact leaf/book mark with slower, editorial typography.",
+      "Use an open frame to turn small observations into the main image.",
+      "Give every learning card one action and plenty of space for a response.",
+      "Use plain-language activities rather than unsupported wildlife promises."
+    ],
+    "process": [
+      "Defined the nouns: page, leaf, path, patch, observation. Kept the audience at the level of a first visit.",
+      "Compared leaf-book, open-gate, and paired-window directions in monochrome.",
+      "Selected the leaf-book because the two readings support both nature and education.",
+      "Drew three botanical observation studies and developed a coordinated card collection, application layouts, and an illustrated activity finder."
+    ],
+    "next": "Try the activity cards with families and a local educator; revise vocabulary and writing space from their feedback.",
+    "palette": [
+      "#1B4938",
+      "#F2ECDF",
+      "#E3693F"
+    ],
+    "type": "Fraunces editorial headings and DM Sans for instructions and navigation.",
+    "status": "Self-initiated identity for a fictional nature-learning club. No sanctuary affiliation. Creative direction and iterative review with AI-assisted artwork, code, and production.",
+    "outputs": [
+      "Three monochrome concept studies",
+      "Primary and compact identity family",
+      "Observation cards, A6",
+      "Field-notes cover, A5",
+      "A3 welcome poster",
+      "Working activity finder"
+    ],
+    "demo": "Activity finder",
+    "scope": "Observation prompts are creative learning activities, not species identification or ecological advice.",
+    "visualDevelopment": "Original botanical line studies bring line, shape, and rhythm into the identity. The three observation cards share calm typography and a fixed drawing field; the activity finder changes its illustration with the prompt.",
+    "developmentContext": "Creative direction and iterative review with AI-assisted artwork, code, and production."
+  },
+  "artwork": [
+    {
+      "name": "concepts",
+      "svg": "new-work/sideyard-field-club/artwork/concepts.svg",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "name": "system",
+      "svg": "new-work/sideyard-field-club/artwork/system.svg",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "name": "observation-card",
+      "svg": "new-work/sideyard-field-club/artwork/observation-card.svg",
+      "width": 525,
+      "height": 740
+    },
+    {
+      "name": "field-notes-cover",
+      "svg": "new-work/sideyard-field-club/artwork/field-notes-cover.svg",
+      "width": 595,
+      "height": 842
+    },
+    {
+      "name": "welcome-poster",
+      "svg": "new-work/sideyard-field-club/artwork/welcome-poster.svg",
+      "width": 600,
+      "height": 840
+    },
+    {
+      "name": "logo-primary",
+      "svg": "new-work/sideyard-field-club/artwork/logo-primary.svg",
+      "width": 900,
+      "height": 210
+    },
+    {
+      "name": "logo-stacked",
+      "svg": "new-work/sideyard-field-club/artwork/logo-stacked.svg",
+      "width": 500,
+      "height": 490
+    },
+    {
+      "name": "symbol",
+      "svg": "new-work/sideyard-field-club/artwork/symbol.svg",
+      "width": 260,
+      "height": 220
+    },
+    {
+      "name": "symbol-reverse",
+      "svg": "new-work/sideyard-field-club/artwork/symbol-reverse.svg",
+      "width": 260,
+      "height": 220
+    },
+    {
+      "name": "usage-guide",
+      "svg": "new-work/sideyard-field-club/artwork/usage-guide.svg",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "name": "hero",
+      "svg": "new-work/sideyard-field-club/artwork/hero.svg",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "name": "field-card-1",
+      "svg": "new-work/sideyard-field-club/artwork/field-card-1.svg",
+      "width": 525,
+      "height": 740
+    },
+    {
+      "name": "field-card-2",
+      "svg": "new-work/sideyard-field-club/artwork/field-card-2.svg",
+      "width": 525,
+      "height": 740
+    },
+    {
+      "name": "field-card-3",
+      "svg": "new-work/sideyard-field-club/artwork/field-card-3.svg",
+      "width": 525,
+      "height": 740
+    },
+    {
+      "name": "applications",
+      "svg": "new-work/sideyard-field-club/artwork/applications.svg",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "name": "visual-development",
+      "svg": "new-work/sideyard-field-club/artwork/visual-development.svg",
+      "width": 1200,
+      "height": 900
+    }
+  ],
+  "printFiles": [
+    {
+      "file": "new-work/sideyard-field-club/production/observation-card.pdf",
+      "trimMm": [
+        105,
+        148
+      ],
+      "bleedMm": 3
+    },
+    {
+      "file": "new-work/sideyard-field-club/production/field-notes-cover.pdf",
+      "trimMm": [
+        148,
+        210
+      ],
+      "bleedMm": 3
+    },
+    {
+      "file": "new-work/sideyard-field-club/production/welcome-poster.pdf",
+      "trimMm": [
+        297,
+        420
+      ],
+      "bleedMm": 3
+    },
+    {
+      "file": "new-work/sideyard-field-club/production/usage-guide.pdf",
+      "trimMm": [
+        297,
+        210
+      ],
+      "bleedMm": 3
+    },
+    {
+      "file": "new-work/sideyard-field-club/production/field-card-1.pdf",
+      "trimMm": [
+        105,
+        148
+      ],
+      "bleedMm": 3
+    },
+    {
+      "file": "new-work/sideyard-field-club/production/field-card-2.pdf",
+      "trimMm": [
+        105,
+        148
+      ],
+      "bleedMm": 3
+    },
+    {
+      "file": "new-work/sideyard-field-club/production/field-card-3.pdf",
+      "trimMm": [
+        105,
+        148
+      ],
+      "bleedMm": 3
+    }
+  ],
+  "productionState": "Exported vector masters and dimensioned proofs. Not physically manufactured or client approved.",
+  "presentation": {
+    "card": "There’s a whole world next door.",
+    "storyTitle": "Look at the ordinary patch again.",
+    "lead": "A stem, a seed head, a repeated leaf. Sideyard Field Club begins with things small enough to pass on a walk. Its fictional nature-learning identity gives those observations a frame worth stopping for.",
+    "story": [
+      "The symbol can be read as two leaves or an open book. That double reading continues in the cards: one drawing, one invitation to notice, and room for an observation.",
+      "Original botanical line studies explore line, shape, and rhythm. They are prompts for looking rather than species-identification diagrams."
+    ],
+    "role": "Leaf-book identity, botanical graphic studies, observation cards, field-note applications, and a prompt-based activity finder.",
+    "heads": {
+      "approach": "An open book with a path between its leaves.",
+      "gallery": "Line. Shape. Rhythm. A reason to linger.",
+      "system": "A field-note voice for a neighborhood club.",
+      "next": "Take the cards outside with an educator.",
+      "process": "From leaf and page to an observation card.",
+      "production": "A small field kit, ready for a paper proof.",
+      "demo": "Choose a way to notice."
+    },
+    "order": [
+      "brief",
+      "demo",
+      "gallery",
+      "system",
+      "process",
+      "production",
+      "next"
+    ],
+    "pdf": {
+      "angle": "Curiosity starts close to home.",
+      "summary": "A leaf-book symbol opens a fictional nature-learning club. Botanical drawings and short observation prompts make the nearby patch a place to explore.",
+      "useTitle": "An observation can fit on a card.",
+      "useCaption": "Three botanical studies give the collection different visual rhythms. The repeated card structure leaves the invitation and drawing easy to find.",
+      "actionTitle": "Take a closer look.",
+      "actionCopy": "Pick a closer look, a quieter moment, or a line to follow. Each choice brings up a short prompt and its own botanical graphic.",
+      "productionNote": "The field kit combines A6 observation cards, an A5 notes cover, and an A3 welcome poster. Artwork is supplied as editable paths and RGB vector proofs with 3 mm bleed. Try the card size and vocabulary with an educator."
+    },
+    "figures": {
+      "visual-development": [
+        "A visual vocabulary collected by looking.",
+        "Leaf veins, a seed head, and a repeated frond turn line, shape, and rhythm into three related graphic studies."
+      ],
+      "applications": [
+        "A field guide in separate pieces.",
+        "The observation cards share a leaf-book signature and a calm reading field. Slightly different drawings give each one a reason to be picked up."
+      ],
+      "system": [
+        "Read it as a leaf. Read it as a book.",
+        "The compact symbol supports both readings, while Fraunces headings and clear utility type separate the invitation from the instructions."
+      ],
+      "concepts": [
+        "Leaves, an open gate, and two windows.",
+        "Three monochrome routes compare a leaf-book, an open gate, and paired windows as ways to invite someone into an ordinary patch of nature."
+      ]
+    }
+  }
+}
