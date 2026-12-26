@@ -1,0 +1,23 @@
+.paper-brainnow #shelves .verse { margin-bottom:clamp(26px,3.8vw,54px); }
+#shelves .bn-compare { color:#242138; padding-bottom:clamp(42px,6vw,87px); }
+.bn-compare figure { margin:0; min-width:0; }
+.bn-compare svg { width:100%; height:auto; display:block; }
+.bn-covers { display:grid; grid-template-columns: 3fr 1.08fr; gap:clamp(14px,3vw,54px); align-items:end; }
+.bn-covers figcaption { margin-bottom:14px; font:550 clamp(16px,1.4vw,22px)/1.3 Atkinson,sans-serif; }
+.bn-covers svg { outline:1px solid #d9dce4; }
+.bn-compare rect { fill:none; stroke:#ad1945; stroke-width:3; }
+.bn-covers svg image { max-width:none; }
+.bn-selection { display:grid; grid-template-columns:1fr 1.12fr; align-items:center; gap:5%; border-top:1px solid #bbbfcb; margin-top:clamp(32px,4vw,60px); padding-top:32px; }
+#shelves .bn-selection h3 { color:#203a75; line-height:1.08; letter-spacing:-.03em; font-size:clamp(31px,3.2vw,54px); margin:0 0 .5em; }
+#shelves .bn-selection p { font-size:clamp(17px,1.5vw,21px); line-height:1.45; max-width:40ch; }
+#shelves .bn-example { text-decoration:underline; text-underline-offset:5px; color:#ab143e; display:inline-flex; gap:14px; text-align:left; align-items:center; padding:0; background:none; border:0; cursor:pointer; min-height:44px; margin-top:12px; font:600 17px/1.4 Atkinson,sans-serif; }
+#shelves .bn-example:hover { color:#203a75; }
+#shelves .bn-example[hidden]{display:none}
+#shelves .bn-more { display:block; font:500 clamp(24px,2.5vw,39px)/1.15 Atkinson,sans-serif; letter-spacing:-.02em; padding-top:32px; margin:0 0 22px; border-top:1px solid #bbbfcb; }
+@media(max-width:720px) {
+ .bn-covers,.bn-selection { grid-template-columns:1fr; gap:24px; }
+ .bn-covers figure+figure { width:min(72%,295px); }
+ .bn-covers figcaption { margin-bottom:10px; }
+ .bn-selection { padding-top:24px; }
+ .bn-selection figure { max-width:465px; }
+}
