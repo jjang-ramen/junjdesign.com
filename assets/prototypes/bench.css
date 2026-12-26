@@ -1,0 +1,113 @@
+/* Three production studies. These styles never load on the other cases. */
+.bench{scroll-margin-top:24px;--sc:clamp(2.6rem,6vw,6rem);--gut:clamp(22px,5.4vw,88px)}
+.bench .bench-wrap{max-width:1400px;width:calc(100% - clamp(36px,10vw,168px));margin-inline:auto}
+.bench .bench-wrap>*{min-width:0}
+.bench-ways{display:flex;gap:12px 30px;flex-wrap:wrap;margin-top:26px;font-size:1.125rem;font-weight:700;line-height:1.4}
+.edition .bench-ways .jump{margin:0}
+.bench-ways a,.bench .bench-print{text-decoration:underline;text-underline-offset:.22em}
+.bench-photo,.bench-photo img,.bench img{display:block;width:100%;height:auto;max-width:100%}
+.bench a.bench-photo,.sn-gift .bench-photo{cursor:zoom-in}
+.bench .bench-photo:focus-visible,.sn-gift .bench-photo:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+.bench :is(p,figure,h2,h3){margin:0;color:inherit}
+.bench p,.bench.bakery-package p{line-height:1.48;letter-spacing:-.008em;max-width:50ch;font-size:clamp(17px,1.38vw,22px);text-wrap:pretty}
+.bench h3{font:normal clamp(32px,3.8vw,63px)/1.01 JDisplay,Atkinson,sans-serif;letter-spacing:-.05em;text-wrap:balance}
+.bench p+p,.bench h3+p,.bench h2+p{margin-top:1em}
+.bench .bench-print{display:inline-block;margin-top:1.35em;line-height:1.5;font-weight:700;font-size:clamp(17px,1.39vw,21px);color:inherit}
+.bench p.bench-fine{margin-top:1.5rem;font-size:clamp(15px,1.15vw,18px);line-height:1.46;max-width:70ch}
+.bench button{font:inherit;color:inherit;background:transparent;cursor:pointer;border:none;padding:0;min-height:44px;border-radius:0}
+.bench [hidden]{display:none!important}
+.bench button:focus-visible,.bench input:focus-visible{outline:3px solid currentColor;outline-offset:5px}
+.bench button:disabled{opacity:.45;cursor:default}
+.sn-case .bakery-family{background:#f5f0df;color:#3c4832;padding:0 0 var(--sc)}
+.bakery-pair,.bakery-lock{display:grid;grid-template-columns:1.18fr 1fr;align-items:start;gap:var(--gut)}
+.bakery-pair{align-items:center}
+.bakery-lock{margin:calc(var(--sc)*.68) 0 0}
+.bakery-family h2,.bakery-package h2,.bakery-package h3{font:400 clamp(34px,4.3vw,75px)/1.04 var(--serif);letter-spacing:-.04em}
+.bakery-family h2,.bakery-package h3{color:#9b3028}
+.bakery-family .bench-fine{padding-top:1.6rem;border-top:1px solid #3c483280}
+.bakery-mat{background:#3c4832;color:#f5f0df;padding:var(--sc) 0}
+.bakery-mat .bench-wrap,.bakery-wrap{display:grid;grid-template-columns:1.5fr 1fr;gap:var(--gut);align-items:center}
+.bakery-mat h2{font-size:clamp(44px,5vw,90px);color:#f5f0df}
+.bakery-package .bakery-wrap{grid-template-columns:1.18fr 1fr;color:#3c4832;padding:var(--sc) 0;border-bottom:1px solid #3c483280}
+.bakery-wrap h3{margin:clamp(22px,2.5vw,45px) 0 0;font-size:clamp(32px,3.4vw,56px)}
+.bakery-wrap>.bench-photo{box-shadow:0 6px 25px #3329251f}
+.sn-case .sn-archive .sn-box{grid-column:1/-1;max-width:640px}
+.rex{background:#fff5e1;color:#151951}
+.rex-first{background:#ffb2cb;padding:var(--sc) 0}
+.rex-first .bench-wrap,.rex-set,.rex-baseline,.rex-game>.bench-wrap{display:grid;grid-template-columns:1fr 1.55fr;gap:var(--gut);align-items:center}
+.rex-first h2{font:400 clamp(65px,8.5vw,144px)/.96 JDisplay,Atkinson,sans-serif;letter-spacing:-.064em}
+.rex .rex-set{grid-template-columns:1.5fr 1fr;padding-block:var(--sc)}
+.rex-game{background:#151951;color:#fff5e1;padding-block:var(--sc)}
+.rex-game h3{color:#d9f04a}
+.rex-options{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:1.8rem}
+.rex-options button{font:400 clamp(22px,2.25vw,44px)/1 JDisplay,Atkinson,sans-serif;letter-spacing:-.04em;background:var(--swatch);color:var(--word);padding:.5em .15em;border:1px solid #fff5e1}
+#prototype .rex-options button:is(:hover,[aria-pressed=true]){background:var(--swatch);color:var(--word);border-color:#fff5e1}
+.rex-options button[aria-pressed=true]{outline:2px solid #fff5e1;outline-offset:3px}
+.rex-options button:hover{text-decoration:underline}
+.rex-options button:focus-visible{outline:3px dashed #d9f04a;outline-offset:4px}
+.rex-slide{padding:min(4vw,54px) min(2.8vw,42px) 22px;background:#fff5e1;color:#151951}
+.rex-table{padding:3.8% 0}
+.rex-pocket{width:50%;position:relative;background:white;box-shadow:0 3px 9px #1519512a}
+.rex-card{width:95.992%;position:absolute;top:5.75%;left:0;transform:translateX(var(--draw,50%));box-shadow:0 4px 9px #19124719}
+.rex-cover{position:relative;filter:drop-shadow(1px 1px 2px #15195142)}
+.rex-slide label{display:flex;align-items:center;gap:1rem;font-size:1rem;font-weight:650;margin-top:18px}
+.rex-slide input{flex:1;width:0;min-width:0;height:44px;cursor:ew-resize;accent-color:#151951;background:transparent}
+.rex-slide output{display:block;text-align:center;font-weight:bold;font-size:1.1rem}
+.bench .rex-baseline{padding:var(--sc) 0;border-bottom:4px dotted #151951}
+.rex-baseline h3{color:#621b39}
+.bench-switch{display:flex;gap:0;margin:1.45rem 0}
+.bench-switch button{padding:.6em 1.1em;border:2px solid #621b39;font-weight:700;color:#621b39;font-size:1rem}
+.bench-switch button+button{border-left:none}
+#prototype .bench-switch button[aria-pressed=true]{background:#621b39;color:#fff5e1;border-color:#621b39}
+#prototype .bench-switch button[aria-pressed=false]:hover{background:#ffb2cb;color:#621b39;border-color:#621b39}
+#prototype .bench-switch button:focus-visible{outline-color:#151951}
+.focus-fold{background:#fff;color:#151833}
+.focus-first{padding-block:var(--sc);background:#cceff4;color:#121643}
+.focus-first>.bench-wrap,.focus-deck>.bench-wrap,.focus-package{display:grid;grid-template-columns:1fr 1.72fr;align-items:center;gap:var(--gut)}
+.focus-first h2{font:italic 400 clamp(58px,6.8vw,123px)/.96 JDisplay,Atkinson,sans-serif;letter-spacing:-.064em}
+.focus-deck{background:#141837;color:#e9f4ff;padding-block:var(--sc)}
+.focus-deck>.bench-wrap{grid-template-columns:.85fr 1.3fr}
+.focus-panel h3{color:#63e0f3}
+.focus-panel p{min-height:3.15em;margin:22px 0 0;font-size:clamp(17px,1.55vw,23px)}
+.focus-strip{display:grid;grid-template-columns:repeat(8,1fr);gap:9px;margin:32px 0;align-items:center}
+.focus-strip button{background:#d6e0f1;aspect-ratio:1;min-height:0}
+.focus-strip button[aria-pressed=true]{outline:3px solid #4dd6ec;outline-offset:2px}
+.focus-strip button:hover{box-shadow:0 4px 0 0 #d6e0f1}
+.focus-strip button:focus-visible{outline:3px dashed white;outline-offset:3px}
+.focus-step{display:flex;align-items:center;gap:25px}
+.focus-step button{width:54px;height:54px;border:1px solid #c6e9ff;font-size:1.8rem;border-radius:50%;line-height:1}
+#prototype .focus-step button:hover{color:#141837;background:#c6e9ff;border-color:#c6e9ff}
+#prototype .focus-step button:focus-visible{outline-color:#4dd6ec}
+.focus-step strong{min-width:4ch;text-align:center;font-variant-numeric:tabular-nums}
+.focus-fold .focus-package{grid-template-columns:1.24fr 1fr;padding:var(--sc) 0}
+.focus-package h3{color:#43459d}
+@media(max-width:940px){
+  .focus-strip{grid-template-columns:repeat(4,1fr);max-width:330px}
+  .focus-deck>.bench-wrap,.rex-game>.bench-wrap{gap:4vw}
+  .focus-first>.bench-wrap,.rex-first>.bench-wrap,.bakery-mat .bench-wrap{grid-template-columns:1fr 1.24fr}
+  .bench .rex-set,.focus-fold .focus-package,.bench .rex-baseline{grid-template-columns:1fr 1fr}
+}
+@media(max-width:760px){
+  .bench .bench-wrap,.bench .bakery-lock{grid-template-columns:1fr;gap:1.6rem}
+  .bakery-pair{gap:12px;grid-template-columns:1fr 1fr}
+  .bakery-lock{margin-top:28px}
+  .bakery-mat h2 br,.focus-first h2 br,.rex-first h2 br{display:none}
+  .bench-ways{font-size:1rem;gap:.7rem 1.4rem}
+  .rex-options{grid-template-columns:repeat(3,1fr)}
+  .rex-slide{padding:24px 14px 16px}
+  .rex-slide label{margin-top:14px}
+  .focus-screen{width:min(66%,310px);margin:auto}
+  .focus-strip{margin:22px 0 24px;grid-template-columns:repeat(8,1fr);gap:8px;max-width:100%}
+  .focus-panel h3{font-size:clamp(29px,7vw,42px)}
+  .focus-panel p{min-height:4.5em}
+  .focus-step button{width:47px;height:47px}
+  .focus-panel .focus-step{justify-content:center}
+  .rex-first h2,.focus-first h2{font-size:clamp(47px,12vw,74px)}
+  .focus-deck{padding:32px 0 20px}
+}
+@media(max-width:480px){
+  .focus-strip{grid-template-columns:repeat(4,1fr);max-width:278px;margin:18px auto 22px;gap:10px}
+  .focus-panel h3{text-align:center}
+  .focus-screen{width:52%}
+  .focus-deck .bench-wrap{gap:1.1rem}
+}
