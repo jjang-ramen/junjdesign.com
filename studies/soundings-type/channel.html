@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><script>if (window.self!==window.top) document.documentElement.classList.add("embedded")</script><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Game | Soundings Type</title>
+<meta name="description" content="A fictional harbor type foundry. Three variable typefaces, a poster press, and a game about losing control of a small boat.">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/sans-variable.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="extras.css">
+</head><body><a href="#main" class="skip">Skip to main content</a>
+<header><a class="brand" href="index.html"><svg viewBox="0 0 54 50" aria-hidden="true"><path fill="currentColor" d="M0 0h54L43 13H14L8 20H0zM0 28h8l6-9h40v4L42 32H0zM0 50l11-13h29l6-7h8v6L42 50z"/></svg> Soundings Type</a><nav aria-label="Main"><a href="index.html">Foundry</a><a href="press.html">Poster press</a><a href="channel.html" aria-current="page">Game</a><a href="passport.html">Tour</a></nav></header>
+<main id="main"><section class="subintro">
+<div><p class="mono">A game in two passages</p><h1>The Crossing.</h1></div>
+<p>Bring the ferry to the striped dock on the right. Each move is one square. Use the arrows on screen or your keyboard. Watch the turn of the tide.</p></section>
+<div class="seamap"><div class="sea"><svg id="sea" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-label="Ferry crossing chart" tabindex="0"></svg></div>
+<aside class="pilot"><p class="mono" id="round">Passage 01 &nbsp; / &nbsp; Still water</p><h2 id="miles">0 moves</h2>
+<p id="report" role="status" aria-live="polite"></p>
+<div class="pad" aria-label="Steer your ferry">
+<button class="up" aria-label="North" data-step="ArrowUp">↑</button>
+<button aria-label="West" data-step="ArrowLeft">←</button>
+<button aria-label="South" data-step="ArrowDown">↓</button>
+<button aria-label="East" data-step="ArrowRight">→</button></div>
+<button type="button" class="inkbutton" id="next" hidden>Next passage →</button>
+<button type="button" id="reset">Restart passage ↻</button>
+<p class="small">Use the arrow keys or the controls above. Black rocks block the route. The game waits for you.</p></aside></div>
+<section class="info" id="proposal"><div><p class="mono">Design proposal</p><h2>Who’s steering?</h2></div><div>
+<p>A ferry captain expects east to mean east. On the return crossing the current takes over every third stroke. I wanted a small, legible change to the rules to make a familiar harbor feel unreliable. The first passage teaches the map. The second asks how far ahead you can think.</p><br>
+<p>The chart borrows its symbols from Beacon and the limited palette of the night ferry poster. A written tide forecast keeps the interruption fair. Someone steering by keyboard gets the same information and as much time as someone steering by touch.</p>
+</div></section>
+</main>
+<footer><div><div class="mono">Soundings Type &nbsp; / &nbsp; Jun Jang</div>
+<p>Independent portfolio study inspired by design coursework. AI-assisted type design, artwork, writing and development. All places and schedules in the project are fictional.</p></div>
+<nav aria-label="More"><a href="../../projects/soundings-type.html" target="_top">← Case study</a><a target="_blank" rel="noopener" href="Field-notes.pdf">Field notes ↗</a><a href="index.html#credits">Type credits</a><a href="#main">Back to top ↑</a></nav></footer>
+<script src="channel.js"></script></body></html>

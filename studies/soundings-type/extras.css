@@ -1,0 +1,45 @@
+.workbench,.seamap{display:grid;grid-template-columns:60% 40%;border-top:2px solid;border-bottom:2px solid}
+.preview,.sea{background:var(--sky);padding:38px var(--edge);min-width:0;display:grid;place-items:center}
+.preview{background:repeating-linear-gradient(-45deg,#102c400e 0 1px,transparent 1px 5px),var(--sky)}
+#poster{width:min(100%,430px);box-shadow:5px 9px 0 #102c4033;aspect-ratio:297/420}
+#poster svg,.sea svg{display:block;width:100%;height:auto}
+.settings,.pilot{padding:36px var(--edge);display:flex;flex-direction:column;gap:10px;align-self:center}
+.settings>label,.settings .controls label,.settings legend{font-weight:780;font-size:17px}
+.settings input[type=text],.settings input[type=time]{font-size:28px;font-weight:580;border-bottom:1px solid;width:100%;padding:0 0 .2em}
+.settings input[type=time]{margin-bottom:10px}
+.settings input[type=radio]{accent-color:var(--navy)}
+.settings small,.small{font-size:14px;margin-bottom:10px}
+.settings fieldset{border:0;padding:0;margin:0 0 14px;display:flex;flex-wrap:wrap;gap:5px 15px}
+.settings fieldset label{font-size:16px;padding:8px 0}
+.sea{padding:38px max(2vw,18px)}
+.sea svg{border:2px solid var(--navy)}
+.seamap{grid-template-columns:64% 36%}
+.pilot h2{font:400 clamp(35px,5vw,100px)/1 Book;letter-spacing:-.05em}
+.pilot #report{min-height:7.4em;max-width:32ch}
+.pad{display:grid;grid-template-columns:repeat(3,minmax(45px,1fr));gap:6px;width:min(100%,280px)}
+.pad button{font:600 25px/1.2 Port,sans-serif;background:var(--navy);color:var(--paper);padding:12px;border:2px solid var(--navy)}
+.pad button:hover{background:var(--sky);color:var(--navy)}
+.pad button:focus-visible{outline-color:var(--navy)}
+.pad .up{grid-column:2}
+.pad .up+button{grid-column:1}
+#reset{align-self:flex-start;font-size:16px;text-decoration:underline}
+[hidden]{display:none!important}
+.tour{padding:18px var(--edge) 56px}
+.tour article{padding:30px 0;border-top:1px solid;display:grid;gap:2vw;grid-template-columns:1fr 1.1fr}
+.tour h2{margin:.4em 0;font-size:clamp(32px,4vw,80px)}
+.tour article p{margin-bottom:.9em}
+.tour article p:last-child{margin-bottom:0}
+.tour .links{display:flex;gap:18px;flex-wrap:wrap;color:var(--navy)}
+.tour .links a{padding:.5em 0}
+.tour-note{background:var(--sky);padding:26px var(--edge)}
+.tour-note p{max-width:78ch}
+@media(max-width:800px){
+.workbench,.seamap,.tour article{grid-template-columns:1fr}
+.preview,.sea{padding-block:20px}
+.settings,.pilot{padding-block:22px}
+.pad{margin-inline:auto}
+.pilot #report{min-height:5.6em}
+#poster{width:min(100%,330px)}
+.tour article{gap:10px}
+.tour article h2{margin-bottom:8px}
+}
