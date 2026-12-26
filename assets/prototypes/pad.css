@@ -1,0 +1,108 @@
+/* The two printed faces keep their trim proportions at any viewport width. */
+.pad6 {
+  container-type: inline-size;
+  color: #143b4d;
+  font: 400 1.05rem/1.38 Atkinson, sans-serif;
+  margin-block: 1.6rem 0;
+}
+.pad6 [hidden] { display: none !important; }
+.pad6 .pad6-grid {
+  display: grid;
+  grid-template-areas: "cover page choices" "cover page tools";
+  grid-template-columns: minmax(0,1fr) minmax(0,1fr) minmax(255px,.93fr);
+  grid-template-rows: 1fr 1.65fr;
+  align-items: center;
+  gap: 1.45rem 2.8%;
+  padding: 3.5%;
+  background: #f9f7f1;
+}
+.pad6-grid > * { min-width: 0; }
+.pad6-prompt { grid-area: cover; }
+.pad6-prompt span { display: none; }
+.pad6-sheet { position: relative; grid-area: page; }
+.pad6-grid img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 105 / 164;
+  box-shadow: 0 2px 3px #143b4d12, 0 8px 17px #143b4d15;
+}
+.pad6-sheet canvas {
+  display: block;
+  position: absolute;
+  inset: 32.926829% 0 auto;
+  width: 100%;
+  height: 65.853659%;
+  cursor: crosshair;
+  touch-action: none;
+}
+.pad6 .pad6-tip {
+  position: absolute;
+  transform: translate(-50%,-50%);
+  width: 15px;
+  height: 15px;
+  border: 2px solid #143b4d;
+  box-shadow: 0 0 0 2px white;
+  border-radius: 50%;
+  pointer-events: none;
+}
+.pad6 .pad6-tip[data-inking] { background: #ef6b41; }
+.pad6 .pad6-choices, .pad6 .pad6-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.pad6 .pad6-choices { grid-area: choices; align-self: end; }
+.pad6 .pad6-tools { grid-area: tools; align-self: start; }
+.pad6 .pad6-grid button {
+  flex: 1 0 auto;
+  min-height: 44px;
+  border: 1px solid #143b4d;
+  padding: 8px 10px;
+  background: transparent;
+  color: #143b4d;
+  cursor: pointer;
+  font: 700 1rem/1.15 Atkinson,sans-serif;
+}
+.pad6 .pad6-grid button:enabled:hover { background: #c9e4e6; }
+.pad6 .pad6-grid button[aria-pressed=true] { background: #143b4d; color: #fff; }
+.pad6 .pad6-grid button[data-pad6-save] { background: #c9e4e6; }
+.pad6 .pad6-grid button[data-pad6-save]:hover { text-decoration: underline; }
+.pad6 .pad6-grid button:disabled { cursor: default; border-color: #8f9da0; color: #52616a; }
+.pad6 .pad6-grid :focus-visible { outline: 3px solid #143b4d; outline-offset: 2px; }
+.pad6 .pad6-grid canvas:focus-visible { outline-offset: -3px; }
+.pad6 .pad6-grid p { font: inherit; margin: 0 0 1.2rem; max-width: none; }
+.pad6 .pad6-grid details { margin-top: .8rem; font-size: 1rem; }
+.pad6 .pad6-grid summary { cursor: pointer; width: fit-content; font-weight: 600; padding-block: 6px; }
+.pad6 .pad6-status { display: block; font-size: 1rem; }
+.pad6 .pad6-status:not(:empty) { margin-top: .6rem; }
+@container (min-width: 871px) {
+  .pad6 .pad6-grid:has(.pad6-tools[hidden]) {
+    grid-template-areas: "cover page";
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    grid-template-rows: auto;
+    max-width: 790px;
+    margin-inline: auto;
+  }
+}
+@container (max-width: 870px) {
+  .pad6 .pad6-grid {
+    grid-template-areas: "choices choices" "cover page" "tools tools";
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    grid-template-rows: auto;
+    row-gap: 1rem;
+  }
+  .pad6 .pad6-grid p { margin-bottom: .7rem; }
+}
+@container (max-width: 535px) {
+  .pad6 .pad6-grid {
+    grid-template-areas: "choices" "cover" "page" "tools";
+    grid-template-columns: minmax(0,1fr);
+    padding: 12px;
+  }
+  .pad6 .pad6-grid button { padding-inline: 7px; }
+  .pad6 .pad6-prompt { display: flex; gap: 16px; align-items: center; }
+  .pad6 .pad6-prompt img { width: 60px; }
+  .pad6 .pad6-prompt span { display: block; font-size: 1.13rem; font-weight: 600; }
+  .pad6 .pad6-sheet { width: min(100%,360px); margin-inline: auto; }
+}

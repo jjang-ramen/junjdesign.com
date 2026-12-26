@@ -1,0 +1,77 @@
+.flip6 {
+  container-type: inline-size;
+  color: #171717;
+  font-family: Atkinson, sans-serif;
+}
+.flip6 .flip6-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: center;
+  gap: 28px;
+  max-width: 590px;
+  margin-inline: auto;
+}
+.flip6 .flip6-stack {
+  background: #cfe8dd;
+  aspect-ratio: 14 / 9;
+  margin-bottom: 7px;
+  box-shadow: 0 1px #8f9c96, 0 3px #e6ede8, 0 4px #a8b4af, 0 6px #eef1ed, 0 7px #a2afa9, 0 12px 16px -8px #17171735;
+}
+.flip6 .flip6-stack img { display: block; width: 100%; height: auto; }
+.flip6 .flip6-controls[hidden] { display: none; }
+.flip6 .flip6-controls { font-size: 1rem; line-height: 1.35; }
+.flip6 .flip6-direction {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: .36em;
+  font-size: clamp(1.65rem, 5cqi, 2.6rem);
+  font-weight: 300;
+  line-height: 1.08;
+  letter-spacing: -.035em;
+}
+.flip6 .flip6-direction strong { font-weight: 800; }
+.flip6[data-reverse] .flip6-direction { flex-direction: row-reverse; justify-content: flex-end; }
+.flip6 .flip6-controls p { margin: 12px 0 24px; max-width: 38ch; font-size: 1.07rem; line-height: 1.42; }
+.flip6 .flip6-readout, .flip6 .flip6-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+}
+.flip6 .flip6-readout { font-variant-numeric: tabular-nums; }
+.flip6 .flip6-readout b { font-weight: 700; }
+.flip6 .flip6-controls input {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  margin: 0 0 12px;
+  height: 44px;
+  accent-color: #171717;
+  color: #171717;
+  cursor: ew-resize;
+}
+.flip6 .flip6-actions button {
+  flex: 1 1 7rem;
+  padding: 10px 12px;
+  min-height: 48px;
+  border: 1.5px solid #171717;
+  border-radius: 0;
+  font: 650 1rem/1.3 Atkinson, sans-serif;
+  cursor: pointer;
+  background: transparent;
+  color: #171717;
+}
+.flip6 .flip6-actions .flip6-play { background: #171717; color: #f8f7f3; }
+.flip6 .flip6-actions button[aria-pressed=true] { background: #cfe8dd; }
+.flip6 .flip6-actions button:hover { text-decoration: underline; text-underline-offset: 4px; }
+.flip6 .flip6-controls :is(button,input):focus-visible { outline: 3px solid #171717; outline-offset: 4px; }
+.flip6 .flip6-status:not(:empty) { margin-top: 14px; }
+@container (min-width: 700px) {
+  .flip6 .flip6-layout:has(.flip6-controls:not([hidden])) {
+    max-width: 1100px;
+    grid-template-columns: minmax(0, 1.42fr) minmax(290px, 1fr);
+    gap: 6cqi;
+  }
+}
