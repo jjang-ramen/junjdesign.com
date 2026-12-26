@@ -118,7 +118,7 @@
 .j-feature-art:hover img { transform: translateY(-6px); }
 .j-feature--brainnow .j-feature-art { padding-inline: 20px; }
 .j-feature--brainnow .j-feature-art::before { border-radius: 0; transform: rotate(45deg); width: 240px; height: 240px; border-width: 30px; }
-.j-feature--lego-zine .j-feature-art::before { border-radius: 0; width: 300px; height: 300px; border-width: 1px; transform: rotate(12deg); }
+
 .j-feature figcaption { min-height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 20px; font-size: 11px; line-height: 1.6; padding: 14px 0; border-top: 1px solid var(--dark-rule); }
 .j-feature figcaption>span { max-width: 24ch; color: var(--quiet); }
 .j-feature figcaption a { text-decoration: none; font: 17px/1.3 Atkinson, sans-serif; text-align: right; }
@@ -150,7 +150,7 @@
 .j-work--brainnow .j-work-art { background: #e7c7d1; }
 .j-work--finland-literacy-lab .j-work-art { background: #a9cbc8; aspect-ratio: 1.07; }
 .j-work--mbc .j-work-art { background: #cedfe1; }
-.j-work--lego-zine .j-work-art { background: #d0d4c9; aspect-ratio: 1.48; }
+
 .j-work--scialo-rollout .j-work-art { background: #b7c0ac; }
 .j-work--optical-illusion .j-work-art { background: var(--yellow); aspect-ratio: 1.5; }
 .j-work--epic-chaos .j-work-art { background: #343a35; }
@@ -428,3 +428,43 @@
   .j-feature-controls button[data-feature-select] { display: flex; flex-direction: column; align-items: start; }
   .j-feature--second-look figcaption a { white-space: nowrap; }
 }
+
+/* Studio selection. Keep the existing header, colors, typography and controls. */
+.j-feature--half-ticket .j-feature-art,.j-feature--scialo-rollout .j-feature-art{overflow:hidden}
+.j-feature--half-ticket .j-feature-art::before,.j-feature--scialo-rollout .j-feature-art::before,.j-feature--brainnow .j-feature-art::before{display:none}
+.j-feature--half-ticket .j-feature-art{padding:0;text-decoration:none;container-type:size}
+.j-feature--half-ticket .ticket-pile{width:min(91cqw,85cqh);transition:transform .32s ease}
+.j-feature--half-ticket .j-feature-art:hover .ticket-pile{transform:rotate(-3deg)}
+.j-feature--half-ticket .ticket-pile>div{font-family:JDisplay,Atkinson,sans-serif}
+.j-feature--scialo-rollout .j-feature-art img{transform:rotate(-3deg);max-width:95%;max-height:93%}
+.j-feature--scialo-rollout .j-feature-art:hover img{transform:none}
+.hc-screens{display:grid;width:100%;height:100%;grid-template-columns:2.88fr 1fr;align-items:center;gap:3%}
+.hc-screens img:first-child,.hc-screens img:last-child{width:100%;height:auto;min-width:0;object-fit:contain;max-height:100%;box-shadow:0 6px 14px #33112226}
+.j-feature-art .hc-screens{height:auto}
+.j-feature--brainnow .j-feature-art{padding-inline:5%}
+.j-selected .j-section-head .j-text-link{font:500 17px/1.5 Atkinson,sans-serif;letter-spacing:0;color:var(--yellow);min-height:40px}
+.j-selected .j-work-art.hc-half-ticket{background:#2d305d;gap:3%;padding:4%;aspect-ratio:1.31}
+.hc-half-ticket img{max-width:46%;object-fit:contain;height:auto;max-height:100%}
+.j-selected .j-work--brainnow .j-work-art,.j-selected .j-work--scialo-rollout .j-work-art{aspect-ratio:1.18;padding:6%}
+.j-selected .j-work--mbc .j-work-art{aspect-ratio:1.53;padding:4%}
+.j-selected .j-bird-art{padding:5% 10%}
+.j-selected .j-work--soundings-type .nu-art{aspect-ratio:1.12}
+.j-selected .j-work--soundings-type .nu-art.nu-soundings-type img{width:43%}
+.j-selected .j-work-caption>p:not([class]){font-size:clamp(17px,1.43vw,21px);line-height:1.42;color:var(--chalk);margin-top:14px}
+.j-selected .j-work-caption .j-contribution{color:var(--quiet);font-size:16px}
+.j-selected .j-bird-copy>p:not([class]){font-size:clamp(17px,1.43vw,21px)}
+.hc-play .wrap,.hc-play .wrap>div+div{display:flex;flex-wrap:wrap;gap:28px;align-items:center;justify-content:space-between}
+.hc-play .wrap>div+div{gap:24px}
+.hc-play .wrap p{margin-top:16px;max-width:42ch;line-height:1.45;color:var(--quiet)}
+.hc-play .j-lucky{margin:0}
+.j-feature-controls button[data-feature-select]{text-align:center;align-items:center;justify-content:center;font:500 14px/1.23 Atkinson,sans-serif;min-height:53px}
+@media(max-width:700px){
+ .j-feature-controls button[data-feature-select]{font-size:clamp(13px,3.6vw,15px);padding:8px 3px}
+ .j-selected .j-section-head p{margin-top:10px}
+ .j-selected .j-work--brainnow .j-work-art,.j-selected .j-work--scialo-rollout .j-work-art{aspect-ratio:1.35}
+ .j-selected .j-work--soundings-type .nu-art{aspect-ratio:1.25}
+ .hc-play .wrap>div+div{gap:14px 24px}
+ .j-feature figcaption>span{max-width:17ch}
+}
+@media(prefers-reduced-motion:reduce){.j-feature--half-ticket .ticket-pile{transition:none}}
+
