@@ -29,7 +29,7 @@
       "#CFE8DD"
     ],
     "type": "Atkinson Hyperlegible Next variable font; weight 200–800.",
-    "status": "Self-initiated typography and interface experiment. Creative direction and iterative review with AI-assisted artwork, code, and production.",
+    "status": "Self-initiated typography and interface experiment. Creative direction, prototyping and iterative review.",
     "outputs": [
       "Three A3 type specimens",
       "Variable-type interface",
@@ -39,7 +39,7 @@
     "demo": "Type instrument",
     "scope": "The exported live-text SVG uses an OFL font included with the source package.",
     "visualDevelopment": "Repetition, distortion, and orbit treat letters as physical material. The specimen series contrasts a repeated whisper, an oversized shout, and an open circular reading; the instrument adds wave, echo, and orbit arrangements.",
-    "developmentContext": "Creative direction and iterative review with AI-assisted artwork, code, and production."
+    "developmentContext": "Creative direction, prototyping and iterative review."
   },
   "artwork": [
     {

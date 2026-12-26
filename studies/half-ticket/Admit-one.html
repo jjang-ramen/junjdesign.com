@@ -46,7 +46,7 @@ footer{padding:1rem 0 0;gap:16px}footer a{color:#d9f04a;text-underline-offset:4p
 <g id="tab"><rect x="628" y="115" width="201" height="310" fill="#d9f04a"/><text x="775" y="385" transform="rotate(-90 775 385)" font-size="117">A01</text></g></g></g>
 <g id="chips" fill="#fff5e1"></g></svg>
 <nav aria-label="Motion controls"><button id="play">Play</button><button id="reset">Restart</button><input id="time" aria-label="Time in seconds" type="range" min="0" max="7" value="0" step=".01"><output id="clock">0.0 s</output></nav>
-<div class="counter"><p>Choose a seat</p><div class="choices"><label for="row">Row<select id="row"><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option><option>F</option></select></label><label for="seat">Seat<select id="seat"><option>01</option><option>02</option><option>03</option><option>04</option><option>05</option><option>06</option><option>07</option><option>08</option></select></label></div><button id="souvenir">Save <span id="ticketNumber">Seat A01</span> as SVG ↓</button></div><footer><a href="../../projects/half-ticket.html" target="_top">← Half Ticket case study</a><span>Jun Jang &nbsp; / &nbsp; Independent, AI-assisted identity study</span><a target="_blank" rel="noopener" href="OFL-dmsans.txt">DM Sans licence</a></footer></main>
+<div class="counter"><p>Choose a seat</p><div class="choices"><label for="row">Row<select id="row"><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option><option>F</option></select></label><label for="seat">Seat<select id="seat"><option>01</option><option>02</option><option>03</option><option>04</option><option>05</option><option>06</option><option>07</option><option>08</option></select></label></div><button id="souvenir">Save <span id="ticketNumber">Seat A01</span> as SVG ↓</button></div><footer><a href="../../projects/half-ticket.html" target="_top">← Half Ticket case study</a><span>Jun Jang &nbsp; / &nbsp; Independent identity study</span><a target="_blank" rel="noopener" href="OFL-dmsans.txt">DM Sans licence</a></footer></main>
 <script>
 const $=id=>document.getElementById(id),ns='http://www.w3.org/2000/svg';
 function dot(id){let q=document.createElementNS(ns,'circle');$(id).append(q);return q}
@@ -119,7 +119,7 @@ function stubSVG(r,s) {
   for(let i=0;i<6;i++)tear+='V'+(130+i*51)+'a13 13 0 0 0 0 26';
   return '<svg xmlns="http://www.w3.org/2000/svg" width="140.6mm" height="62mm" viewBox="126 115 703 310">'+
     '<title>Half Ticket, Rex Cinema, seat '+id+'</title>'+
-    '<desc>Fictional ticket. Independent AI-assisted design study by Jun Jang. DM Sans by the DM Sans Project Authors.</desc>'+
+    '<desc>Fictional ticket. Independent design study by Jun Jang. DM Sans by the DM Sans Project Authors.</desc>'+
     '<path fill="#fff5e1" d="M126 115H628'+tear+'V425H126Z"/>'+
     '<path fill="'+swatches[r]+'" d="M829 115H628'+tear.replaceAll('0 0 0 0 26','0 0 1 0 26')+'V425H829Z"/>'+
     '<g fill="#151951">'+line('THE REX',165,173,17,true)+line('03 MAY   /   19.30',581,173,17,true,true)+

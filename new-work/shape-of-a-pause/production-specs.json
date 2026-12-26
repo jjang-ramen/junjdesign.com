@@ -29,7 +29,7 @@
       "#592C58"
     ],
     "type": "Fraunces editorial display, Atkinson Hyperlegible Next poster headings, and DM Sans interface captions.",
-    "status": "Self-initiated generative graphic-design study. Creative direction and iterative review with AI-assisted artwork, code, and production.",
+    "status": "Self-initiated generative graphic-design study. Creative direction, prototyping and iterative review.",
     "outputs": [
       "Three A3 generative posters",
       "Recorded seed and rule definitions",
@@ -39,7 +39,7 @@
     "demo": "Generative poster instrument",
     "scope": "Deterministic local generation; all controls and downloads work without an external service.",
     "visualDevelopment": "Fold, Drift, and Interference introduce different wave structures around a protected empty interval. Curvature and density create more complex fields, including a reversed dark composition; recorded settings reproduce each poster.",
-    "developmentContext": "Creative direction and iterative review with AI-assisted artwork, code, and production."
+    "developmentContext": "Creative direction, prototyping and iterative review."
   },
   "artwork": [
     {
