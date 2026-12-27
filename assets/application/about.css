@@ -43,3 +43,47 @@
   .jj-reach { gap:10px 22px; }
   .jj-reach a:first-child { gap:18px; }
 }
+.jj-night {
+  display:grid;
+  grid-template-columns:minmax(0,.96fr) minmax(0,1fr);
+  grid-template-areas:"title story" "dice story";
+  grid-template-rows:auto 1fr;
+  column-gap:9%;
+  padding-block:clamp(36px,4.6vw,78px) 22px;
+  border-top:1px solid #a1a89e;
+}
+.jj-night h2 { grid-area:title; font-size:clamp(44px,5.8vw,86px); line-height:1; letter-spacing:-.045em; }
+.jj-night h2 span { color:var(--blue); }
+.jj-table { grid-area:story; }
+.jj-table>p { font-size:clamp(22px,2.1vw,32px); line-height:1.26; font-weight:500; letter-spacing:-.018em; text-wrap:balance; }
+.jj-table dl { margin-top:clamp(25px,2.5vw,43px); }
+.jj-table dl>div { border-top:1px solid var(--line); padding:17px 0; }
+.jj-table dl>div:last-child { padding-bottom:0; }
+.jj-table dt { font-weight:650; font-size:clamp(19px,1.7vw,23px); line-height:1.25; letter-spacing:-.02em; }
+.jj-table dd { font-size:clamp(17px,1.4vw,20px); margin:5px 0 0; line-height:1.42; text-wrap:pretty; }
+.jj-dice { grid-area:dice; align-self:center; color:var(--graphite); display:grid; justify-items:start; margin-top:20px; }
+.jj-board { display:block; width:min(100%,406px); height:auto; }
+.jj-die { transform-box:fill-box; transform-origin:center; transform:rotate(-9deg); }
+.jj-roll { display:flex; gap:12px 21px; flex-wrap:wrap; align-items:center; margin-top:16px; }
+.jj-roll[hidden] { display:none; }
+.jj-roll button { padding:10px 16px; display:inline-flex; gap:18px; align-items:center; min-height:48px; font-size:17px; font-weight:600; border:none; background:var(--graphite); color:#fff; }
+.jj-roll button span { font-size:24px; line-height:1; }
+.jj-roll button:hover { background:var(--yellow); color:var(--graphite); }
+.jj-roll p { font-size:16px; color:var(--ink); font-variant-numeric:tabular-nums; }
+@media(max-width:800px){
+  .jj-night { grid-template-columns:1fr; grid-template-areas:"title" "dice" "story"; row-gap:24px; padding-bottom:15px; }
+  .jj-dice { margin-top:0; justify-items:center; }
+  .jj-board { width:min(95%,330px); }
+  .jj-roll { justify-content:center; margin-top:8px; gap:12px; width:100%; }
+  .jj-roll p { min-width:12em; }
+  .jj-table dl>div { padding-block:14px; }
+}
+@media(max-width:480px) {
+  .jj-roll { flex-direction:column; gap:9px; }
+  .jj-roll p { text-align:center; }
+  .jj-hello .jj-reach { column-gap:18px; }
+}
+@media print {
+  .jj-night { break-inside:avoid; }
+  .jj-roll { display:none; }
+}
