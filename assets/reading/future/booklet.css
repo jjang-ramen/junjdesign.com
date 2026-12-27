@@ -1,0 +1,22 @@
+/* Keep the full portrait leaf visible. Position the response inside the blank field. */
+#prototype .writing-board {padding:6% 9%; background:#d3bfaf}
+#prototype .writing-page {width:min(100%,390px);aspect-ratio:148.5/210;margin:auto;position:relative;container-type:inline-size;background:white;box-shadow:1px 6px 16px #44281324}
+#prototype .writing-page span {position:absolute;inset:43% 15% auto;font:italic 4.9cqw/1.36 var(--reading);color:#3a2d27;overflow-wrap:anywhere}
+#prototype .fp-write h2 {color:var(--accent);font-size:clamp(42px,4.8vw,76px)}
+#prototype .fp-write .fp-chapter {color:var(--accent)}
+#prototype .fp-write .fp-buttons {margin-top:14px}
+#prototype .fp-inner.book-open {grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);padding-bottom:0}
+#prototype .fp-inner.book-cover {grid-template-columns:minmax(0,1fr) minmax(0,1.4fr)}
+#prototype .book-cover .fp-download {padding-block:7px}
+#prototype .fp-plate img {aspect-ratio:3/2}
+@media(max-width:760px) {
+  #prototype .fp-inner.fp-write {row-gap:15px}
+  #prototype .fp-write .fp-options {margin:0}
+  #prototype .fp-write .fp-chapter {margin:0;min-height:44px;display:flex;align-items:center}
+  #prototype .fp-write .writing-board {order:5;padding:6% 10%}
+  #prototype .fp-write .fp-response {order:4}
+  #prototype .fp-write .fp-buttons {order:6;margin:0}
+  #prototype .fp-write .fp-buttons:has(button[hidden]) {display:none}
+  #prototype .fp-write .fp-options button {min-width:0;font-size:clamp(16px,4vw,19px)}
+  #prototype .book-cover figure {order:-1}
+}
