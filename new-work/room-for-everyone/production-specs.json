@@ -1,4 +1,15 @@
 {
+  "portfolioFiles": [
+    {
+      "file": "assets/prototypes/room/Room-for-Everyone-Corner.pdf",
+      "trimMm": [
+        210.0,
+        297.0
+      ],
+      "pages": 4,
+      "bleedMm": 0
+    }
+  ],
   "project": {
     "slug": "room-for-everyone",
     "title": "Room for Everyone",
@@ -245,7 +256,7 @@
       "useCaption": "The portrait format gives the arrow a dark panel and the destination a separate reading field. The icon and text identify the same place together.",
       "actionTitle": "Point to the next room.",
       "actionCopy": "Choose a destination, arrow direction, and portrait or blade format. The composer keeps their positions consistent and exports a vector sign.",
-      "productionNote": "Six A3 portrait signs, three 400 × 120 mm blades, and an A4 placement study use the same pictogram paths. RGB proofs include 3 mm bleed. Full-size proofs, lighting checks, and local accessibility review are required before installation."
+      "productionNote": "Six A3 portraits and three 400 × 120 mm blades pair each name with a pictogram. The A4 plan shows possible sign locations. The 1:12 paper model lets you turn one blade and compare sightlines. Lighting and legibility need full-scale checks."
     },
     "figures": {
       "visual-development": [

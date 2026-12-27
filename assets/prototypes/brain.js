@@ -21,7 +21,7 @@
   const info = [
     ['A familiar face','The illustration opens the page. Below it, animals turn the letters in ENGLISH into a landscape.'],
     ['Two stages, one decision','Navy and violet separate the sets. Each photograph shows everything a parent would unpack.'],
-    ['Fifteen materials','Select a cover to go straight to its description. Each card pairs the name with a count.'],
+    ['Fifteen materials','Pick a tile to jump to its description. The book and card sets show their counts.'],
     ['Inside the set','A small strip keeps the whole set in reach. Choose a thumbnail to change materials.'],
     ['A smaller shelf','The coral grid holds nine choices. Pick an activity to see how it works.'],
     ['From words to sentences','The same grid opens onto a second run of books, games and practice tools.'],

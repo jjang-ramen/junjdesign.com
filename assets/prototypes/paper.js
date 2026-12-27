@@ -16,11 +16,15 @@
       const a = Number(angle.value), shown = !mask.hidden;
       degrees.value = a + '°';
       mask.style.transform = 'rotate(' + a + 'deg)';
-      const name = signs[Math.floor(a/30) % 12];
+      const index = Math.floor(a / 30) % 12;
+      const name = signs[index], center = index * 30 + 15;
+      const left = signs[(index + (a % 30 < 15 ? 11 : 0)) % 12];
+      const right = signs[(index + (a % 30 < 15 ? 0 : 1)) % 12];
       const text = !shown ? (sun ? 'The complete solar collage.' : 'All twelve signs around Earth.')
-        : sun ? 'The Sun stays in view. Try 0° for the figure at the top.'
-          : a % 30 === 0 ? 'The window straddles two signs. Turn 15° to center one.'
-            : name + ' is in view. Each sign spans 30°.';
+        : sun ? (a % 360 === 0 ? 'Hermes is in the window above the Sun.' : 'Turn to 0° to frame Hermes above the Sun.')
+          : a === center ? 'The window is centered on ' + name + '. Each sign spans 30°.'
+            : (Math.abs(a % 30 - 15) > 1 ? left + ' and ' + right + ' share the window. ' : '') +
+              'Turn to ' + center + '° to center ' + name + '.';
       if (caption.textContent !== text) caption.textContent = text;
       disc.setAttribute('aria-label', (sun ? 'Sun collage. ' : 'Earth chart. ') + text);
       angle.setAttribute('aria-valuetext', a + ' degrees' + (sun || a%30===0 ? '' : ', ' + name));

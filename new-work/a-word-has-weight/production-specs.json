@@ -1,4 +1,15 @@
 {
+  "portfolioFiles": [
+    {
+      "file": "assets/prototypes/voice/A-Word-Has-Weight-Flipbook.pdf",
+      "trimMm": [
+        210.0,
+        297.0
+      ],
+      "pages": 4,
+      "bleedMm": 0
+    }
+  ],
   "project": {
     "slug": "a-word-has-weight",
     "title": "A Word Has Weight",
@@ -34,7 +45,7 @@
       "Three A3 type specimens",
       "Variable-type interface",
       "SVG specimen export",
-      "Preset comparison sheet"
+      "24-leaf flipbook and alignment study"
     ],
     "demo": "Type instrument",
     "scope": "The exported live-text SVG uses an OFL font included with the source package.",
@@ -146,7 +157,7 @@
       "useCaption": "Oversized letterforms push into the specimen’s edges. Repeated outlines leave an echo beneath them, turning the familiar greeting into a graphic field.",
       "actionTitle": "Give the word a body.",
       "actionCopy": "Write a phrase, adjust its weight and spacing, then choose a straight, wave, echo, or orbit form. Save the resulting type specimen.",
-      "productionNote": "Three A3 specimens use editable outlined artwork. The interactive export keeps live type and records its settings; Atkinson Hyperlegible Next is supplied with its OFL license. Print PDFs carry 3 mm bleed and require a printer-specific profile."
+      "productionNote": "Three A3 specimens have 3 mm of bleed. The SVG keeps live type and records the settings. Install Atkinson Hyperlegible Next to preserve the spacing. The flipbook fits on four A4 sheets at actual size."
     },
     "figures": {
       "visual-development": [

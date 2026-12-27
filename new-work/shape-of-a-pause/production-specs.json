@@ -1,4 +1,15 @@
 {
+  "portfolioFiles": [
+    {
+      "file": "assets/prototypes/pause/Shape-of-a-Pause-Study.pdf",
+      "trimMm": [
+        210.0,
+        297.0
+      ],
+      "pages": 4,
+      "bleedMm": 0
+    }
+  ],
   "project": {
     "slug": "shape-of-a-pause",
     "title": "The Shape of a Pause",
@@ -146,7 +157,7 @@
       "useCaption": "The Fold poster gives curved strokes a common interval to stop at. Their rhythm changes across the width while the unmarked center stays open.",
       "actionTitle": "Change what surrounds it.",
       "actionCopy": "Choose a wave structure and adjust seed, density, gap, and curve tension. Save a vector field whose settings can be repeated exactly.",
-      "productionNote": "Three A3 posters record their mode, seed, density, gap, and tension. Native artwork and browser generation share the same path rule. RGB vector proofs include 3 mm bleed; check how fine strokes reproduce on the chosen stock."
+      "productionNote": "Each A3 print lists the mode, seed and line count. The three presets restore all five settings. The vector proofs include 3 mm of bleed on every edge."
     },
     "figures": {
       "visual-development": [
@@ -162,5 +173,28 @@
         "Unbounded strokes, regular repetition, and a protected gap compare three ways of organizing a generative field."
       ]
     }
-  }
+  },
+  "printPresets": [
+    {
+      "mode": "Fold",
+      "seed": 17,
+      "density": 38,
+      "gapPercent": 22,
+      "tension": 65
+    },
+    {
+      "mode": "Drift",
+      "seed": 41,
+      "density": 54,
+      "gapPercent": 22,
+      "tension": 78
+    },
+    {
+      "mode": "Interference",
+      "seed": 83,
+      "density": 72,
+      "gapPercent": 22,
+      "tension": 55
+    }
+  ]
 }

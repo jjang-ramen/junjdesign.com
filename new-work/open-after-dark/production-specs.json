@@ -1,4 +1,15 @@
 {
+  "portfolioFiles": [
+    {
+      "file": "assets/prototypes/night/Open-After-Dark-Exhibition.pdf",
+      "trimMm": [
+        210.0,
+        297.0
+      ],
+      "pages": 4,
+      "bleedMm": 0
+    }
+  ],
   "project": {
     "slug": "open-after-dark",
     "title": "Open After Dark",
@@ -34,7 +45,7 @@
       "Three A3 posters",
       "Vector contour master",
       "Three-state poster instrument and SVG export",
-      "Static reduced-motion composition"
+      "Tabletop exhibition and viewfinder"
     ],
     "demo": "Day-to-night poster",
     "scope": "A fictional exhibition; no event attendance or production outcome is claimed.",
