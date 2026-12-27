@@ -53,7 +53,7 @@
 .rex-slide label{display:flex;align-items:center;gap:1rem;font-size:1rem;font-weight:650;margin-top:18px}
 .rex-slide input{flex:1;width:0;min-width:0;height:44px;cursor:ew-resize;accent-color:#151951;background:transparent}
 .rex-slide output{display:block;text-align:center;font-weight:bold;font-size:1.1rem}
-.bench .rex-baseline{padding:var(--sc) 0;border-bottom:4px dotted #151951}
+.bench .rex-baseline{padding:var(--sc) 0;}
 .rex-baseline h3{color:#621b39}
 .bench-switch{display:flex;gap:0;margin:1.45rem 0}
 .bench-switch button{padding:.6em 1.1em;border:2px solid #621b39;font-weight:700;color:#621b39;font-size:1rem}
@@ -111,3 +111,5 @@
   .focus-screen{width:52%}
   .focus-deck .bench-wrap{gap:1.1rem}
 }
+
+.bench .bench-wrap.rex-rule{display:block;height:auto}

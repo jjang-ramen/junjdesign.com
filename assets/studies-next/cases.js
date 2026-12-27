@@ -29,7 +29,10 @@ const bar=q('.sn-bar');
 if(bar){
     q('.sn-math-keys').hidden=false;
     all('[data-pieces]').forEach(b=>b.addEventListener('click',()=>{
-        const n=Number(b.dataset.pieces);bar.style.setProperty('--n',String(n));bar.setAttribute('aria-label',n/2+' of '+n+' pieces shaded. Exactly one half.');
+        const n=Number(b.dataset.pieces);all('[data-strip]').forEach(plate=>{
+            plate.hidden=Number(plate.dataset.strip)!==n;
+        });
+        bar.setAttribute('aria-label',n/2+' of '+n+' pieces shaded. Exactly one half.');
         all('[data-pieces]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
     }));
 }

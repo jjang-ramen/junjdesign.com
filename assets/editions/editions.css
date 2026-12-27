@@ -11,37 +11,9 @@
 /* Ticket desk */
 .paper-half-ticket{--bg:#fff5e1;color:#151951}.ht-start,.cinema{background:#151951;color:#fff5e1;overflow:hidden}.ht-start .spread,.port .spread,.stage-door .spread,.record-room .spread{display:grid;align-items:center;grid-template-columns:1fr 1fr;gap:4%;padding-block:var(--pad)}
 .edition .ht-start h1{font:normal clamp(85px,12.6vw,211px)/.86 var(--heavy);letter-spacing:-.078em}.edition .ht-sub{color:#dfef35;font-weight:600;font-size:clamp(21px,2.2vw,37px);margin-top:36px}.ht-start p{max-width:32ch}.ht-start p+p{margin-top:10px}.ht-start .jump{color:#ffb8cb}
-.ticket-pile{width:100%;position:relative;aspect-ratio:1/1.02;container-type:inline-size;pointer-events:none;isolation:isolate;color:#151951}
-.ticket-pile>div{position:absolute;width:82%;height:27%;left:5%;top:0%;transform:rotate(var(--turn));font:normal 3cqw/1 var(--heavy,JDisplay);background:var(--card);display:flex;box-shadow:0 1.5cqw 0 #05093666;clip-path:polygon(0% 7%,3% 7%,3% 0,96% 0,96% 7%,100% 7%,100% 93%,96% 93%,96% 100%,3% 100%,3% 93%,0 93%)}.ticket-pile>div:nth-child(2){top:24.5%;left:14%}.ticket-pile>div:nth-child(3){top:49%;left:1%}.ticket-pile>div:nth-child(4){top:73.5%;left:13%}
-/* Perforate the ticket itself. A dotted border on the rotated, vertical
-   seat number can vanish on mobile. Keep whole dots and a clear gap. */
-.ticket-pile>div{
-  --stub-width:24%;
-  --hole:clamp(2.5px,.86cqw,4px);
-  --pitch:clamp(5px,1.8cqw,8px);
-}
-.ticket-pile>div::after{
-  content:"";
-  position:absolute;
-  top:0;
-  bottom:0;
-  right:calc(var(--stub-width) - var(--hole) / 2);
-  width:var(--hole);
-  background:radial-gradient(circle closest-side,#151951 82%,transparent 100%)
-             center / 100% var(--pitch) no-repeat round;
-}
-/* Keep type on the same baseline as the labels grow on small cards.
-   Leave clearance for the descender on F08 above the angled A01. */
-.stub-text{flex:1;min-width:0;padding:2.2cqw 4cqw}
-.stub-text strong{position:absolute;left:4cqw;top:5.9cqw;font-weight:400;font-size:18cqw;letter-spacing:-.075em;line-height:.93}
-.ticket-pile>div:nth-child(3) .stub-text strong{top:5cqw}
-.ticket-pile>div:nth-child(4){top:75.2%}
-.stub-text span:first-child{position:absolute;left:4cqw;top:2.2cqw;font-size:max(3cqw,min(7.5px,3.7cqw))}
-.stub-text span:last-child{font:600 max(2.6cqw,min(7.5px,3.7cqw))/1 Atkinson;position:absolute;right:28%;top:2.4cqw}
-.stub-seat{display:grid;place-items:center;flex:0 0 var(--stub-width);width:var(--stub-width);writing-mode:vertical-rl;transform:rotate(180deg);font-size:9.2cqw}
-@media(forced-colors:active){
-  .ticket-pile>div::after{background:none;border-left:2px dotted CanvasText}
-}
+/* Illustrator plates. The wrapper fits the existing gallery slot. */
+.ticket-pile{display:block;width:100%;pointer-events:none}
+.ticket-pile img,.j-feature--half-ticket .ticket-pile img,.j-work .ticket-pile img{display:block;width:100%;height:auto;box-shadow:none;transform:none}
 .rex-wall,.ship-prints,.ghost-tickets,.lp-row{display:grid;grid-template-columns:repeat(3,1fr);gap:2vw}.rex-wall figure,.ht-fold figure,.last-show figure,.lp-row figure,.ghost-run figure,.ship-prints figure,.last-show figure{box-shadow:0 7px 23px #211b281e}.cinema .spread,.theatre .spread,.port-deck .spread,.album .spread{padding-block:var(--pad)}.cinema h2{color:#ffafcc}.ht-press,.flip-side,.cafe-menu,.keepsake,.diary,.letter-room{display:grid;grid-template-columns:.85fr 1fr;gap:9%;align-items:center}.ht-press h2{font-size:clamp(64px,9vw,152px)}.ht-press .proof-links{flex-direction:column;align-items:start;gap:16px}.last-show{width:100%;max-width:510px}.ht-last{background:#ffb6cc;padding-block:var(--pad)}.ht-fold{display:grid;grid-template-columns:1.12fr 1fr;gap:var(--gap);align-items:center}
 /* Working harbor */
 .paper-soundings-type{--bg:#f4f0dc;color:#102c40}.port{background:#a6d6e4}.port h1{font-size:clamp(60px,9.7vw,162px);line-height:.94}.port p{max-width:30ch}.port .spread{grid-template-columns:1.2fr 1fr}.dial{background:#ff5b29;aspect-ratio:1/1;display:flex;flex-direction:column;justify-content:center;align-items:center;container-type:inline-size}.dial>span{font:normal 75cqw/1 SpliceJJ,monospace;font-variation-settings:"SPLC" 66;display:block}.dial label{display:flex;justify-content:space-between;align-items:center;background:#102c40;color:#f4f0dc;padding:12px 5%;width:90%;font-weight:600;font-size:clamp(15px,3.8cqw,24px)}.dial input{width:48%;accent-color:#f6dc50;cursor:ew-resize}.ship-key{display:grid;grid-template-columns:repeat(3,1fr);gap:2vw;margin:25px 0}.ship-key p+p{margin:0}.ship-key strong{display:block;font-size:1.25em}.port-deck{background:#102c40;color:#fff;--over:#f6dc50;--over-ink:#102c40}.port-deck .launch-link,.port-deck h2{color:#f6dc50}.berths{margin-bottom:25px}

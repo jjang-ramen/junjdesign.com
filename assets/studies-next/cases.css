@@ -63,12 +63,13 @@
 .sn-turn p{font-size:1rem;font-weight:650}
 .sn-booknote{display:grid;align-items:center;color:#203d63;grid-template-columns:1fr 2fr;gap:var(--space)}
 .sn-booknote h2,.sn-booknote+.sn-run h2{font-family:var(--serif);font-weight:400}
-.sn-seal{display:grid;place-items:center;font-size:clamp(18px,1.9vw,33px);font-weight:650;letter-spacing:.05em;border:8px double currentColor;aspect-ratio:1;width:80%;max-width:285px;border-radius:50%;color:#a33a2d;transform:rotate(-13deg);margin:auto}
+.sn-seal{display:block;width:80%;height:auto;max-width:285px;margin:auto}
 /* A fixed whole. */
 .sn-math{background:#f5d34b;color:#213f77;padding:var(--pad) 0}
 .sn-math h1{font:780 clamp(50px,13vw,200px)/.93 Atkinson,sans-serif;letter-spacing:-.06em}
-.sn-bar{--n:2;position:relative;margin:var(--space) 0 19px;display:block;height:clamp(82px,12vw,187px);background:linear-gradient(to right,#d64a2f 50%,#fff 50%);border:3px solid #213f77}
-.sn-bar i{display:block;position:absolute;inset:0;background:linear-gradient(to right,transparent calc(100% - 2px),#213f77 0) 0 0 / calc(100% / var(--n)) 100%}
+.sn-bar{margin:var(--space) 0 19px}
+.sn-bar picture:not([hidden]),.sn-bar img{display:block;width:100%;height:auto}
+.sn-bar [hidden]{display:none}
 .sn-math-keys{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:clamp(19px,3.8vw,62px);font-weight:750}
 .sn-math-keys button{font:inherit;line-height:1.05;border:0;padding:10px 16px}
 .sn-math-keys button[aria-pressed=true],.sn-math-keys button:hover{background:#213f77;color:white}
@@ -77,7 +78,7 @@
 .sn-case-equal .sn-prints h2{color:#213f77;font-family:Atkinson,sans-serif}
 /* Repair bench, with a perforated seam. */
 .sn-workshop{background:#e2d6fa;color:#30233e;padding-top:var(--pad)}
-.sn-seam{display:grid;grid-template-columns:1fr 1fr;gap:var(--space);align-items:center;border-bottom:4px dashed #30233e;padding-bottom:var(--space)}
+.sn-seam{display:grid;grid-template-columns:1fr 1fr;gap:var(--space);align-items:center;padding-bottom:var(--space)}
 .sn-seam h1{font:800 clamp(76px,14vw,210px)/.82 Atkinson,sans-serif;letter-spacing:-.065em}
 .sn-loop{width:clamp(150px,16vw,238px);mix-blend-mode:multiply;margin:0 0 5px -1.6%}
 .sn-seam .sn-lead{font-size:clamp(19px,2.1vw,34px)}
@@ -92,7 +93,7 @@
 .sn-clock{background:#c9e4e6;color:#143b4d;padding:var(--pad) 0}
 .sn-clock>.wrap{display:grid;grid-template-columns:1fr 1.2fr;gap:var(--space);align-items:center}
 .sn-clock h1{font:700 clamp(49px,7.5vw,118px)/.96 Atkinson,sans-serif;letter-spacing:-.04em}
-.sn-sun svg{display:block;width:100%;height:auto}
+.sn-sun img{display:block;width:100%;height:auto}
 .sn-pocket h2{color:#143b4d}
 .sn-case-minute .sn-run{border-top:none}
 .sn-pocket img{outline:1px solid #143b4d22}
@@ -136,8 +137,8 @@
 .sn-space .wrap{padding:clamp(26px,3vw,55px) 0}
 .sn-space h1{font:400 clamp(38px,7.9vw,122px)/1.04 var(--serif);letter-spacing:-.055em}
 .sn-space p.sn-lead{margin:22px auto 0;font-size:clamp(20px,1.9vw,31px)}
-.sn-strands{overflow:hidden}
-.sn-strands svg{display:block;width:100%;height:auto}
+.sn-strands{display:block;overflow:hidden}
+.sn-strands img{display:block;width:100%;height:auto}
 .sn-strands:last-child{transform:rotate(180deg)}
 .sn-score h2{max-width:20ch;font-family:var(--serif);font-weight:400}
 .sn-score>div{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-block:var(--space);align-items:start}
@@ -171,7 +172,7 @@
 .sn-case h2{font-size:clamp(32px,8.6vw,46px)}
 .sn-voice h1{font-size:clamp(29px,8.5vw,43px)}.sn-voice .sn-tone{font-size:30vw;margin-block:20px}
 .sn-range{gap:10px;font-size:.96rem;margin-bottom:24px}
-.sn-open-book .sn-leaves{padding-inline:8%}.sn-seal{width:125px;margin-left:0;font-size:14px}
+.sn-open-book .sn-leaves{padding-inline:8%}.sn-seal{width:125px;margin-left:0}
 .sn-book h1{font-size:clamp(54px,13vw,84px)}.sn-turn{margin-top:22px}
 .sn-math h1{font-size:15vw}.sn-math-keys button{padding:8px 10px}
 .sn-math .sn-jump,.sn-night .sn-jump{justify-self:start}
@@ -183,7 +184,7 @@
 .sn-exposure dl>div{display:block}.sn-exposure dd{margin-top:9px}
 .sn-way h1{font-size:13vw}.sn-blades{width:92%;justify-self:end}
 .sn-warm h1{font-size:11vw}.sn-gift{display:flex;flex-direction:column-reverse;align-items:stretch}
-.sn-space .sn-strands svg{width:165%;margin-left:-32.5%}.sn-space h1{font-size:12vw}
+.sn-space .sn-strands img{width:165%;max-width:none;margin-left:-32.5%}.sn-space h1{font-size:12vw}
 .sn-score>div{gap:10px}.sn-score>div figcaption{font-size:.85rem;line-height:1.3}
 .sn-field h1{font-size:13vw}.sn-fielddeck{padding-inline:4%;gap:4%;margin-top:36px}
 .sn-palette{gap:12px}.sn-archive{grid-template-columns:1fr}
@@ -191,3 +192,5 @@
 .sn-case .sn-choices a{padding-block:5px}
 .sn-case .sn-choices a,.sn-case button{font-size:1rem}
 }
+
+.sn-workshop .sn-stitch{display:block;width:100%;height:auto}

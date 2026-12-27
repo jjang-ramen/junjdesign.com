@@ -58,7 +58,7 @@
 #prototype .eq-mat button.eq-track[aria-pressed=true]{box-shadow:0 0 0 3px var(--ink7)}
 #prototype .eq-mat button.eq-track:is(:hover,.eq-hover,:focus-visible){outline:2px dashed var(--ink7);outline-offset:5px}
 .eq-track img{display:block;flex-shrink:0;height:100%;pointer-events:none}
-.eq-line{position:absolute;transform:translateX(-1px);top:32%;height:55%;width:0;border-left:2px dashed var(--ink7);pointer-events:none}
+.eq-mat>img.eq-line{position:absolute;top:32%;height:55%;width:auto;transform:translateX(-50%);pointer-events:none}
 .eq-rack{display:flex;justify-content:space-between;align-items:center;gap:9px;margin:25px 0 12px}
 #prototype .eq-rack button.eq-tile{flex:1;min-width:0;border:0;display:grid;place-items:center;padding:0;cursor:grab;touch-action:none;user-select:none;transition:transform .14s}
 #prototype .eq-rack button.eq-tile:nth-child(1){flex:4}
