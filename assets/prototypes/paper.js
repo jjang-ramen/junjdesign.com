@@ -83,7 +83,7 @@
       card.src = match(card, title.toLowerCase());
       find('[data-verse]').textContent = lines[i];
       find('[data-folio]').textContent = 'Printed page ' + folio + ' · PDF page ' + (folio+2);
-      part.textContent = 'Read ' + title + ' ↗';
+      part.textContent = 'Read ' + title + ' ↗︎';
       part.hash = 'page=' + (folio + 2);
       position();
     });

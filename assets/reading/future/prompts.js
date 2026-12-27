@@ -26,7 +26,7 @@
     prompt.textContent=original.alt.split(' · ')[1];
     link.hash='page='+active;
     jump.href=link.href;
-    jump.textContent='Diary page '+active+' ↗';
+    jump.textContent='Diary page '+active+' ↗︎';
     field.value=entries.get(active) || '';
     write();
   }
