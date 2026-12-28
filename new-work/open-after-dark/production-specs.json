@@ -17,40 +17,40 @@
     "kind": "experiment",
     "category": "experimental",
     "deck": "A poster that changes its mind after sunset.",
-    "concept": "An experimental exhibition identity in which overlapping letters become a night-time landscape.",
+    "concept": "A night show lit by the letters in its name.",
     "audience": "People encountering an exhibition invitation on a street or a screen.",
-    "question": "How much can a poster change while keeping its invitation readable?",
-    "idea": "One stable title is surrounded by a moving field of repeated letter contours. A time control changes the atmosphere, not the essential information.",
+    "question": "How much of a letter can disappear before you lose the title?",
+    "idea": "A cropped O makes a pool of light. As the type repeats, the exhibition details stay in place.",
     "decisions": [
-      "Keep the event title and information outside the moving graphic field.",
-      "Build three print compositions from the same letter geometry.",
-      "Let a time slider change contrast and overlap without autoplay.",
-      "Offer a static composition and honor reduced motion."
+      "Keep the title outside the moving outlines.",
+      "Build all three posters from the same letters.",
+      "Let the reader move the time slider.",
+      "Offer a still poster for downloading."
     ],
     "process": [
-      "Started from the repeated open counter in the letter O.",
-      "Compared concentric rings, offset letter shadows, and a clipped typographic landscape.",
-      "Developed aperture, afterimage, and interference as three complementary visual states.",
-      "Built three experimental compositions from enlarged counters, rotated outlines, and repeated type; added live visual-state controls and SVG export."
+      "For Aperture, I enlarged the O until part of the curve fell outside the page. The eye fills in the rest.",
+      "For Afterimage, I turned each outline a little. The last one sits just far enough away to look like a shadow.",
+      "In Interference I repeated DARK. At a distance the letters start to look like bands of light.",
+      "I kept the event details away from the moving parts. You still have to know what you are being invited to."
     ],
-    "next": "Review the three posters at A3 size and check whether the title is the first readable message at a distance.",
+    "next": "I would hang all three at the same height and see how far back I could read the invitation on each one.",
     "palette": [
       "#190E2B",
       "#FFB9DF",
       "#F4E748"
     ],
-    "type": "Bold Atkinson Hyperlegible Next letterforms in the print series; DM Sans in the interactive light study.",
-    "status": "Self-initiated exhibition and interaction study. Event content is fictional. Creative direction, prototyping and iterative review.",
+    "type": "Atkinson Hyperlegible Next supplies the large printed letters. DM Sans labels the controls beside the poster.",
+    "status": "An independent exhibition concept. The posters, tabletop show and slider explore the same lettering.",
     "outputs": [
       "Three A3 posters",
       "Vector contour master",
-      "Three-state poster instrument and SVG export",
+      "Interactive poster and SVG download",
       "Tabletop exhibition and viewfinder"
     ],
     "demo": "Day-to-night poster",
-    "scope": "A fictional exhibition; no event attendance or production outcome is claimed.",
-    "visualDevelopment": "Aperture, Afterimage, and Interference push the same letters into three distinct compositions. Dense contours and deliberate cropping are balanced by a stable title and footer; the browser instrument exports each visual state.",
-    "developmentContext": "Creative direction, prototyping and iterative review."
+    "scope": "The exhibition exists as three digital proofs, a folding model and a poster you can change online.",
+    "visualDevelopment": "The yellow word AFTER sits on the edge of the opening. A dark stripe cuts across the pink lines so the letters stay clear.",
+    "developmentContext": "The print proofs freeze the lettering at three moments. A slider lets you move the light through each poster."
   },
   "artwork": [
     {
@@ -122,24 +122,24 @@
       "bleedMm": 3
     }
   ],
-  "productionState": "Exported vector masters and dimensioned proofs. Not physically manufactured or client approved.",
+  "productionState": "The exhibition exists as three digital proofs, a folding model and a poster you can change online.",
   "presentation": {
     "card": "After dark, type starts misbehaving.",
-    "storyTitle": "An O becomes an atmosphere.",
-    "lead": "Enlarge an O until it becomes an aperture. Rotate its outline until it leaves an afterimage. Repeat DARK until the letters interfere with themselves. This fictional exhibition identity lets typography become the atmosphere.",
+    "storyTitle": "The O was already a light.",
+    "lead": "I wanted a night poster without having to draw a streetlamp. Once I enlarged the hole in the O and repeated its edge, I had the glow I needed.",
     "story": [
-      "The poster’s title and supporting information stay outside the restless field. That fixed edge gives the experiment room to become dense, cropped, and a little disorienting.",
-      "Aperture, Afterimage, and Interference are three compositions from the same letter-based rule. The browser study lets a visitor change their state and save the result."
+      "In Interference I repeated DARK. At a distance the letters start to look like bands of light.",
+      "The yellow word AFTER sits on the edge of the opening. A dark stripe cuts across the pink lines so the letters stay clear."
     ],
-    "role": "Exhibition concept, experimental letter compositions, three A3 posters, and an interactive light-and-type instrument.",
+    "role": "I used the letters in an invitation to light up three posters for a fictional night show.",
     "heads": {
-      "approach": "Keep the invitation steady; disturb the field.",
-      "gallery": "Aperture. Afterimage. Interference.",
-      "system": "Night ink, pink light, a yellow interruption.",
-      "next": "Stand back from the A3 proof.",
-      "process": "How an O became a light source.",
-      "production": "Three static states of a restless poster.",
-      "demo": "Move the light through the letters."
+      "approach": "The invitation stays still as the light changes.",
+      "gallery": "Aperture",
+      "system": "The edge of the O, the echo and the stripe",
+      "next": "From the other side of the room",
+      "process": "Three ways to make a letter glow",
+      "production": "The wall and the tabletop",
+      "demo": "Set the time of the show."
     },
     "order": [
       "brief",
@@ -151,26 +151,26 @@
       "next"
     ],
     "pdf": {
-      "angle": "Type becomes the night-time atmosphere.",
-      "summary": "Apertures, rotated outlines, and repeated letters make three unstable graphic fields. A fixed invitation gives the experiment a readable edge.",
-      "useTitle": "Let an O fill the room.",
-      "useCaption": "The aperture composition crops an enlarged counter into a field of fine contours. The small title and footer remain steady around the experiment.",
-      "actionTitle": "Change the afterimage.",
-      "actionCopy": "Switch between three visual states and move the time slider. The graphic changes under your control; save a chosen composition as SVG.",
-      "productionNote": "Three A3 vector posters record the aperture, afterimage, and interference states. Contour masters remain editable paths, with RGB proofs and 3 mm bleed. Inspect fine-line reproduction and title visibility on the intended paper."
+      "angle": "The O was already a light.",
+      "summary": "I wanted a night poster without having to draw a streetlamp. Once I enlarged the hole in the O and repeated its edge, I had the glow I needed.",
+      "useTitle": "A little light around the O",
+      "useCaption": "The yellow word AFTER sits on the edge of the opening. A dark stripe cuts across the pink lines so the letters stay clear.",
+      "actionTitle": "How late is it?",
+      "actionCopy": "Try Afterimage at four in the afternoon. Move the slider to midnight and watch the edge of the letters. Save the version you like as an SVG.",
+      "productionNote": "The A3 proofs have 3 mm of bleed. On a full-size print I would first check where two fine pink lines almost touch. That little bit of dark paper between them keeps the edge glowing."
     },
     "figures": {
       "visual-development": [
-        "Three ways for letters to lose their edges.",
-        "A cropped counter, rotated O outlines, and a repeated DARK field push the poster in different directions while its invitation remains fixed."
+        "Three lights",
+        "A cropped O, tilted outlines and repeated letters create the three effects."
       ],
       "system": [
-        "Something steady at the edge of the noise.",
-        "The information zone stays calm while repeated contours gather in the image field. That separation makes the dense compositions possible."
+        "A place to read",
+        "The event details sit clear of the tightest lines."
       ],
       "concepts": [
-        "An aperture, an offset shadow, a clipped landscape.",
-        "These digital studies compare ways to turn a repeated letter into an atmosphere rather than a conventional headline."
+        "From ring to shadow",
+        "I tried rings, shifted outlines and a cropped set of lines to see what held the light."
       ]
     }
   }

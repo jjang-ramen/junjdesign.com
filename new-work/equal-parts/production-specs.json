@@ -6,40 +6,40 @@
     "kind": "experiment",
     "category": "experimental",
     "deck": "A fraction you can see, split, and put back together.",
-    "concept": "A tactile-looking information design system that turns abstract fractions into visible areas.",
+    "concept": "Circles and strips that show why a half can have several names.",
     "audience": "Curious learners encountering fractions through visual comparison.",
-    "question": "Can a simple diagram explain a relationship before a paragraph does?",
-    "idea": "The same whole can be divided into two, three, four, six, or eight parts. Changing the numerator lights up a matching amount in both a strip and a circle.",
+    "question": "Do two quarters take up the same space as four eighths?",
+    "idea": "Hold the size of the whole steady. The red edge stays put as the number of divisions changes.",
     "decisions": [
-      "Keep the whole the same size when the denominator changes.",
-      "Always pair the picture with its written fraction.",
-      "Use labels and outlines as well as color.",
-      "Put equivalent fractions beside one another on the print set."
+      "Keep the same diameter in every poster.",
+      "Put the fraction beside its picture.",
+      "Use outlines to show where each piece ends.",
+      "Line up equivalent strips on the page."
     ],
     "process": [
-      "Compared a changing-area diagram with a fixed-whole diagram and kept the latter.",
-      "Built a common geometry for strip, circle, and fraction notation.",
-      "Composed three teaching posters around half, third, and quarter relationships.",
-      "Composed three bolder teaching posters and an equivalence board; added circle, strip, and combined views to the working fraction explorer."
+      "If I make one circle bigger, a third can look bigger than a half. I kept the diameter the same on all three posters.",
+      "A strip lets you line up the ends. One half, two quarters and four eighths all stop at the same place.",
+      "I tried a 200 mm track. Round a third to 67 mm and a sixth to 33 mm. Two sixths come up a millimeter short.",
+      "At 192 mm the third is 64 mm and each sixth is 32 mm. You can cut the pieces with a ruler and the ends meet."
     ],
-    "next": "Use the cards with a teacher and learner to see whether the diagrams help explain equivalence without a verbal cue.",
+    "next": "I would cover the numbers and ask someone to build a third in two ways. What tells them the rows match?",
     "palette": [
       "#213F77",
       "#F5D34B",
       "#D64A2F"
     ],
-    "type": "Atkinson Hyperlegible Next for large print notation; DM Sans for interface controls and explanatory labels.",
-    "status": "Self-initiated information and interaction design study. Creative direction, prototyping and iterative review.",
+    "type": "I used Atkinson Hyperlegible Next for the fractions on the posters and DM Sans beside the controls.",
+    "status": "An independent teaching exercise with classroom posters, paper tiles and an interactive diagram.",
     "outputs": [
       "Three A3 information posters",
       "A4 fraction strips",
-      "Diagram SVG masters",
+      "Vector diagrams and printable tile game",
       "Working fraction explorer"
     ],
     "demo": "Fraction explorer",
-    "scope": "An educational concept; no learning-outcome study or school adoption is claimed.",
-    "visualDevelopment": "Oversized fraction notation and a fixed circle turn the learning diagrams into clear poster compositions. The equivalence board compares one half, two quarters, and four eighths; the instrument offers circle, strip, or both.",
-    "developmentContext": "Creative direction, prototyping and iterative review."
+    "scope": "These teaching materials are prototypes. I have not measured their effect on learning.",
+    "visualDevelopment": "The outline completes the circle even where the ink stops. That gives the red half something to compare against from across the room.",
+    "developmentContext": "An independent teaching prototype. Compare the red areas on screen or line up the paper tiles by hand."
   },
   "artwork": [
     {
@@ -125,24 +125,24 @@
       "bleedMm": 3
     }
   ],
-  "productionState": "Exported vector masters and dimensioned proofs. Not physically manufactured or client approved.",
+  "productionState": "These teaching materials are prototypes. I have not measured their effect on learning.",
   "presentation": {
     "card": "Different divisions. Same whole.",
-    "storyTitle": "Change the pieces. Keep the reference.",
-    "lead": "One half, two quarters, four eighths: different divisions can describe the same amount. Equal Parts keeps the whole at a fixed size so that this relationship can be seen before it needs a long explanation.",
+    "storyTitle": "Where does the red end?",
+    "lead": "When I teach, I like to find one example that saves a long explanation. Here, you can put a finger at the end of the red strip and leave it there for all three fractions.",
     "story": [
-      "The circle and strip give two views of the same fraction. Large notation connects the picture to its written form, and outlines keep the divisions visible alongside the color.",
-      "The posters make one relationship the main event. The browser explorer lets a learner change the numerator and denominator, or look at just one diagram at a time."
+      "I tried a 200 mm track. Round a third to 67 mm and a sixth to 33 mm. Two sixths come up a millimeter short.",
+      "The outline completes the circle even where the ink stops. That gives the red half something to compare against from across the room."
     ],
-    "role": "Fraction diagrams, equivalence studies, information posters, and an interactive numerator-and-denominator explorer.",
+    "role": "I kept the whole the same size so you can compare fractions by looking at where the red stops.",
     "heads": {
-      "approach": "The whole is the measuring stick.",
-      "gallery": "Different divisions, an amount you can compare.",
-      "system": "Outline the parts. Name the fraction.",
-      "next": "Put the diagrams beside a learner and a teacher.",
-      "process": "Finding the right thing to hold constant.",
-      "production": "Fractions for the wall and the desk.",
-      "demo": "Split the whole a different way."
+      "approach": "Cover the numbers for a second.",
+      "gallery": "A fraction at classroom scale",
+      "system": "A half seen three ways",
+      "next": "A question for a learner",
+      "process": "Why the strip is 192 mm long",
+      "production": "From the classroom wall to a desk",
+      "demo": "Try a third with six pieces."
     },
     "order": [
       "brief",
@@ -154,27 +154,38 @@
       "next"
     ],
     "pdf": {
-      "angle": "Different parts can hold the same amount.",
-      "summary": "A fixed circle and strip make changing fractions comparable. Large notation and outlined divisions connect an abstract relationship to visible area.",
-      "useTitle": "Make one half the main event.",
-      "useCaption": "The poster pairs oversized notation with a fixed circular whole. Clear outlines separate the parts so the filled area can be compared with the unfilled area.",
-      "actionTitle": "Split it. Compare it.",
-      "actionCopy": "Choose the number of parts and how many to fill. Switch between a circle, a strip, or both without changing the size of the whole.",
-      "productionNote": "Three A3 information posters and A4 equivalence strips use fixed reference geometry. Editable diagram paths and RGB vector PDFs include 3 mm bleed. A paper review should check division lines, labels, and comparisons at teaching distance."
+      "angle": "Where does the red end?",
+      "summary": "When I teach, I like to find one example that saves a long explanation. Here, you can put a finger at the end of the red strip and leave it there for all three fractions.",
+      "useTitle": "The circle stays put.",
+      "useCaption": "The outline completes the circle even where the ink stops. That gives the red half something to compare against from across the room.",
+      "actionTitle": "Can you make it twice?",
+      "actionCopy": "Fill one of three parts. Now fill two of six. Switch between the strip and the circle and check how much of each is red.",
+      "productionNote": "The A3 posters and A4 strip sheets have 3 mm of bleed. Print the tile kit at actual size. A scaled copy will change the 192 mm track and the lengths of the pieces."
     },
     "figures": {
       "visual-development": [
-        "One half, three ways to divide it.",
-        "One half, two quarters, and four eighths occupy the same area. The unchanged circle makes equivalence visible across the three diagrams."
+        "A half in three circles",
+        "Count the red pieces from left to right. One becomes two and then four."
       ],
       "system": [
-        "A stable whole for every comparison.",
-        "Aligned strips keep the reference length fixed while the divisions change."
+        "Put the ends together",
+        "The strips start in the same place, so you can compare their right edges."
       ],
       "concepts": [
-        "What stays still when a fraction changes?",
-        "The comparison studies keep the same total area instead of resizing the whole for each denominator."
+        "How big is a whole?",
+        "All three diagrams use the same area for a whole."
       ]
     }
-  }
+  },
+  "portfolioFiles": [
+    {
+      "file": "assets/prototypes/parts/Equal-Parts-Kit.pdf",
+      "pages": 4,
+      "trimMm": [
+        297.0,
+        210.0
+      ],
+      "bleedMm": 0
+    }
+  ]
 }

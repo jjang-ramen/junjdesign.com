@@ -6,42 +6,42 @@
     "kind": "branding",
     "category": "identity",
     "deck": "Keep good things going.",
-    "concept": "A repair workshop identity built around the moment a broken line becomes useful again.",
+    "concept": "A workshop identity that makes the repair visible.",
     "audience": "People with everyday objects they want to repair, and first-time workshop visitors.",
-    "question": "Can repair feel welcoming without hiding the practical work?",
-    "idea": "Two open-ended loops meet at a repair stitch. The gap is visible: a repair is something to be proud of, not something to disguise.",
+    "question": "How would someone recognize the workshop on a tag small enough to tie to a jacket?",
+    "idea": "Two stitches hold the open ends of the mark together. The little join becomes a seam on the posters.",
     "decisions": [
-      "Use a continuous rounded stroke and a contrasting repair stitch.",
-      "Keep the primary mark legible in a single ink and at small size.",
-      "Build tags around item, task, and next step instead of decorative copy.",
-      "Give the workshop tool a clear session choice and a repair plan that can be saved locally."
+      "Keep the ends of the loops open.",
+      "Check the join in a single ink.",
+      "Give the item, task and next step a line of their own.",
+      "Make the plan easy to save without booking a session."
     ],
     "process": [
-      "Defined the nouns: loop, mend, join, bench, return. Excluded recycling arrows because the service is repair.",
-      "Drew three digital directions: joined loops, a stitched L, and a bench-shaped wordmark.",
-      "Selected the joined loops for its open silhouette; refined the gap and equalized apparent stroke weight.",
-      "Drew everyday repair objects and developed a three-poster campaign, stitched application layouts, and a working session planner."
+      "A recycling arrow seemed to say goodbye to the jacket. I wanted a place where you take it home again.",
+      "I liked the shape of the workbench. But it could just as easily have been a furniture store.",
+      "The stitched L had the right idea. With two open loops, though, the stitches have an actual job to do.",
+      "I carried the little stitch into a row of marks along the posters. On each one, a familiar object suggests a different repair."
     ],
-    "next": "Check the symbol on a printed tag, then ask a first-time visitor to choose a session without an explanation.",
+    "next": "Give someone the tag and a pen. Can they describe the tear and still fit the next step on the same tag?",
     "palette": [
       "#30233E",
       "#D6ED57",
       "#E2D6FA"
     ],
-    "type": "Atkinson Hyperlegible Next for bold campaign type; DM Sans for practical labels and navigation.",
-    "status": "Self-initiated identity for a fictional repair workshop. Creative direction, prototyping and iterative review.",
+    "type": "I used Atkinson Hyperlegible Next for the three invitations and DM Sans for the details you take home.",
+    "status": "Loop Room is an imaginary repair workshop. Its planner lets you save a note for a visit.",
     "outputs": [
       "Three monochrome concept studies",
-      "Primary, stacked, and one-color marks",
+      "Wide, stacked and single-ink logos",
       "Repair tag, 70 × 120 mm",
       "Appointment card, 85 × 55 mm",
       "Three A3 repair-campaign posters",
       "Working session planner"
     ],
     "demo": "Session planner",
-    "scope": "An original fictional identity; session names and availability are demonstration content.",
-    "visualDevelopment": "The repair stitch grows into a graphic seam. Original line drawings of a jacket, chair, and umbrella give the identity a recognizable campaign voice across three posters and practical repair tags.",
-    "developmentContext": "Creative direction, prototyping and iterative review."
+    "scope": "The tags and appointment cards are digital proofs. The planner uses sample sessions.",
+    "visualDevelopment": "The tag stays with the jacket. The appointment card comes home with you. I left space on the tag for the repair and what still needs doing.",
+    "developmentContext": "A fictional repair workshop. The posters are digital proofs and the planner saves a note for your visit."
   },
   "artwork": [
     {
@@ -199,24 +199,24 @@
       "bleedMm": 3
     }
   ],
-  "productionState": "Exported vector masters and dimensioned proofs. Not physically manufactured or client approved.",
+  "productionState": "The tags and appointment cards are digital proofs. The planner uses sample sessions.",
   "presentation": {
     "card": "Let the repair show.",
-    "storyTitle": "A good repair leaves a story.",
-    "lead": "The stitch in Loop Room’s mark is meant to be seen. This fictional repair workshop treats a mend as another chapter in an object’s life, from a torn jacket to a chair worth keeping.",
+    "storyTitle": "Why hide the stitch?",
+    "lead": "If somebody fixes a tear in my jacket, I want to see where they did it. That little bit of thread became the part of this logo I cared about most.",
     "story": [
-      "Two open loops meet at that visible join. Across the campaign, a stitched line connects plain-spoken invitations with original drawings of familiar objects.",
-      "The practical pieces get straight to the task: what the item is, what needs attention, and what happens next. The workshop planner turns that information into a note to bring along."
+      "The stitched L had the right idea. With two open loops, though, the stitches have an actual job to do.",
+      "The tag stays with the jacket. The appointment card comes home with you. I left space on the tag for the repair and what still needs doing."
     ],
-    "role": "Original workshop identity, object drawings, repair campaign, print templates, and a local session planner for a fictional service.",
+    "role": "I chose the open loops, then carried the stitch from the logo to a jacket, a chair and an umbrella.",
     "heads": {
-      "approach": "Start with the join, then follow the seam.",
-      "gallery": "Three objects with more life in them.",
-      "system": "A stitch you can recognize in one ink.",
-      "next": "A small tag and a first-time visitor.",
-      "process": "Drawing a repair into the identity.",
-      "production": "Tags for the object. Posters for the workshop.",
-      "demo": "What needs a little attention?"
+      "approach": "A repair workshop for things worth keeping",
+      "gallery": "At the workbench",
+      "system": "Look where the two ends meet.",
+      "next": "Try it with a torn sleeve",
+      "process": "The bench, the L and the loose thread",
+      "production": "What stays with the jacket",
+      "demo": "Bring something broken."
     },
     "order": [
       "brief",
@@ -228,31 +228,42 @@
       "next"
     ],
     "pdf": {
-      "angle": "The mend is part of the mark.",
-      "summary": "Joined loops and a visible stitch give a fictional repair workshop its signature. Everyday object drawings extend that idea into a welcoming campaign.",
-      "useTitle": "Useful objects deserve useful information.",
-      "useCaption": "The repair tag names the item, task, and next step. An appointment card and drawn object family keep the same workshop voice across smaller formats.",
-      "actionTitle": "Plan the repair.",
-      "actionCopy": "Choose a demonstration session, name your item, and save a repair plan. The tool prepares a local note without making a booking.",
-      "productionNote": "A 70 × 120 mm repair tag, 85 × 55 mm appointment card, and A3 campaign posters share the stitched-loop identity. The editable vectors and RGB proofs include 3 mm bleed; check the small mark on a paper tag."
+      "angle": "Why hide the stitch?",
+      "summary": "If somebody fixes a tear in my jacket, I want to see where they did it. That little bit of thread became the part of this logo I cared about most.",
+      "useTitle": "Which jacket was yours?",
+      "useCaption": "The tag stays with the jacket. The appointment card comes home with you. I left space on the tag for the repair and what still needs doing.",
+      "actionTitle": "About that jacket.",
+      "actionCopy": "Choose Textile mending, name the jacket and save your plan. You can take the note with you. It will not book a place.",
+      "productionNote": "The repair tag has to carry the mark and still leave room for handwriting. I would print both the tag and the appointment card at actual size. The RGB proofs have 3 mm of bleed."
     },
     "figures": {
       "visual-development": [
-        "Keep it. Mend it. Make it yours.",
-        "A jacket, chair, and umbrella give the three-poster campaign something familiar to speak about. The repair stitch stays visible across lime, lilac, and dark ink."
+        "Three repairs",
+        "The jacket, chair and umbrella each take a turn on the poster."
       ],
       "applications": [
-        "At the workbench.",
-        "Tags and appointment information have clear fields for the practical details. The object drawings connect those small pieces to the larger campaign."
+        "What you take home",
+        "The tag goes on the repair. The card is for the appointment."
       ],
       "system": [
-        "The join stays visible.",
-        "The primary and reversed marks keep their open loops and repair stitch at reduced size."
+        "The open loops",
+        "The mark keeps its gap in both the light and dark versions."
       ],
       "concepts": [
-        "Loop, stitch, or bench?",
-        "Joined loops, a stitched initial, and a bench-shaped mark compare three possible signatures before the open-loop direction is selected."
+        "What was missing from the bench?",
+        "A bench gave me a place. The stitched L and the paired loops gave me a repair."
       ]
     }
-  }
+  },
+  "portfolioFiles": [
+    {
+      "file": "assets/prototypes/loop/Loop-Room-Mending-Kit.pdf",
+      "pages": 3,
+      "trimMm": [
+        210.0,
+        297.0
+      ],
+      "bleedMm": 0
+    }
+  ]
 }

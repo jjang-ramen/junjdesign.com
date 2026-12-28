@@ -17,41 +17,41 @@
     "kind": "experiment",
     "category": "print",
     "deck": "Finding your way should feel ordinary.",
-    "concept": "A community-venue wayfinding study that gives every destination a name, an arrow, and a consistent place to live.",
+    "concept": "A set of signs for an imaginary community center.",
     "audience": "First-time visitors navigating a shared workshop and event space.",
-    "question": "What makes a sign useful before it becomes decorative?",
-    "idea": "A directional grammar combines a plain-language destination, a simple pictogram, and a large arrow. Color reinforces the destination but never carries it alone.",
+    "question": "How far before the turn should I see the arrow?",
+    "idea": "Help someone find the turn in the corridor and confirm the room at the door.",
     "decisions": [
-      "Use consistent icon strokes and open counters.",
-      "Keep arrows in a stable column so scanning becomes predictable.",
-      "Use text labels alongside every pictogram.",
-      "Test each sign in one color and a narrow format."
+      "Use one stroke width for the pictures.",
+      "Keep a dark panel for the arrow.",
+      "Write each destination beside or below its picture.",
+      "Compare a projecting sign with a flat one."
     ],
     "process": [
-      "Mapped a fictional venue into arrival, gathering, making, quiet, and facilities.",
-      "Drew an original icon family on a shared 24-unit grid.",
-      "Compared left/right arrows and vertical sign arrangements at reduced scale.",
-      "Developed numbered portrait signs, three horizontal blades, and a matching two-format sign composer using the existing pictogram family."
+      "Start at the entrance. The first thing I need to know is whether the workshop is to my left or my right.",
+      "In the corridor I gave the arrow its own dark square. The room name and picture sit together beside it.",
+      "At the door the square opens into a band across the top. That leaves room below for a longer name like Gathering room.",
+      "In the paper model you can turn the sign away from the wall. Check how early it comes into view as you approach."
     ],
-    "next": "Print a full-size sign, review viewing distance and lighting, and consult local accessibility requirements before real installation.",
+    "next": "I would need a full-size sign in the actual lighting and a local accessibility review before considering an installation.",
     "palette": [
       "#182C44",
       "#FFFFFF",
       "#D94732"
     ],
-    "type": "Atkinson Hyperlegible Next with explicit destination labels.",
-    "status": "Self-initiated wayfinding study for a fictional venue. Creative direction, prototyping and iterative review.",
+    "type": "Each pictogram has a written name in Atkinson Hyperlegible Next so a visitor can use either cue.",
+    "status": "A fictional community venue. The plan and model suggest where signs might go. They are not installation drawings.",
     "outputs": [
-      "Eight original pictograms",
+      "Eight pictograms",
       "Six A3 sign masters",
       "Three horizontal blades, 400 × 120 mm",
       "A4 placement diagram",
       "Working sign composer with SVG export"
     ],
     "demo": "Sign composer",
-    "scope": "A design study, not certified accessible signage or construction documentation.",
-    "visualDevelopment": "A dark directional panel gives the arrow a stable home. Numbered portrait signs and horizontal blades extend the same pictogram family into two formats, with destination text and a red rule in consistent positions.",
-    "developmentContext": "Creative direction, prototyping and iterative review."
+    "scope": "The model shows sightlines. This study does not certify accessibility or document a built venue.",
+    "visualDevelopment": "I put the number and arrow in a band at the top. Underneath it, two figures sit together above the words Gathering room.",
+    "developmentContext": "A wayfinding proposal for an imaginary community center, with a scale model of the corridor."
   },
   "artwork": [
     {
@@ -221,24 +221,24 @@
       "bleedMm": 3
     }
   ],
-  "productionState": "Exported vector masters and dimensioned proofs. Not physically manufactured or client approved.",
+  "productionState": "The model shows sightlines. This study does not certify accessibility or document a built venue.",
   "presentation": {
     "card": "You’re here. Let’s get you there.",
-    "storyTitle": "Welcome is also a direction.",
-    "lead": "You have just arrived. The gathering room is somewhere ahead; the quiet room is in another direction. Room for Everyone gives this fictional community venue a small, consistent grammar for helping a first-time visitor get there.",
+    "storyTitle": "Where do I turn?",
+    "lead": "If I am late for a class, I want a sign before I reach the corner. Once I get to the door, I want to know that I have the right room.",
     "story": [
-      "An arrow, an original pictogram, and a plain-language destination each have a predictable place. The dark panel gives direction immediate weight, while the red rule finishes the destination field.",
-      "Portrait signs and horizontal blades speak the same grammar in different proportions. Labels stay alongside the icons, so recognizing a drawing is never the only route to the information."
+      "At the door the square opens into a band across the top. That leaves room below for a longer name like Gathering room.",
+      "I put the number and arrow in a band at the top. Underneath it, two figures sit together above the words Gathering room."
     ],
-    "role": "Original pictogram family, directional grammar, portrait signs, horizontal blades, a fictional placement study, and a sign composer.",
+    "role": "I picked two places to give directions on the way to a workshop, just before the turn and at the door.",
     "heads": {
-      "approach": "A place for the arrow, the icon, and the name.",
-      "gallery": "The same instruction in two proportions.",
-      "system": "Direction first. Destination beside it.",
-      "next": "The real check is at the real viewing distance.",
-      "process": "Giving each destination a consistent address.",
-      "production": "Portrait signs and horizontal blades.",
-      "demo": "Give someone a direction."
+      "approach": "On the way to the workshop",
+      "gallery": "At the door of the gathering room",
+      "system": "A route through the building",
+      "next": "What the model cannot tell me",
+      "process": "What changes when you turn the corner?",
+      "production": "One turn at two scales",
+      "demo": "Change signs without changing rooms."
     },
     "order": [
       "brief",
@@ -250,26 +250,26 @@
       "next"
     ],
     "pdf": {
-      "angle": "A sign should help before it decorates.",
-      "summary": "Plain-language destinations, original pictograms, and a stable arrow panel give a fictional community venue one directional grammar in two sign formats.",
-      "useTitle": "Keep the direction where eyes expect it.",
-      "useCaption": "The portrait format gives the arrow a dark panel and the destination a separate reading field. The icon and text identify the same place together.",
-      "actionTitle": "Point to the next room.",
-      "actionCopy": "Choose a destination, arrow direction, and portrait or blade format. The composer keeps their positions consistent and exports a vector sign.",
-      "productionNote": "Six A3 portraits and three 400 × 120 mm blades pair each name with a pictogram. The A4 plan shows possible sign locations. The 1:12 paper model lets you turn one blade and compare sightlines. Lighting and legibility need full-scale checks."
+      "angle": "Where do I turn?",
+      "summary": "If I am late for a class, I want a sign before I reach the corner. Once I get to the door, I want to know that I have the right room.",
+      "useTitle": "Room 02 is on your left.",
+      "useCaption": "I put the number and arrow in a band at the top. Underneath it, two figures sit together above the words Gathering room.",
+      "actionTitle": "Now turn right.",
+      "actionCopy": "Pick Workshop and point right. Change the tall sign to a horizontal blade. See which two things stay together as the arrow moves.",
+      "productionNote": "The A4 plan locates the signs. A projecting blade measures 400 by 120 mm at full size. In the model it turns so you can compare the view down the corridor with the sign flat against the wall."
     },
     "figures": {
       "visual-development": [
-        "An arrival grammar that fits a corridor.",
-        "The horizontal blades keep the arrow, icon, destination, and red rule in consistent positions across three room names."
+        "Along the corridor",
+        "The name changes from room to room. The arrow stays on the left."
       ],
       "system": [
-        "Eight pictograms on one shared grid.",
-        "Open counters and a consistent stroke connect the original icon family. Every destination still has a written name."
+        "Eight pictures",
+        "Each destination has a picture and a written name."
       ],
       "concepts": [
-        "Comparing the arrow and destination fields.",
-        "Reduced sign arrangements explore direction and information placement before the developed portrait and blade formats."
+        "Before the turn",
+        "Small arrangements compare what you see first when the arrow and picture move."
       ]
     }
   }

@@ -36,40 +36,40 @@
     "kind": "experiment",
     "category": "print",
     "deck": "A small publication for a slower kind of reading.",
-    "concept": "An eight-page reading companion made from the language of book slips, marginal notes, and time spent together.",
+    "concept": "A booklet to tuck inside a book you are returning.",
     "audience": "People who share books and want to remember more than a completion date.",
-    "question": "Can a reading log invite reflection without becoming a productivity tracker?",
-    "idea": "The book slip becomes a page structure: a place for a title, a remembered line, a question, and a note to the next reader. Empty space is part of the content.",
+    "question": "What did the last person who borrowed this book notice?",
+    "idea": "Leave a line you remember on one side of the slip and a question on the other.",
     "decisions": [
-      "Pair clear headings and red edge tabs with a generous writing field.",
-      "Give each spread one kind of response rather than many small fields.",
-      "Use a quiet two-ink palette and stable page furniture.",
-      "Make the digital companion a local printable note, with no account or reading score."
+      "Keep the title and author fields from a loan slip.",
+      "Give each prompt its own page.",
+      "Let a red tab show how far the book has traveled.",
+      "Offer a slip anyone can print without signing in."
     ],
     "process": [
-      "Collected the ordinary structures of a lending slip: title, date, name, return.",
-      "Reframed return as a note to the next reader instead of a deadline.",
-      "Designed an eight-page sequence from arrival to handoff.",
-      "Moved page numbers into red edge tabs. Paired the quotation and question, then carried them onto a loose slip."
+      "Page two still looks like a library slip. Start with the title, the author and how the book found you.",
+      "In the middle I gave a quotation mark a whole page. A question mark looks back at it from the other side.",
+      "I moved the numbers onto red tabs. Watch the tab travel down the edge as you get closer to giving the book back.",
+      "By page seven you know who you are writing to, even if you have never met them. The loose slip is for the next reader."
     ],
-    "next": "Fold a paper dummy and check inside margins, page turns, and whether each prompt leaves enough room for handwriting.",
+    "next": "I would write all the way to the inside margin on page four. If the fold gets in the way, the ruled lines need to move.",
     "palette": [
       "#203D63",
       "#F2E8D5",
       "#A33A2D"
     ],
-    "type": "Fraunces for the reading voice; DM Sans for the slip and running information.",
-    "status": "Self-initiated editorial and service-design study. Creative direction, prototyping and iterative review.",
+    "type": "Fraunces introduces the questions. DM Sans carries the little instructions and the details of the loan.",
+    "status": "A self-initiated booklet and reading slip. The printable note can change hands with the book.",
     "outputs": [
       "Eight half-A4 pages",
       "Two-sheet A4 imposition",
       "Folded pocket and four two-sided slips",
       "Printable note composer"
     ],
-    "demo": "Reading-slip composer",
-    "scope": "Prompts and text are newly authored for this project; no invented reader research.",
-    "visualDevelopment": "Red tabs mark the pages of the revised booklet. A stamp on each cover ties the booklet to its reading pocket.",
-    "developmentContext": "Creative direction, prototyping and iterative review."
+    "demo": "Reading slip",
+    "scope": "The booklet, pocket and slips are print files. Handwriting space still needs checking on a folded copy.",
+    "visualDevelopment": "A sentence takes up more space when you copy it by hand. I gave the quotation its own page so the question across from it could wait.",
+    "developmentContext": "The booklet fits on two sheets of A4. The note can travel on its own as a printable slip."
   },
   "artwork": [
     {
@@ -219,24 +219,24 @@
       "bleedMm": 3
     }
   ],
-  "productionState": "Exported vector masters and dimensioned proofs. Not physically manufactured or client approved.",
+  "productionState": "The booklet, pocket and slips are print files. Handwriting space still needs checking on a folded copy.",
   "presentation": {
     "card": "The book goes back. A thought stays.",
-    "storyTitle": "A return date is not the whole story.",
-    "lead": "A lending slip records when a book should come back. Borrowed Time keeps another kind of record: a line that stayed with you, a question still open, and a note for whoever reads the book next.",
+    "storyTitle": "What stays in the book?",
+    "lead": "I like the thought of opening a library book and finding a sentence that somebody else wanted to remember. Where could they leave it without writing in the margins?",
     "story": [
-      "The eight pages move from arrival to handoff. Red tabs down the outer edges trace that journey.",
-      "Most of the page is still available for handwriting. The booklet offers a few places to begin rather than a reading score to complete."
+      "I moved the numbers onto red tabs. Watch the tab travel down the edge as you get closer to giving the book back.",
+      "A sentence takes up more space when you copy it by hand. I gave the quotation its own page so the question across from it could wait."
     ],
-    "role": "Eight-page reading companion, prompt sequence, editorial typography, two-sheet booklet imposition, and a reading-slip composer.",
+    "role": "I turned a library slip into an eight-page booklet with a loose note for the next borrower.",
     "heads": {
-      "approach": "Arrival, a remembered line, a question, a handoff.",
-      "gallery": "Follow the marks a reader might leave.",
-      "system": "The vocabulary of slips, rules, and stamps.",
-      "next": "Fold a dummy and write into it.",
-      "process": "Early studies for a handoff.",
-      "production": "Eight pages from two A4 sheets.",
-      "demo": "Leave a note for the next reader."
+      "approach": "A library slip with a little more room",
+      "gallery": "The left side of the middle spread",
+      "system": "The red tab follows you through the book.",
+      "next": "Try a long sentence",
+      "process": "The walk from page two to page seven",
+      "production": "An eight-page booklet from two A4 sheets",
+      "demo": "A note to leave between the pages"
     },
     "order": [
       "brief",
@@ -248,26 +248,26 @@
       "next"
     ],
     "pdf": {
-      "angle": "Leave a trace for the next reader.",
-      "summary": "A lending slip becomes an eight-page reading companion. A remembered line, an open question, and a personal note record more than a return date.",
-      "useTitle": "Keep a line, with room around it.",
-      "useCaption": "A quotation mark introduces the prompt. The red tab marks page 4 and the writing lines leave room for a sentence copied by hand.",
-      "actionTitle": "Pass on a thought.",
-      "actionCopy": "Name a book and write something for its next reader to notice. The local composer turns that thought into a downloadable reading slip.",
-      "productionNote": "Each page measures 148.5 × 210 mm. Print the two A4 sheets at actual size on both sides, turning on the short edge. Nest them with pages 4 and 5 facing up. Fold down the middle."
+      "angle": "What stays in the book?",
+      "summary": "I like the thought of opening a library book and finding a sentence that somebody else wanted to remember. Where could they leave it without writing in the margins?",
+      "useTitle": "I left most of page four empty.",
+      "useCaption": "A sentence takes up more space when you copy it by hand. I gave the quotation its own page so the question across from it could wait.",
+      "actionTitle": "For the next reader.",
+      "actionCopy": "Name the book. Leave one thing to look for, sign the slip and save it. The slip can go back with the book.",
+      "productionNote": "Print both A4 sheets at actual size, double-sided, turning on the short edge. Nest the sheets with pages 4 and 5 facing up. Fold down the middle. Each page is half an A4 sheet."
     },
     "figures": {
       "visual-development": [
-        "A title. A trace. A question. A handoff.",
-        "The sequence changes the kind of response from page to page, while folios, red rules, and quiet typography hold the reading companion together."
+        "An open question",
+        "The quotation and question face each other in the middle."
       ],
       "system": [
-        "A few prompts, plenty of unwritten space.",
-        "The lending-slip structure becomes a place for reflection rather than a list of completed books."
+        "Room for handwriting",
+        "The rules on each page leave room for one response at a time."
       ],
       "concepts": [
-        "From a deadline to the next reader.",
-        "Selected pages show the initial editorial sequence: the book’s arrival, a line worth keeping, an open question, and the handoff."
+        "A first look inside",
+        "The book arrives, the reader copies a line, a question follows and a note goes on to the next borrower."
       ]
     }
   }

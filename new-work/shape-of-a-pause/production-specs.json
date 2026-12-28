@@ -17,40 +17,40 @@
     "kind": "experiment",
     "category": "experimental",
     "deck": "A little order. A little chance. Enough room to breathe.",
-    "concept": "A generative print series in which a gap is the most deliberate part of the composition.",
+    "concept": "A set of drawings with a band of empty paper through the middle.",
     "audience": "People exploring the boundary between a designed system and an unexpected result.",
-    "question": "How can a rule make room for surprise?",
-    "idea": "Repeated curved strokes gather around an empty interval. A seed changes the rhythm, density changes the field, and the pause stays protected.",
+    "question": "How busy can the edges get before you stop seeing the pause?",
+    "idea": "A seed sets the curves for a drawing. Saving it with the other settings lets you return to the same arrangement.",
     "decisions": [
-      "Define a clear generative rule instead of random decoration.",
-      "Keep the empty interval as a stable compositional constraint.",
-      "Use deterministic seeds so an output can be reproduced.",
-      "Export vector paths at poster proportions."
+      "Leave a clear band across the page.",
+      "Let the curves change without crossing that band.",
+      "Record all five settings for each print.",
+      "Save each drawing as vector paths."
     ],
     "process": [
-      "Compared unbounded noise, a regular grid, and a field organized around an interval.",
-      "Selected the interval as the concept and limited the system to curved strokes.",
-      "Generated three compositions with recorded seeds and different densities.",
-      "Built Fold, Drift, and Interference fields with recorded seeds, density, gap, and tension; matched the browser generator and SVG exports to the native poster rule."
+      "The grid was too even for me. With the lines free to go anywhere, I lost the quiet part altogether.",
+      "I set two boundaries across the page. The lines can lean and change direction, but they stop at the opening.",
+      "Fold has 38 lines, Drift has 54 and Interference has 72. I kept the opening at 22 percent on all three prints.",
+      "I saved the settings for each poster. You can go back to one drawing, change just the gap and compare the two."
     ],
-    "next": "Print the series together and compare rhythm and quiet at the intended viewing distance; select fewer marks if the gap loses priority.",
+    "next": "I would put the three prints on a wall and step back until I could see the opening before any single line.",
     "palette": [
       "#17252E",
       "#CEDDDB",
       "#592C58"
     ],
-    "type": "Fraunces editorial display, Atkinson Hyperlegible Next poster headings, and DM Sans interface captions.",
-    "status": "Self-initiated generative graphic-design study. Creative direction, prototyping and iterative review.",
+    "type": "Fraunces introduces the study. The posters use Atkinson Hyperlegible Next and the controls use DM Sans.",
+    "status": "A personal drawing experiment. The same settings give you the same set of curves each time.",
     "outputs": [
       "Three A3 generative posters",
-      "Recorded seed and rule definitions",
+      "Settings for each drawing",
       "Three-mode generator with curve tension",
       "Vector SVG export"
     ],
-    "demo": "Generative poster instrument",
-    "scope": "Deterministic local generation; all controls and downloads work without an external service.",
-    "visualDevelopment": "Fold, Drift, and Interference introduce different wave structures around a protected empty interval. Curvature and density create more complex fields, including a reversed dark composition; recorded settings reproduce each poster.",
-    "developmentContext": "Creative direction, prototyping and iterative review."
+    "demo": "Drawing tool",
+    "scope": "These are digital print proofs. The browser draws the curves locally and saves them as vector paths.",
+    "visualDevelopment": "Follow one curve down to the blank strip, then pick it up again on the other side. Your eye does the part I left out.",
+    "developmentContext": "Each digital poster records the settings needed to bring the curves back to the same positions."
   },
   "artwork": [
     {
@@ -122,24 +122,24 @@
       "bleedMm": 3
     }
   ],
-  "productionState": "Exported vector masters and dimensioned proofs. Not physically manufactured or client approved.",
+  "productionState": "These are digital print proofs. The browser draws the curves locally and saves them as vector paths.",
   "presentation": {
     "card": "Let the lines wander. Keep the gap.",
-    "storyTitle": "Give chance a place to stop.",
-    "lead": "The most deliberate part of these posters is the part without marks. Curved strokes gather, drift, and interfere around an empty interval. A seed changes their rhythm; the pause keeps the composition from becoming only a field of lines.",
+    "storyTitle": "I drew the gap first.",
+    "lead": "I wanted to see how busy a drawing could get and still feel quiet in the middle. So I gave the lines a place to stop and started adding more.",
     "story": [
-      "Fold, Drift, and Interference use different wave structures. Density and curve tension change how tightly the strokes collect, including a reversed composition that turns the interval into a dark opening.",
-      "The system records its settings. The same seed, density, gap, mode, and tension reproduce the same paths in the browser and the native artwork."
+      "Fold has 38 lines, Drift has 54 and Interference has 72. I kept the opening at 22 percent on all three prints.",
+      "Follow one curve down to the blank strip, then pick it up again on the other side. Your eye does the part I left out."
     ],
-    "role": "Generative composition rules, three recorded poster fields, a seeded local instrument, and matching vector exports.",
+    "role": "I set the same boundary for three drawings. In the browser you can move it.",
     "heads": {
-      "approach": "Set the interval before releasing the lines.",
-      "gallery": "Fold, drift, interfere. Leave the center open.",
-      "system": "A repeatable field with a protected absence.",
-      "next": "Print the fields together and stand back.",
-      "process": "Designing the boundary of the unexpected.",
-      "production": "Record the seed. Keep the vector.",
-      "demo": "How much movement can a pause hold?"
+      "approach": "Look at the space between the line endings.",
+      "gallery": "Fold, the first drawing",
+      "system": "The same opening in three drawings",
+      "next": "A little distance",
+      "process": "Keeping a blank strip of paper",
+      "production": "How to get back to the same drawing",
+      "demo": "Try one change at a time."
     },
     "order": [
       "brief",
@@ -151,26 +151,26 @@
       "next"
     ],
     "pdf": {
-      "angle": "The empty interval holds the field together.",
-      "summary": "Seeded curves move through Fold, Drift, and Interference while an empty central interval stays protected. Recorded settings make each field reproducible.",
-      "useTitle": "Let the field gather around an absence.",
-      "useCaption": "The Fold poster gives curved strokes a common interval to stop at. Their rhythm changes across the width while the unmarked center stays open.",
-      "actionTitle": "Change what surrounds it.",
-      "actionCopy": "Choose a wave structure and adjust seed, density, gap, and curve tension. Save a vector field whose settings can be repeated exactly.",
-      "productionNote": "Each A3 print lists the mode, seed and line count. The three presets restore all five settings. The vector proofs include 3 mm of bleed on every edge."
+      "angle": "I drew the gap first.",
+      "summary": "I wanted to see how busy a drawing could get and still feel quiet in the middle. So I gave the lines a place to stop and started adding more.",
+      "useTitle": "Where the lines almost meet",
+      "useCaption": "Follow one curve down to the blank strip, then pick it up again on the other side. Your eye does the part I left out.",
+      "actionTitle": "Open up the gap.",
+      "actionCopy": "Choose Drift. Leave the seed and line count alone and move Room for the pause. Save a second version to compare with the first.",
+      "productionNote": "The A3 prints list the mode, seed and line count. Fold uses tension 65, Drift 78 and Interference 55. All three leave a 22 percent gap. The print files have 3 mm of bleed."
     },
     "figures": {
       "visual-development": [
-        "Fold, Drift, Interference: three kinds of gathering.",
-        "Different wave structures and densities change the line fields around the same protected interval. The reversed third poster makes the pause read as a dark opening."
+        "Three drawings",
+        "The dark third print reverses the colors so the empty strip becomes a shadow."
       ],
       "system": [
-        "The seed changes the rhythm, not the rule.",
-        "A bounded field supplies the repeatable structure. The central gap remains part of the composition rather than an accidental break."
+        "Changing the seed",
+        "The curves move to new positions while the gap stays open."
       ],
       "concepts": [
-        "What does an interval change?",
-        "Unbounded strokes, regular repetition, and a protected gap compare three ways of organizing a generative field."
+        "An opening in the grid",
+        "The studies compare freely drawn curves, regular spacing and a band of unmarked paper."
       ]
     }
   },

@@ -17,40 +17,40 @@
     "kind": "experiment",
     "category": "experimental",
     "deck": "Say the same thing. Feel something different.",
-    "concept": "A typographic instrument for exploring how weight and space change the tone of a short message.",
+    "concept": "A type tester and a flipbook about the way you say hello.",
     "audience": "Design students and people curious about what typography communicates beyond words.",
-    "question": "What changes when the words stay the same?",
-    "idea": "A short user-written phrase becomes the material. Weight, spacing, and physical-form controls change how the words occupy space; each specimen can be downloaded.",
+    "question": "How far can the same five letters carry?",
+    "idea": "Keep the word fixed. Let the size of the strokes, the spaces and the arrangement do the talking.",
     "decisions": [
-      "Make weight, spacing, and spatial form visible as separate typographic decisions.",
-      "Keep the phrase editable and constrain its length for a usable specimen.",
-      "Offer clear presets as starting points, not a score of good or bad typography.",
-      "Export an SVG with the chosen type settings and a named font requirement."
+      "Use the same greeting on all three posters.",
+      "Control weight and spacing separately.",
+      "Offer Quiet, Certain and Open as starting points.",
+      "Keep the font name and settings with the SVG."
     ],
     "process": [
-      "Set a fixed phrase as a control and compared light, dense, and widely spaced readings.",
-      "Built a black-and-white specimen with weight as the dominant variable.",
-      "Added tracking as an independent control.",
-      "Produced three expressive type posters and added straight, wave, echo, and orbit forms to the editable variable-type instrument and SVG exporter."
+      "First I kept the word on a straight line. Adding weight made it louder, but it also made it wider.",
+      "Next I spread the letters out. To me it sounded like somebody waiting for an answer.",
+      "In the flipbook, lining up the h sent the period further right with every page. I tried holding the period still instead.",
+      "Now the greeting grows back toward the binding. Watch the dot on the last page of this study."
     ],
-    "next": "Ask readers to describe the tone of each specimen before showing its settings; compare their interpretations.",
+    "next": "I would ask two people to read each poster aloud before I show them the settings. Where would they pause?",
     "palette": [
       "#171717",
       "#F8F7F3",
       "#CFE8DD"
     ],
-    "type": "Atkinson Hyperlegible Next variable font; weight 200–800.",
-    "status": "Self-initiated typography and interface experiment. Creative direction, prototyping and iterative review.",
+    "type": "The posters use Atkinson Hyperlegible Next. The flipbook moves from weight 200 to 800 in 24 leaves.",
+    "status": "A personal type experiment. The three posters start with the same five letters and a period.",
     "outputs": [
       "Three A3 type specimens",
-      "Variable-type interface",
+      "Type tester with four arrangements",
       "SVG specimen export",
       "24-leaf flipbook and alignment study"
     ],
-    "demo": "Type instrument",
-    "scope": "The exported live-text SVG uses an OFL font included with the source package.",
-    "visualDevelopment": "Repetition, distortion, and orbit treat letters as physical material. The specimen series contrasts a repeated whisper, an oversized shout, and an open circular reading; the instrument adds wave, echo, and orbit arrangements.",
-    "developmentContext": "Creative direction, prototyping and iterative review."
+    "demo": "Type tester",
+    "scope": "These three digital proofs are suggestions. Try a different reading in the browser.",
+    "visualDevelopment": "I wanted the second hello to feel like it came from across the street. The outlines underneath hang around a little longer than the word.",
+    "developmentContext": "Three poster proofs and a flipbook study. The type tester lets you try a phrase of your own."
   },
   "artwork": [
     {
@@ -122,24 +122,24 @@
       "bleedMm": 3
     }
   ],
-  "productionState": "Exported vector masters and dimensioned proofs. Not physically manufactured or client approved.",
+  "productionState": "These three digital proofs are suggestions. Try a different reading in the browser.",
   "presentation": {
     "card": "hello. Now say it another way.",
-    "storyTitle": "The word stays. Its body changes.",
-    "lead": "hello. Again, hello. Now heavier, farther apart, bent into a wave, or circling an empty center. A Word Has Weight treats a short phrase as material you can move around and hear differently in your head.",
+    "storyTitle": "How loud is hello?",
+    "lead": "If I saw you across the street, I would say hello a little differently than I would at two in the morning. I wanted to see if I could get that across with the type alone.",
     "story": [
-      "The print specimens exaggerate repetition, distortion, and orbit. A repeated whisper becomes a dense texture; an oversized shout pushes against the page; an open circular reading leaves a different kind of pause.",
-      "The instrument puts weight, tracking, and spatial form in separate controls. Presets offer a way in, with no verdict about which tone is correct."
+      "In the flipbook, lining up the h sent the period further right with every page. I tried holding the period still instead.",
+      "I wanted the second hello to feel like it came from across the street. The outlines underneath hang around a little longer than the word."
     ],
-    "role": "Expressive type specimens, spatial letter arrangements, variable-type controls, and an SVG specimen exporter.",
+    "role": "I used one greeting to see how much I could change its tone before changing a single letter.",
     "heads": {
-      "approach": "Weight, space, curve, echo.",
-      "gallery": "Three physical presences for hello.",
-      "system": "Let the type carry the tone.",
-      "next": "Listen to how readers describe the specimens.",
-      "process": "Holding the words still while changing their tone.",
-      "production": "Specimens on paper, settings in the export.",
-      "demo": "Put a phrase through its paces."
+      "approach": "Across a street or in a sleeping house?",
+      "gallery": "The loud version",
+      "system": "A whisper, a shout and an orbit",
+      "next": "Read it out loud",
+      "process": "I gave the period a job.",
+      "production": "Two ways to make the letters move",
+      "demo": "Try it with your name."
     },
     "order": [
       "brief",
@@ -151,26 +151,26 @@
       "next"
     ],
     "pdf": {
-      "angle": "hello. Now say it another way.",
-      "summary": "Weight, spacing, repetition, and orbit give the same phrase different physical presences. The working instrument lets a visitor set the words and choose the tone.",
-      "useTitle": "A shout can press against the page.",
-      "useCaption": "Oversized letterforms push into the specimen’s edges. Repeated outlines leave an echo beneath them, turning the familiar greeting into a graphic field.",
-      "actionTitle": "Give the word a body.",
-      "actionCopy": "Write a phrase, adjust its weight and spacing, then choose a straight, wave, echo, or orbit form. Save the resulting type specimen.",
-      "productionNote": "Three A3 specimens have 3 mm of bleed. The SVG keeps live type and records the settings. Install Atkinson Hyperlegible Next to preserve the spacing. The flipbook fits on four A4 sheets at actual size."
+      "angle": "How loud is hello?",
+      "summary": "If I saw you across the street, I would say hello a little differently than I would at two in the morning. I wanted to see if I could get that across with the type alone.",
+      "useTitle": "Part of the shout runs off the page.",
+      "useCaption": "I wanted the second hello to feel like it came from across the street. The outlines underneath hang around a little longer than the word.",
+      "actionTitle": "Your turn to say it.",
+      "actionCopy": "Type your name. Try Quiet, then Certain. Leave the weight alone and give the letters a little space. Which version sounds more like you?",
+      "productionNote": "The A3 posters use outlined letters and have 3 mm of bleed. The flipbook fits on four A4 sheets. The SVG keeps the letters editable, so install Atkinson Hyperlegible Next to keep the spacing."
     },
     "figures": {
       "visual-development": [
-        "Whisper, shout, open orbit.",
-        "The repeated greeting moves from accumulation to distortion to a circular reading. The wording is held constant so its physical presence can do the talking."
+        "Three hellos",
+        "The greeting repeats, runs off the page and goes into orbit."
       ],
       "system": [
-        "The same word at a different volume.",
-        "Light and bold readings introduce weight as a variable before the instrument adds spacing and spatial form."
+        "A change in volume",
+        "Read the light word, then the bold one, at the same distance."
       ],
       "concepts": [
-        "A fixed phrase as the starting point.",
-        "These initial studies compare weight and tracking before the later wave, echo, and orbit arrangements."
+        "Before the letters moved",
+        "I tried the weights on a straight baseline before letting the letters move around the page."
       ]
     }
   }

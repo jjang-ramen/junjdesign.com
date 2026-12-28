@@ -6,42 +6,42 @@
     "kind": "branding",
     "category": "identity",
     "deck": "There is a whole world next door.",
-    "concept": "A neighborhood nature-learning identity that treats an ordinary patch of ground as an open field guide.",
+    "concept": "A nature club you can take to a patch of grass near home.",
     "audience": "Curious families, local organizers, and people beginning to notice nearby nature.",
-    "question": "Can a conservation identity begin with curiosity instead of urgency?",
-    "idea": "Two open leaves make the pages of a field guide. The central gap is a path: the symbol invites someone into a place and a story.",
+    "question": "What can you tell me about a plant before you learn its name?",
+    "idea": "The gap between two leaves becomes the spine of an open field guide.",
     "decisions": [
-      "Pair a compact leaf/book mark with slower, editorial typography.",
-      "Use an open frame to turn small observations into the main image.",
-      "Give every learning card one action and plenty of space for a response.",
-      "Use plain-language activities rather than unsupported wildlife promises."
+      "Use the leaf and book together on the cover.",
+      "Frame a small piece of the view.",
+      "Keep each card to one drawing prompt.",
+      "Ask about visible shapes and patterns."
     ],
     "process": [
-      "Defined the nouns: page, leaf, path, patch, observation. Kept the audience at the level of a first visit.",
-      "Compared leaf-book, open-gate, and paired-window directions in monochrome.",
-      "Selected the leaf-book because the two readings support both nature and education.",
-      "Drew three botanical observation studies and developed a coordinated card collection, application layouts, and an illustrated activity finder."
+      "I pictured somebody going on their first walk with the club. What would they want to bring back?",
+      "The gate made a good entrance. The two windows framed a view. Neither gave me a page to draw on.",
+      "When I put the leaves together, the white line between them started looking like the spine of a book.",
+      "The pages gave me a way into the activities. Follow a stem, trace a seed head or count the repeating shapes on a frond."
     ],
-    "next": "Try the activity cards with families and a local educator; revise vocabulary and writing space from their feedback.",
+    "next": "I would ask a family to pick a card and show me where they need another hand to hold the paper still.",
     "palette": [
       "#1B4938",
       "#F2ECDF",
       "#E3693F"
     ],
-    "type": "Fraunces editorial headings and DM Sans for instructions and navigation.",
-    "status": "Self-initiated identity for a fictional nature-learning club. No sanctuary affiliation. Creative direction, prototyping and iterative review.",
+    "type": "Fraunces names each activity. I kept the instructions in DM Sans so a short prompt fits beside the drawing.",
+    "status": "Sideyard is a fictional neighborhood club. The drawings invite close observation and are not a field guide to species.",
     "outputs": [
       "Three monochrome concept studies",
-      "Primary and compact identity family",
+      "Leaf and book marks in two sizes",
       "Observation cards, A6",
       "Field-notes cover, A5",
       "A3 welcome poster",
       "Working activity finder"
     ],
     "demo": "Activity finder",
-    "scope": "Observation prompts are creative learning activities, not species identification or ecological advice.",
-    "visualDevelopment": "Original botanical line studies bring line, shape, and rhythm into the identity. The three observation cards share calm typography and a fixed drawing field; the activity finder changes its illustration with the prompt.",
-    "developmentContext": "Creative direction, prototyping and iterative review."
+    "scope": "The printed kit is a digital proposal for Sideyard. The activity finder works on the website.",
+    "visualDevelopment": "On the first card the stem is the line to follow. The seed head gives you a shape to trace. The last drawing asks how many times a shape repeats.",
+    "developmentContext": "A neighborhood club concept with three printable observation cards and a working activity finder."
   },
   "artwork": [
     {
@@ -199,24 +199,24 @@
       "bleedMm": 3
     }
   ],
-  "productionState": "Exported vector masters and dimensioned proofs. Not physically manufactured or client approved.",
+  "productionState": "The printed kit is a digital proposal for Sideyard. The activity finder works on the website.",
   "presentation": {
     "card": "There’s a whole world next door.",
-    "storyTitle": "Look at the ordinary patch again.",
-    "lead": "A stem, a seed head, a repeated leaf. Sideyard Field Club begins with things small enough to pass on a walk. Its fictional nature-learning identity gives those observations a frame worth stopping for.",
+    "storyTitle": "You can start with one leaf.",
+    "lead": "You can spend a whole walk trying to figure out what a plant is called. I wanted the first question to be much easier. Where does the stem bend?",
     "story": [
-      "The symbol can be read as two leaves or an open book. That double reading continues in the cards: one drawing, one invitation to notice, and room for an observation.",
-      "Original botanical line studies explore line, shape, and rhythm. They are prompts for looking rather than species-identification diagrams."
+      "When I put the leaves together, the white line between them started looking like the spine of a book.",
+      "On the first card the stem is the line to follow. The seed head gives you a shape to trace. The last drawing asks how many times a shape repeats."
     ],
-    "role": "Leaf-book identity, botanical graphic studies, observation cards, field-note applications, and a prompt-based activity finder.",
+    "role": "I paired an open book with a leaf so a walk and a drawing lesson could share the same mark.",
     "heads": {
-      "approach": "An open book with a path between its leaves.",
-      "gallery": "Line. Shape. Rhythm. A reason to linger.",
-      "system": "A field-note voice for a neighborhood club.",
-      "next": "Take the cards outside with an educator.",
-      "process": "From leaf and page to an observation card.",
-      "production": "A small field kit, ready for a paper proof.",
-      "demo": "Choose a way to notice."
+      "approach": "A field club close enough to walk to",
+      "gallery": "From a stem to a frond",
+      "system": "Three things to notice on the same walk",
+      "next": "A walk with a pencil",
+      "process": "What else could a leaf be?",
+      "production": "Small enough to carry on a walk",
+      "demo": "You only need a patch of ground."
     },
     "order": [
       "brief",
@@ -228,31 +228,42 @@
       "next"
     ],
     "pdf": {
-      "angle": "Curiosity starts close to home.",
-      "summary": "A leaf-book symbol opens a fictional nature-learning club. Botanical drawings and short observation prompts make the nearby patch a place to explore.",
-      "useTitle": "An observation can fit on a card.",
-      "useCaption": "Three botanical studies give the collection different visual rhythms. The repeated card structure leaves the invitation and drawing easy to find.",
-      "actionTitle": "Take a closer look.",
-      "actionCopy": "Pick a closer look, a quieter moment, or a line to follow. Each choice brings up a short prompt and its own botanical graphic.",
-      "productionNote": "The field kit combines A6 observation cards, an A5 notes cover, and an A3 welcome poster. Artwork is supplied as editable paths and RGB vector proofs with 3 mm bleed. Try the card size and vocabulary with an educator."
+      "angle": "You can start with one leaf.",
+      "summary": "You can spend a whole walk trying to figure out what a plant is called. I wanted the first question to be much easier. Where does the stem bend?",
+      "useTitle": "Try drawing just the bend.",
+      "useCaption": "On the first card the stem is the line to follow. The seed head gives you a shape to trace. The last drawing asks how many times a shape repeats.",
+      "actionTitle": "Pick a small spot.",
+      "actionCopy": "Try A closer look. Find a patch of ground small enough to take in at once. How many different shapes can you find?",
+      "productionNote": "The A3 poster introduces the club, the A5 cover goes on the notebook and the A6 cards travel with it. The color proofs are RGB with 3 mm of bleed."
     },
     "figures": {
       "visual-development": [
-        "A visual vocabulary collected by looking.",
-        "Leaf veins, a seed head, and a repeated frond turn line, shape, and rhythm into three related graphic studies."
+        "On the same walk",
+        "A stem, a seed head and a frond turn into line, shape and rhythm."
       ],
       "applications": [
-        "A field guide in separate pieces.",
-        "The observation cards share a leaf-book signature and a calm reading field. Slightly different drawings give each one a reason to be picked up."
+        "Cards to take outside",
+        "The club mark stays at the top. Underneath, the plant changes with the activity."
       ],
       "system": [
-        "Read it as a leaf. Read it as a book.",
-        "The compact symbol supports both readings, while Fraunces headings and clear utility type separate the invitation from the instructions."
+        "The white path",
+        "The narrow space in the mark looks like the center of an open book."
       ],
       "concepts": [
-        "Leaves, an open gate, and two windows.",
-        "Three monochrome routes compare a leaf-book, an open gate, and paired windows as ways to invite someone into an ordinary patch of nature."
+        "Which would you take on a walk?",
+        "I compared an open gate, two windows and a leaf that folds into a book."
       ]
     }
-  }
+  },
+  "portfolioFiles": [
+    {
+      "file": "assets/prototypes/sideyard/Sideyard-Field-Press.pdf",
+      "pages": 4,
+      "trimMm": [
+        210.0,
+        297.0
+      ],
+      "bleedMm": 0
+    }
+  ]
 }
