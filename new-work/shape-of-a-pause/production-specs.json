@@ -16,31 +16,31 @@
     "short": "The Shape of a Pause",
     "kind": "experiment",
     "category": "experimental",
-    "deck": "A little order. A little chance. Enough room to breathe.",
+    "deck": "Three drawings with the same gap.",
     "concept": "A set of drawings with a band of empty paper through the middle.",
     "audience": "People exploring the boundary between a designed system and an unexpected result.",
     "question": "How busy can the edges get before you stop seeing the pause?",
     "idea": "A seed sets the curves for a drawing. Saving it with the other settings lets you return to the same arrangement.",
     "decisions": [
-      "Leave a clear band across the page.",
-      "Let the curves change without crossing that band.",
-      "Record all five settings for each print.",
-      "Save each drawing as vector paths."
+      "The middle band stays clear in all three prints.",
+      "Each curve stops at the edge of the band.",
+      "Five settings define each print.",
+      "The tool saves the drawing as vector paths."
     ],
     "process": [
-      "The grid was too even for me. With the lines free to go anywhere, I lost the quiet part altogether.",
+      "A regular grid spreads the lines evenly. Free curves can fill the entire page. I wanted an opening that would survive either arrangement.",
       "I set two boundaries across the page. The lines can lean and change direction, but they stop at the opening.",
       "Fold has 38 lines, Drift has 54 and Interference has 72. I kept the opening at 22 percent on all three prints.",
-      "I saved the settings for each poster. You can go back to one drawing, change just the gap and compare the two."
+      "In Interference I reversed the colors. The open strip is now the darkest part of the print."
     ],
-    "next": "I would put the three prints on a wall and step back until I could see the opening before any single line.",
+    "next": "A 68 mm opening frames both sides of the gap in Drift. The narrower 32 mm window shows only blank paper.",
     "palette": [
       "#17252E",
       "#CEDDDB",
       "#592C58"
     ],
     "type": "Fraunces introduces the study. The posters use Atkinson Hyperlegible Next and the controls use DM Sans.",
-    "status": "A personal drawing experiment. The same settings give you the same set of curves each time.",
+    "status": "The online drawing tool uses the same curves as the print series.",
     "outputs": [
       "Three A3 generative posters",
       "Settings for each drawing",
@@ -49,8 +49,8 @@
     ],
     "demo": "Drawing tool",
     "scope": "These are digital print proofs. The browser draws the curves locally and saves them as vector paths.",
-    "visualDevelopment": "Follow one curve down to the blank strip, then pick it up again on the other side. Your eye does the part I left out.",
-    "developmentContext": "Each digital poster records the settings needed to bring the curves back to the same positions."
+    "visualDevelopment": "In Fold, the curves above and below the gap line up closely enough to follow a single line across the break.",
+    "developmentContext": "The posters record their settings so you can start with any of the three compositions."
   },
   "artwork": [
     {
@@ -124,22 +124,22 @@
   ],
   "productionState": "These are digital print proofs. The browser draws the curves locally and saves them as vector paths.",
   "presentation": {
-    "card": "Let the lines wander. Keep the gap.",
-    "storyTitle": "I drew the gap first.",
-    "lead": "I wanted to see how busy a drawing could get and still feel quiet in the middle. So I gave the lines a place to stop and started adding more.",
+    "card": "Three drawings with the same gap.",
+    "storyTitle": "How much room is enough?",
+    "lead": "I wanted to see how dense the drawing could get before the blank band felt too narrow. I kept that space fixed and added more lines.",
     "story": [
       "Fold has 38 lines, Drift has 54 and Interference has 72. I kept the opening at 22 percent on all three prints.",
-      "Follow one curve down to the blank strip, then pick it up again on the other side. Your eye does the part I left out."
+      "In Fold, the curves above and below the gap line up closely enough to follow a single line across the break."
     ],
-    "role": "I set the same boundary for three drawings. In the browser you can move it.",
+    "role": "I left the same opening in all three prints and built a drawing tool where you can change its size.",
     "heads": {
-      "approach": "Look at the space between the line endings.",
+      "approach": "Density and spacing",
       "gallery": "Fold, the first drawing",
       "system": "The same opening in three drawings",
-      "next": "A little distance",
+      "next": "The paper window",
       "process": "Keeping a blank strip of paper",
       "production": "How to get back to the same drawing",
-      "demo": "Try one change at a time."
+      "demo": "Drift"
     },
     "order": [
       "brief",
@@ -151,12 +151,12 @@
       "next"
     ],
     "pdf": {
-      "angle": "I drew the gap first.",
-      "summary": "I wanted to see how busy a drawing could get and still feel quiet in the middle. So I gave the lines a place to stop and started adding more.",
+      "angle": "How much room is enough?",
+      "summary": "I wanted to see how dense the drawing could get before the blank band felt too narrow. I kept that space fixed and added more lines.",
       "useTitle": "Where the lines almost meet",
-      "useCaption": "Follow one curve down to the blank strip, then pick it up again on the other side. Your eye does the part I left out.",
-      "actionTitle": "Open up the gap.",
-      "actionCopy": "Choose Drift. Leave the seed and line count alone and move Room for the pause. Save a second version to compare with the first.",
+      "useCaption": "In Fold, the curves above and below the gap line up closely enough to follow a single line across the break.",
+      "actionTitle": "A wider pause",
+      "actionCopy": "The Drift preset restores 54 lines and seed 41. The gap slider changes where those lines stop. You can save the new arrangement as a vector poster.",
       "productionNote": "The A3 prints list the mode, seed and line count. Fold uses tension 65, Drift 78 and Interference 55. All three leave a 22 percent gap. The print files have 3 mm of bleed."
     },
     "figures": {

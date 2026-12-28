@@ -11,25 +11,25 @@
     "question": "What can you tell me about a plant before you learn its name?",
     "idea": "The gap between two leaves becomes the spine of an open field guide.",
     "decisions": [
-      "Use the leaf and book together on the cover.",
-      "Frame a small piece of the view.",
-      "Keep each card to one drawing prompt.",
-      "Ask about visible shapes and patterns."
+      "The cover mark doubles as a leaf and an open book.",
+      "A 64 mm paper window matches the drawing square.",
+      "Each card carries one short activity.",
+      "The activities use visible features of the plant."
     ],
     "process": [
-      "I pictured somebody going on their first walk with the club. What would they want to bring back?",
-      "The gate made a good entrance. The two windows framed a view. Neither gave me a page to draw on.",
-      "When I put the leaves together, the white line between them started looking like the spine of a book.",
-      "The pages gave me a way into the activities. Follow a stem, trace a seed head or count the repeating shapes on a frond."
+      "The gate and the paired windows frame a view. I used a paper frame for the activity itself.",
+      "For the club mark I wanted something that belonged outdoors and on the cover of a notebook.",
+      "The white line between two leaves doubles as the spine of an open book.",
+      "Each card takes just one part of a plant. It might be the curve of the stem or the way the leaflets repeat."
     ],
-    "next": "I would ask a family to pick a card and show me where they need another hand to hold the paper still.",
+    "next": "The paper frame has a 12 mm border for your fingers. Its 64 mm window matches the drawing square on the back of the card.",
     "palette": [
       "#1B4938",
       "#F2ECDF",
       "#E3693F"
     ],
     "type": "Fraunces names each activity. I kept the instructions in DM Sans so a short prompt fits beside the drawing.",
-    "status": "Sideyard is a fictional neighborhood club. The drawings invite close observation and are not a field guide to species.",
+    "status": "The cards are drawing exercises for a fictional neighborhood club.",
     "outputs": [
       "Three monochrome concept studies",
       "Leaf and book marks in two sizes",
@@ -39,8 +39,8 @@
       "Working activity finder"
     ],
     "demo": "Activity finder",
-    "scope": "The printed kit is a digital proposal for Sideyard. The activity finder works on the website.",
-    "visualDevelopment": "On the first card the stem is the line to follow. The seed head gives you a shape to trace. The last drawing asks how many times a shape repeats.",
+    "scope": "The field kit is a digital print prototype. The activity finder works on the website.",
+    "visualDevelopment": "The first card asks you to trace a line. The second follows a shape and the third asks you to spot a pattern.",
     "developmentContext": "A neighborhood club concept with three printable observation cards and a working activity finder."
   },
   "artwork": [
@@ -199,24 +199,24 @@
       "bleedMm": 3
     }
   ],
-  "productionState": "The printed kit is a digital proposal for Sideyard. The activity finder works on the website.",
+  "productionState": "The field kit is a digital print prototype. The activity finder works on the website.",
   "presentation": {
     "card": "There’s a whole world next door.",
     "storyTitle": "You can start with one leaf.",
-    "lead": "You can spend a whole walk trying to figure out what a plant is called. I wanted the first question to be much easier. Where does the stem bend?",
+    "lead": "You can spend a whole walk trying to figure out what a plant is called. I wanted an easier first question. Where does the stem bend?",
     "story": [
-      "When I put the leaves together, the white line between them started looking like the spine of a book.",
-      "On the first card the stem is the line to follow. The seed head gives you a shape to trace. The last drawing asks how many times a shape repeats."
+      "The white line between two leaves doubles as the spine of an open book.",
+      "The first card asks you to trace a line. The second follows a shape and the third asks you to spot a pattern."
     ],
     "role": "I paired an open book with a leaf so a walk and a drawing lesson could share the same mark.",
     "heads": {
       "approach": "A field club close enough to walk to",
       "gallery": "From a stem to a frond",
       "system": "Three things to notice on the same walk",
-      "next": "A walk with a pencil",
+      "next": "A frame you can hold",
       "process": "What else could a leaf be?",
       "production": "Small enough to carry on a walk",
-      "demo": "You only need a patch of ground."
+      "demo": "A closer look"
     },
     "order": [
       "brief",
@@ -229,11 +229,11 @@
     ],
     "pdf": {
       "angle": "You can start with one leaf.",
-      "summary": "You can spend a whole walk trying to figure out what a plant is called. I wanted the first question to be much easier. Where does the stem bend?",
+      "summary": "You can spend a whole walk trying to figure out what a plant is called. I wanted an easier first question. Where does the stem bend?",
       "useTitle": "Try drawing just the bend.",
-      "useCaption": "On the first card the stem is the line to follow. The seed head gives you a shape to trace. The last drawing asks how many times a shape repeats.",
-      "actionTitle": "Pick a small spot.",
-      "actionCopy": "Try A closer look. Find a patch of ground small enough to take in at once. How many different shapes can you find?",
+      "useCaption": "The first card asks you to trace a line. The second follows a shape and the third asks you to spot a pattern.",
+      "actionTitle": "How many shapes?",
+      "actionCopy": "The activity finder offers three ways into a walk. The first asks you to find three shapes in one patch of ground without picking anything up.",
       "productionNote": "The A3 poster introduces the club, the A5 cover goes on the notebook and the A6 cards travel with it. The color proofs are RGB with 3 mm of bleed."
     },
     "figures": {

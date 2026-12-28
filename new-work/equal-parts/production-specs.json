@@ -9,20 +9,20 @@
     "concept": "Circles and strips that show why a half can have several names.",
     "audience": "Curious learners encountering fractions through visual comparison.",
     "question": "Do two quarters take up the same space as four eighths?",
-    "idea": "Hold the size of the whole steady. The red edge stays put as the number of divisions changes.",
+    "idea": "A fixed diameter makes it possible to compare halves, quarters and eighths directly.",
     "decisions": [
-      "Keep the same diameter in every poster.",
-      "Put the fraction beside its picture.",
-      "Use outlines to show where each piece ends.",
-      "Line up equivalent strips on the page."
+      "Every poster uses the same circle diameter.",
+      "Each fraction sits beside its picture.",
+      "Dividing lines separate the parts of the whole.",
+      "Equivalent strips start and finish at the same points."
     ],
     "process": [
-      "If I make one circle bigger, a third can look bigger than a half. I kept the diameter the same on all three posters.",
+      "A third of a big circle can look larger than half of a small one. I kept the diameter the same on all three posters.",
       "A strip lets you line up the ends. One half, two quarters and four eighths all stop at the same place.",
-      "I tried a 200 mm track. Round a third to 67 mm and a sixth to 33 mm. Two sixths come up a millimeter short.",
-      "At 192 mm the third is 64 mm and each sixth is 32 mm. You can cut the pieces with a ruler and the ends meet."
+      "On a 200 mm track, rounding to whole millimeters makes a third 67 mm long and two sixths only 66 mm.",
+      "I chose 192 mm so each tile could be cut to a whole millimeter. A third is 64 mm and a sixth is 32 mm."
     ],
-    "next": "I would cover the numbers and ask someone to build a third in two ways. What tells them the rows match?",
+    "next": "Each standing card shows a fraction on the front and a matching pair of tile rows on the back.",
     "palette": [
       "#213F77",
       "#F5D34B",
@@ -37,8 +37,8 @@
       "Working fraction explorer"
     ],
     "demo": "Fraction explorer",
-    "scope": "These teaching materials are prototypes. I have not measured their effect on learning.",
-    "visualDevelopment": "The outline completes the circle even where the ink stops. That gives the red half something to compare against from across the room.",
+    "scope": "The materials are teaching prototypes. They have not been tested in a classroom.",
+    "visualDevelopment": "The outline shows the whole circle even where the ink stops. Without it, the red half could just be a semicircle.",
     "developmentContext": "An independent teaching prototype. Compare the red areas on screen or line up the paper tiles by hand."
   },
   "artwork": [
@@ -125,24 +125,24 @@
       "bleedMm": 3
     }
   ],
-  "productionState": "These teaching materials are prototypes. I have not measured their effect on learning.",
+  "productionState": "The materials are teaching prototypes. They have not been tested in a classroom.",
   "presentation": {
     "card": "Different divisions. Same whole.",
     "storyTitle": "Where does the red end?",
-    "lead": "When I teach, I like to find one example that saves a long explanation. Here, you can put a finger at the end of the red strip and leave it there for all three fractions.",
+    "lead": "In class, I liked finding one example that saved a long explanation. Here you can put a finger at the end of the red strip and leave it there for all three fractions.",
     "story": [
-      "I tried a 200 mm track. Round a third to 67 mm and a sixth to 33 mm. Two sixths come up a millimeter short.",
-      "The outline completes the circle even where the ink stops. That gives the red half something to compare against from across the room."
+      "On a 200 mm track, rounding to whole millimeters makes a third 67 mm long and two sixths only 66 mm.",
+      "The outline shows the whole circle even where the ink stops. Without it, the red half could just be a semicircle."
     ],
     "role": "I kept the whole the same size so you can compare fractions by looking at where the red stops.",
     "heads": {
       "approach": "Cover the numbers for a second.",
       "gallery": "A fraction at classroom scale",
       "system": "A half seen three ways",
-      "next": "A question for a learner",
+      "next": "An answer you can check",
       "process": "Why the strip is 192 mm long",
       "production": "From the classroom wall to a desk",
-      "demo": "Try a third with six pieces."
+      "demo": "One third and two sixths"
     },
     "order": [
       "brief",
@@ -155,11 +155,11 @@
     ],
     "pdf": {
       "angle": "Where does the red end?",
-      "summary": "When I teach, I like to find one example that saves a long explanation. Here, you can put a finger at the end of the red strip and leave it there for all three fractions.",
+      "summary": "In class, I liked finding one example that saved a long explanation. Here you can put a finger at the end of the red strip and leave it there for all three fractions.",
       "useTitle": "The circle stays put.",
-      "useCaption": "The outline completes the circle even where the ink stops. That gives the red half something to compare against from across the room.",
-      "actionTitle": "Can you make it twice?",
-      "actionCopy": "Fill one of three parts. Now fill two of six. Switch between the strip and the circle and check how much of each is red.",
+      "useCaption": "The outline shows the whole circle even where the ink stops. Without it, the red half could just be a semicircle.",
+      "actionTitle": "Two ways to show a third",
+      "actionCopy": "The same controls divide the circle and the strip. Switch between one third and two sixths to see which edges move.",
       "productionNote": "The A3 posters and A4 strip sheets have 3 mm of bleed. Print the tile kit at actual size. A scaled copy will change the 192 mm track and the lengths of the pieces."
     },
     "figures": {

@@ -11,25 +11,25 @@
     "question": "Where can I leave room to write a name?",
     "idea": "The curl of a pastry can fill a sheet of wrapping paper or sit next to the bakery name in a corner of a gift card.",
     "decisions": [
-      "Keep the original Rolled Fold outlines and wordmark spacing.",
-      "Repeat the pastry on the wrap.",
-      "Leave cream paper clear for the order and the name of the recipient.",
-      "Offer a gift note to write online and save as a vector file."
+      "The original Rolled Fold wordmark appears at the same proportions on each piece.",
+      "Rows of pastries repeat across the wrap.",
+      "On the order slip the cream background doubles as writing space.",
+      "The gift-note preview can be saved as an SVG."
     ],
     "process": [
       "A sfogliatella curls over itself in thin layers. I kept three of those curves in the Rolled Fold mark.",
-      "On the wrap I wanted the curl to keep going. I repeated it across the sheet so a little piece survives each fold.",
-      "The order slip needs a name and a place to write. I pulled the pattern back and left the cream paper open.",
-      "On the gift insert the name that matters most is the one you write in. The bakery takes up a corner."
+      "I repeated the curl on the sleeve. On the flat sheet, two rows are upside down so both sides read upright on the box.",
+      "At the counter the order slip needs space for handwriting. The mark takes up one corner.",
+      "The pattern stops on the gift card. I left the full width of the card for the name."
     ],
-    "next": "I would wrap an empty carton, check that the pastry reads upright on both sides and try writing a long name on the insert.",
+    "next": "The A4 model includes a tray, a lid and a sleeve. The sleeve needs to slide over both layers of card before the seam is sealed.",
     "palette": [
       "#9B3028",
       "#F5F0DF",
       "#3C4832"
     ],
     "type": "The pastry mark sits beside the Fraunces wordmark. I used DM Sans for the smaller details on the stationery.",
-    "status": "This is my independent proposal for Scialo Bros. Bakery on Federal Hill. The bakery did not commission it.",
+    "status": "Scialo Bros. Bakery is on Federal Hill. This study was a personal project.",
     "outputs": [
       "Rolled Fold logo and wordmark",
       "Pastry sleeve, A4 artwork",
@@ -38,9 +38,9 @@
       "Working gift-note composer"
     ],
     "demo": "Gift-note composer",
-    "scope": "All bakery applications are digital studies. The box fit and paper stock still need a physical proof.",
-    "visualDevelopment": "The pastry repeats across the wrap. On the insert, I kept one small mark near the greeting and left a line below it for a name.",
-    "developmentContext": "Independent bakery proposal. The box, bag and sign are digital mockups using the Rolled Fold vector marks."
+    "scope": "These are digital packaging studies. Paper thickness and fit still need a physical proof.",
+    "visualDevelopment": "The small mark stays beside the bakery name on both pieces. Below it, a row of pastries gives way to a handwritten name.",
+    "developmentContext": "Independent concept for Scialo Bros. Bakery in Providence. The packaging and storefront are digital mockups."
   },
   "artwork": [
     {
@@ -118,24 +118,24 @@
       "bleedMm": 3
     }
   ],
-  "productionState": "All bakery applications are digital studies. The box fit and paper stock still need a physical proof.",
+  "productionState": "These are digital packaging studies. Paper thickness and fit still need a physical proof.",
   "presentation": {
     "card": "From the counter to someone’s kitchen.",
     "storyTitle": "How much room does a name need?",
-    "lead": "If I pick out a pastry for you, I want you to know which one is yours. The wrap can be as busy as the bakery. The card needs room for your name.",
+    "lead": "On a pastry box, the bakery name comes first. On a gift card I care more about who the box is for. I gave that name the most room.",
     "story": [
-      "The order slip needs a name and a place to write. I pulled the pattern back and left the cream paper open.",
-      "The pastry repeats across the wrap. On the insert, I kept one small mark near the greeting and left a line below it for a name."
+      "At the counter the order slip needs space for handwriting. The mark takes up one corner.",
+      "The small mark stays beside the bakery name on both pieces. Below it, a row of pastries gives way to a handwritten name."
     ],
-    "role": "I took the Rolled Fold mark from my bakery concept and worked out where it belongs on each piece of paper.",
+    "role": "I adapted the Rolled Fold mark for pastry boxes, bags and stationery.",
     "heads": {
       "approach": "A gift that starts at the pastry counter",
       "gallery": "A card for the person opening the box",
       "system": "Tomato red, cream and oven green",
-      "next": "Before wrapping a real box",
-      "process": "Where the pastry goes, and where it stops",
+      "next": "Paper fit",
+      "process": "Where the pattern stops",
       "production": "Paper for the counter and the box",
-      "demo": "Who gets the first pastry?"
+      "demo": "A gift from Federal Hill"
     },
     "order": [
       "brief",
@@ -148,12 +148,12 @@
     ],
     "pdf": {
       "angle": "How much room does a name need?",
-      "summary": "If I pick out a pastry for you, I want you to know which one is yours. The wrap can be as busy as the bakery. The card needs room for your name.",
-      "useTitle": "Save the quiet side for a note.",
-      "useCaption": "The pastry repeats across the wrap. On the insert, I kept one small mark near the greeting and left a line below it for a name.",
-      "actionTitle": "For the person opening it.",
-      "actionCopy": "Pick a name and add a line about the pastry you saved for them. Sign the card and download it as an SVG.",
-      "productionNote": "The sleeve and both cards use the same vector mark. The print proofs have 3 mm of bleed. The first paper check is where the pattern meets a corner of the box."
+      "summary": "On a pastry box, the bakery name comes first. On a gift card I care more about who the box is for. I gave that name the most room.",
+      "useTitle": "A name on the card",
+      "useCaption": "The small mark stays beside the bakery name on both pieces. Below it, a row of pastries gives way to a handwritten name.",
+      "actionTitle": "A note for the box",
+      "actionCopy": "Add a name, a message and a signature. The preview shows how the note will fit on the card before you save the SVG.",
+      "productionNote": "I kept the creases between rows of pastry marks. The sleeve, gift card and order slip use the same vector outlines. The print proofs include 3 mm of bleed."
     },
     "figures": {
       "visual-development": [

@@ -11,25 +11,25 @@
     "question": "How would someone recognize the workshop on a tag small enough to tie to a jacket?",
     "idea": "Two stitches hold the open ends of the mark together. The little join becomes a seam on the posters.",
     "decisions": [
-      "Keep the ends of the loops open.",
-      "Check the join in a single ink.",
-      "Give the item, task and next step a line of their own.",
-      "Make the plan easy to save without booking a session."
+      "The stitches bridge two open loops.",
+      "A single-ink version keeps both stitches visible.",
+      "The repair tag has a separate line for the item, the task and the next step.",
+      "The planner saves a text file with the visitor’s notes."
     ],
     "process": [
-      "A recycling arrow seemed to say goodbye to the jacket. I wanted a place where you take it home again.",
-      "I liked the shape of the workbench. But it could just as easily have been a furniture store.",
-      "The stitched L had the right idea. With two open loops, though, the stitches have an actual job to do.",
-      "I carried the little stitch into a row of marks along the posters. On each one, a familiar object suggests a different repair."
+      "The workbench shows the place, but it could just as easily stand for a furniture shop.",
+      "Stitches across the L make the repair visible, but the letter still holds together without them.",
+      "I chose the two open loops because the stitch still reads when the whole mark prints in one color.",
+      "On the posters a row of six stitches sits below the object in need of repair."
     ],
-    "next": "Give someone the tag and a pen. Can they describe the tear and still fit the next step on the same tag?",
+    "next": "On the 76 mm sewing cards I spaced the holes 9.2 mm apart. That leaves 7.2 mm of paper between each pair.",
     "palette": [
       "#30233E",
       "#D6ED57",
       "#E2D6FA"
     ],
     "type": "I used Atkinson Hyperlegible Next for the three invitations and DM Sans for the details you take home.",
-    "status": "Loop Room is an imaginary repair workshop. Its planner lets you save a note for a visit.",
+    "status": "The mark has to work at two sizes, on a street poster and on a tag tied to a sleeve.",
     "outputs": [
       "Three monochrome concept studies",
       "Wide, stacked and single-ink logos",
@@ -40,8 +40,8 @@
     ],
     "demo": "Session planner",
     "scope": "The tags and appointment cards are digital proofs. The planner uses sample sessions.",
-    "visualDevelopment": "The tag stays with the jacket. The appointment card comes home with you. I left space on the tag for the repair and what still needs doing.",
-    "developmentContext": "A fictional repair workshop. The posters are digital proofs and the planner saves a note for your visit."
+    "visualDevelopment": "The tag stays with the jacket. The appointment card goes home with its owner.",
+    "developmentContext": "Independent concept for a fictional workshop. The posters and stationery are digital proofs."
   },
   "artwork": [
     {
@@ -203,20 +203,20 @@
   "presentation": {
     "card": "Let the repair show.",
     "storyTitle": "Why hide the stitch?",
-    "lead": "If somebody fixes a tear in my jacket, I want to see where they did it. That little bit of thread became the part of this logo I cared about most.",
+    "lead": "I like being able to tell where a jacket was mended. In the Loop Room logo, a pair of stitches holds two open loops together.",
     "story": [
-      "The stitched L had the right idea. With two open loops, though, the stitches have an actual job to do.",
-      "The tag stays with the jacket. The appointment card comes home with you. I left space on the tag for the repair and what still needs doing."
+      "I chose the two open loops because the stitch still reads when the whole mark prints in one color.",
+      "The tag stays with the jacket. The appointment card goes home with its owner."
     ],
-    "role": "I chose the open loops, then carried the stitch from the logo to a jacket, a chair and an umbrella.",
+    "role": "I designed a stitched logo for a repair workshop and used the same stitches on posters people can sew.",
     "heads": {
       "approach": "A repair workshop for things worth keeping",
       "gallery": "At the workbench",
       "system": "Look where the two ends meet.",
-      "next": "Try it with a torn sleeve",
-      "process": "The bench, the L and the loose thread",
+      "next": "Room for the thread",
+      "process": "Three marks for a repair shop",
       "production": "What stays with the jacket",
-      "demo": "Bring something broken."
+      "demo": "A visit to the workshop"
     },
     "order": [
       "brief",
@@ -229,12 +229,12 @@
     ],
     "pdf": {
       "angle": "Why hide the stitch?",
-      "summary": "If somebody fixes a tear in my jacket, I want to see where they did it. That little bit of thread became the part of this logo I cared about most.",
-      "useTitle": "Which jacket was yours?",
-      "useCaption": "The tag stays with the jacket. The appointment card comes home with you. I left space on the tag for the repair and what still needs doing.",
-      "actionTitle": "About that jacket.",
-      "actionCopy": "Choose Textile mending, name the jacket and save your plan. You can take the note with you. It will not book a place.",
-      "productionNote": "The repair tag has to carry the mark and still leave room for handwriting. I would print both the tag and the appointment card at actual size. The RGB proofs have 3 mm of bleed."
+      "summary": "I like being able to tell where a jacket was mended. In the Loop Room logo, a pair of stitches holds two open loops together.",
+      "useTitle": "At the repair counter",
+      "useCaption": "The tag stays with the jacket. The appointment card goes home with its owner.",
+      "actionTitle": "What needs fixing?",
+      "actionCopy": "Choose a repair and save a note with the item and what to bring. The planner uses sample sessions and takes no bookings.",
+      "productionNote": "The 70 mm tag has a line each for the item, the repair and the next step. The matching card fits in a wallet. Both RGB proofs include 3 mm of bleed."
     },
     "figures": {
       "visual-development": [
@@ -250,8 +250,8 @@
         "The mark keeps its gap in both the light and dark versions."
       ],
       "concepts": [
-        "What was missing from the bench?",
-        "A bench gave me a place. The stitched L and the paired loops gave me a repair."
+        "Which mark reads as a repair?",
+        "The workbench shows where the repair happens. The joined loops show what the stitch does."
       ]
     }
   },

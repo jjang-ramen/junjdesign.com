@@ -16,31 +16,31 @@
     "short": "Open After Dark",
     "kind": "experiment",
     "category": "experimental",
-    "deck": "A poster that changes its mind after sunset.",
+    "deck": "A night show lit by its own name.",
     "concept": "A night show lit by the letters in its name.",
     "audience": "People encountering an exhibition invitation on a street or a screen.",
     "question": "How much of a letter can disappear before you lose the title?",
     "idea": "A cropped O makes a pool of light. As the type repeats, the exhibition details stay in place.",
     "decisions": [
-      "Keep the title outside the moving outlines.",
-      "Build all three posters from the same letters.",
-      "Let the reader move the time slider.",
-      "Offer a still poster for downloading."
+      "The title stays clear of the moving outlines.",
+      "All three posters use letters from the show title.",
+      "The slider covers the hours from morning to midnight.",
+      "Each setting can be saved as a still poster."
     ],
     "process": [
-      "For Aperture, I enlarged the O until part of the curve fell outside the page. The eye fills in the rest.",
-      "For Afterimage, I turned each outline a little. The last one sits just far enough away to look like a shadow.",
-      "In Interference I repeated DARK. At a distance the letters start to look like bands of light.",
-      "I kept the event details away from the moving parts. You still have to know what you are being invited to."
+      "In Aperture, I cropped the O at the edge of the page. The pink lines follow its curve.",
+      "In Afterimage each outline turns a little farther than the one before it, leaving a trail behind the lettering.",
+      "In Interference the repeated word DARK forms diagonal bands.",
+      "The invitation stays outside the moving outlines, leaving room for the title and the exhibition details."
     ],
-    "next": "I would hang all three at the same height and see how far back I could read the invitation on each one.",
+    "next": "Each poster fits a 148.5 by 210 mm panel. The tabs fold behind the next panel so the exhibition stands on its own.",
     "palette": [
       "#190E2B",
       "#FFB9DF",
       "#F4E748"
     ],
-    "type": "Atkinson Hyperlegible Next supplies the large printed letters. DM Sans labels the controls beside the poster.",
-    "status": "An independent exhibition concept. The posters, tabletop show and slider explore the same lettering.",
+    "type": "I used Atkinson Hyperlegible Next for the printed letters and DM Sans for the moving type on screen.",
+    "status": "On screen, the outlines move with the hour you choose. Each print holds one arrangement still.",
     "outputs": [
       "Three A3 posters",
       "Vector contour master",
@@ -50,7 +50,7 @@
     "demo": "Day-to-night poster",
     "scope": "The exhibition exists as three digital proofs, a folding model and a poster you can change online.",
     "visualDevelopment": "The yellow word AFTER sits on the edge of the opening. A dark stripe cuts across the pink lines so the letters stay clear.",
-    "developmentContext": "The print proofs freeze the lettering at three moments. A slider lets you move the light through each poster."
+    "developmentContext": "A series of A3 print proofs with a smaller folding exhibition for the tabletop."
   },
   "artwork": [
     {
@@ -124,22 +124,22 @@
   ],
   "productionState": "The exhibition exists as three digital proofs, a folding model and a poster you can change online.",
   "presentation": {
-    "card": "After dark, type starts misbehaving.",
-    "storyTitle": "The O was already a light.",
-    "lead": "I wanted a night poster without having to draw a streetlamp. Once I enlarged the hole in the O and repeated its edge, I had the glow I needed.",
+    "card": "A night show lit by its own name.",
+    "storyTitle": "Light from an O",
+    "lead": "I repeated the curve of the O in pink on dark paper. The closer the outlines sit, the brighter that part of the letter looks.",
     "story": [
-      "In Interference I repeated DARK. At a distance the letters start to look like bands of light.",
+      "In Interference the repeated word DARK forms diagonal bands.",
       "The yellow word AFTER sits on the edge of the opening. A dark stripe cuts across the pink lines so the letters stay clear."
     ],
-    "role": "I used the letters in an invitation to light up three posters for a fictional night show.",
+    "role": "I designed three posters and an interactive invitation for a fictional night show.",
     "heads": {
-      "approach": "The invitation stays still as the light changes.",
+      "approach": "One letter, two colors",
       "gallery": "Aperture",
       "system": "The edge of the O, the echo and the stripe",
-      "next": "From the other side of the room",
+      "next": "Tabletop edition",
       "process": "Three ways to make a letter glow",
       "production": "The wall and the tabletop",
-      "demo": "Set the time of the show."
+      "demo": "Time of day"
     },
     "order": [
       "brief",
@@ -151,13 +151,13 @@
       "next"
     ],
     "pdf": {
-      "angle": "The O was already a light.",
-      "summary": "I wanted a night poster without having to draw a streetlamp. Once I enlarged the hole in the O and repeated its edge, I had the glow I needed.",
+      "angle": "Light from an O",
+      "summary": "I repeated the curve of the O in pink on dark paper. The closer the outlines sit, the brighter that part of the letter looks.",
       "useTitle": "A little light around the O",
       "useCaption": "The yellow word AFTER sits on the edge of the opening. A dark stripe cuts across the pink lines so the letters stay clear.",
-      "actionTitle": "How late is it?",
-      "actionCopy": "Try Afterimage at four in the afternoon. Move the slider to midnight and watch the edge of the letters. Save the version you like as an SVG.",
-      "productionNote": "The A3 proofs have 3 mm of bleed. On a full-size print I would first check where two fine pink lines almost touch. That little bit of dark paper between them keeps the edge glowing."
+      "actionTitle": "Afterimage in motion",
+      "actionCopy": "In Afterimage, the same letter repeats 34 times. Drag the hour to midnight to turn the outlines, then save the poster at the hour you choose.",
+      "productionNote": "The full-size proofs include 3 mm of bleed. The narrow gaps between pink lines need a print check because the glow depends on the dark spaces showing through."
     },
     "figures": {
       "visual-development": [
@@ -170,7 +170,7 @@
       ],
       "concepts": [
         "From ring to shadow",
-        "I tried rings, shifted outlines and a cropped set of lines to see what held the light."
+        "The three studies compare concentric rings, shifted outlines and a cropped set of lines."
       ]
     }
   }

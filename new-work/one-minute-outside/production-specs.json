@@ -26,31 +26,31 @@
     "short": "One Minute Outside",
     "kind": "experiment",
     "category": "experimental",
-    "deck": "Less scrolling. A little more noticing.",
+    "deck": "A minute at the window.",
     "concept": "A timer and pocket cards for looking out the window.",
     "audience": "Anyone wanting a short, low-pressure invitation to notice their surroundings.",
     "question": "Can you remember the prompt after putting your phone away?",
-    "idea": "Give the reader one thing to find, one sound to follow and one detail to remember.",
+    "idea": "An eye, a sound wave and a small dot stand for three activities that each last about twenty seconds.",
     "decisions": [
-      "Begin when the reader presses Start.",
-      "Leave the timer easy to pause.",
-      "Use written prompts that work silently.",
-      "Offer the three activities on paper."
+      "The minute starts on request.",
+      "The timer can pause between activities.",
+      "Each written prompt works without audio.",
+      "All three activities fit on paper."
     ],
     "process": [
-      "I started with a clock. The more attention it asked for, the less time there was to look around.",
-      "I kept the clock as a picture and gave the passing seconds a thin line to travel along.",
-      "You decide when to start. If a sound catches your attention, stay with it as long as you like.",
-      "For the pocket version I left the clock behind. Each panel starts with a verb you can remember after you fold it up."
+      "A countdown dial puts the passing seconds in the middle of the page, where I wanted the activity to be.",
+      "I made the dial smaller and let a thin line show the passing time above the prompt.",
+      "The minute starts when you press the button. Pause it to follow a sound, or skip straight to the next card.",
+      "On paper each verb has its own panel, so you can fold the guide down to one activity."
     ],
-    "next": "I would give someone the folded guide at a window. Which prompt do they remember once they put it away?",
+    "next": "The back of the listening card has a dot for your position. Mark the nearest sound and the farthest one in relation to it.",
     "palette": [
       "#143B4D",
       "#C9E4E6",
       "#EF6B41"
     ],
     "type": "I used Atkinson Hyperlegible Next for the prompts. The digits keep their width as the seconds change.",
-    "status": "An independent observation exercise. The minute is optional and the three cards work on their own.",
+    "status": "The three activities take about twenty seconds each. You can skip the timer.",
     "outputs": [
       "A4 pocket-guide sheet",
       "Three A6 prompt cards",
@@ -59,8 +59,8 @@
     ],
     "demo": "One-minute guide",
     "scope": "The timer runs in the browser. The field pad is a digital binding study.",
-    "visualDevelopment": "On the second panel, the waves get thinner as they travel away. Listen for a sound that fades, then see if you can catch it again.",
-    "developmentContext": "A one-minute timer and a printable guide. The three cards work even if you leave the phone at home."
+    "visualDevelopment": "The waves get thinner as they travel across the second panel. The listening exercise asks you to compare a nearby sound with a distant one.",
+    "developmentContext": "Three short activities, available as a timed exercise or a pocket guide."
   },
   "artwork": [
     {
@@ -148,22 +148,22 @@
   ],
   "productionState": "The timer runs in the browser. The field pad is a digital binding study.",
   "presentation": {
-    "card": "A little interface. Then look away.",
+    "card": "A minute at the window.",
     "storyTitle": "Find a line nobody drew.",
-    "lead": "A stem at the bus stop will do. So will the edge of a cloud. If you can follow the line without looking at your phone again, the website has done its job.",
+    "lead": "A stem at the bus stop will do. So will the edge of a cloud. Once you find the line, you can look away from the screen for the rest of the minute.",
     "story": [
-      "You decide when to start. If a sound catches your attention, stay with it as long as you like.",
-      "On the second panel, the waves get thinner as they travel away. Listen for a sound that fades, then see if you can catch it again."
+      "The minute starts when you press the button. Pause it to follow a sound, or skip straight to the next card.",
+      "The waves get thinner as they travel across the second panel. The listening exercise asks you to compare a nearby sound with a distant one."
     ],
     "role": "I wanted the prompts to be short enough to remember once you put your phone in your pocket.",
     "heads": {
-      "approach": "A walk can start at a window.",
+      "approach": "The first twenty seconds",
       "gallery": "A pocket guide without a clock",
       "system": "Look, listen, notice",
-      "next": "Leave the phone behind",
-      "process": "What if you miss the timer?",
+      "next": "On the reverse",
+      "process": "How much attention does a clock need?",
       "production": "Three cards for the walk home",
-      "demo": "No need to hurry the last sound."
+      "demo": "On screen"
     },
     "order": [
       "brief",
@@ -176,11 +176,11 @@
     ],
     "pdf": {
       "angle": "Find a line nobody drew.",
-      "summary": "A stem at the bus stop will do. So will the edge of a cloud. If you can follow the line without looking at your phone again, the website has done its job.",
+      "summary": "A stem at the bus stop will do. So will the edge of a cloud. Once you find the line, you can look away from the screen for the rest of the minute.",
       "useTitle": "What changed while you were listening?",
-      "useCaption": "On the second panel, the waves get thinner as they travel away. Listen for a sound that fades, then see if you can catch it again.",
-      "actionTitle": "Start when you want.",
-      "actionCopy": "Press Start to run the minute, or skip the clock and use Next prompt. You can stop to listen for the end of a sound.",
+      "useCaption": "The waves get thinner as they travel across the second panel. The listening exercise asks you to compare a nearby sound with a distant one.",
+      "actionTitle": "At your own pace",
+      "actionCopy": "Start the minute to move through all three activities on a timer. Next prompt lets you move on whenever you like.",
       "productionNote": "The A4 folding sheet has 3 mm of bleed. The current A6 cards are at trim size. In the field pad, the rings go through a separate 16 mm band so you can still see the whole prompt."
     },
     "figures": {

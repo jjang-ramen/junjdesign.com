@@ -20,20 +20,20 @@
     "concept": "A type tester and a flipbook about the way you say hello.",
     "audience": "Design students and people curious about what typography communicates beyond words.",
     "question": "How far can the same five letters carry?",
-    "idea": "Keep the word fixed. Let the size of the strokes, the spaces and the arrangement do the talking.",
+    "idea": "The same five letters sound louder or softer as the strokes get heavier or the spaces stretch.",
     "decisions": [
-      "Use the same greeting on all three posters.",
-      "Control weight and spacing separately.",
-      "Offer Quiet, Certain and Open as starting points.",
-      "Keep the font name and settings with the SVG."
+      "All three posters use the word hello.",
+      "Weight and spacing have separate controls.",
+      "Quiet, Certain and Open are starting points for the type tester.",
+      "The SVG retains editable text."
     ],
     "process": [
-      "First I kept the word on a straight line. Adding weight made it louder, but it also made it wider.",
-      "Next I spread the letters out. To me it sounded like somebody waiting for an answer.",
-      "In the flipbook, lining up the h sent the period further right with every page. I tried holding the period still instead.",
-      "Now the greeting grows back toward the binding. Watch the dot on the last page of this study."
+      "As the strokes get thicker, the word gets wider. In a flipbook, that can make the whole word slide sideways.",
+      "Spacing changes the pace on its own. I kept it separate from weight in the type tester.",
+      "In the flipbook, lining up the h makes the period move 11.54 mm from the first leaf to the last.",
+      "I lined up the periods instead. The letters grow toward the binding, and the dot stays in one place."
     ],
-    "next": "I would ask two people to read each poster aloud before I show them the settings. Where would they pause?",
+    "next": "The clip holds the first 10 mm of each leaf. I left that space clear as the h moves toward the binding.",
     "palette": [
       "#171717",
       "#F8F7F3",
@@ -48,8 +48,8 @@
       "24-leaf flipbook and alignment study"
     ],
     "demo": "Type tester",
-    "scope": "These three digital proofs are suggestions. Try a different reading in the browser.",
-    "visualDevelopment": "I wanted the second hello to feel like it came from across the street. The outlines underneath hang around a little longer than the word.",
+    "scope": "The posters and flipbook are digital proofs. The online tester also accepts your own text.",
+    "visualDevelopment": "I let the letters run past both edges. Below the word, the outlines repeat like an echo.",
     "developmentContext": "Three poster proofs and a flipbook study. The type tester lets you try a phrase of your own."
   },
   "artwork": [
@@ -122,24 +122,24 @@
       "bleedMm": 3
     }
   ],
-  "productionState": "These three digital proofs are suggestions. Try a different reading in the browser.",
+  "productionState": "The posters and flipbook are digital proofs. The online tester also accepts your own text.",
   "presentation": {
     "card": "hello. Now say it another way.",
     "storyTitle": "How loud is hello?",
-    "lead": "If I saw you across the street, I would say hello a little differently than I would at two in the morning. I wanted to see if I could get that across with the type alone.",
+    "lead": "The hello I use across the street would wake everyone up at two in the morning. How would I write a quieter one?",
     "story": [
-      "In the flipbook, lining up the h sent the period further right with every page. I tried holding the period still instead.",
-      "I wanted the second hello to feel like it came from across the street. The outlines underneath hang around a little longer than the word."
+      "In the flipbook, lining up the h makes the period move 11.54 mm from the first leaf to the last.",
+      "I let the letters run past both edges. Below the word, the outlines repeat like an echo."
     ],
     "role": "I used one greeting to see how much I could change its tone before changing a single letter.",
     "heads": {
-      "approach": "Across a street or in a sleeping house?",
+      "approach": "Weight and spacing",
       "gallery": "The loud version",
       "system": "A whisper, a shout and an orbit",
-      "next": "Read it out loud",
-      "process": "I gave the period a job.",
+      "next": "Where the clip goes",
+      "process": "The period stays put",
       "production": "Two ways to make the letters move",
-      "demo": "Try it with your name."
+      "demo": "A name in four arrangements"
     },
     "order": [
       "brief",
@@ -152,11 +152,11 @@
     ],
     "pdf": {
       "angle": "How loud is hello?",
-      "summary": "If I saw you across the street, I would say hello a little differently than I would at two in the morning. I wanted to see if I could get that across with the type alone.",
+      "summary": "The hello I use across the street would wake everyone up at two in the morning. How would I write a quieter one?",
       "useTitle": "Part of the shout runs off the page.",
-      "useCaption": "I wanted the second hello to feel like it came from across the street. The outlines underneath hang around a little longer than the word.",
-      "actionTitle": "Your turn to say it.",
-      "actionCopy": "Type your name. Try Quiet, then Certain. Leave the weight alone and give the letters a little space. Which version sounds more like you?",
+      "useCaption": "I let the letters run past both edges. Below the word, the outlines repeat like an echo.",
+      "actionTitle": "Say your name.",
+      "actionCopy": "The Quiet and Certain settings change weight and spacing together. Adjust either one separately, then try your name in a wave or an orbit.",
       "productionNote": "The A3 posters use outlined letters and have 3 mm of bleed. The flipbook fits on four A4 sheets. The SVG keeps the letters editable, so install Atkinson Hyperlegible Next to keep the spacing."
     },
     "figures": {
@@ -169,8 +169,8 @@
         "Read the light word, then the bold one, at the same distance."
       ],
       "concepts": [
-        "Before the letters moved",
-        "I tried the weights on a straight baseline before letting the letters move around the page."
+        "Spacing and weight",
+        "The three settings on the same baseline separate the effect of heavier strokes from the effect of wider spacing."
       ]
     }
   }

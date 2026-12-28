@@ -35,31 +35,31 @@
     "short": "Borrowed Time",
     "kind": "experiment",
     "category": "print",
-    "deck": "A small publication for a slower kind of reading.",
+    "deck": "A note for the next reader.",
     "concept": "A booklet to tuck inside a book you are returning.",
     "audience": "People who share books and want to remember more than a completion date.",
     "question": "What did the last person who borrowed this book notice?",
-    "idea": "Leave a line you remember on one side of the slip and a question on the other.",
+    "idea": "Each slip has space for a quotation on one side and a question on the other.",
     "decisions": [
-      "Keep the title and author fields from a loan slip.",
-      "Give each prompt its own page.",
-      "Let a red tab show how far the book has traveled.",
-      "Offer a slip anyone can print without signing in."
+      "The first page for handwriting keeps the title and author fields of a loan slip.",
+      "A quotation and a question sit on facing pages.",
+      "A red tab marks each page along the outer edge.",
+      "The loose slip travels to the next reader."
     ],
     "process": [
       "Page two still looks like a library slip. Start with the title, the author and how the book found you.",
-      "In the middle I gave a quotation mark a whole page. A question mark looks back at it from the other side.",
-      "I moved the numbers onto red tabs. Watch the tab travel down the edge as you get closer to giving the book back.",
-      "By page seven you know who you are writing to, even if you have never met them. The loose slip is for the next reader."
+      "A quotation mark opens page four. A question mark faces it on page five.",
+      "I moved the page numbers onto red tabs. The tabs step down the edge as you read.",
+      "Page seven is addressed to the next reader. A loose slip lets the note travel separately from the rest of the booklet."
     ],
-    "next": "I would write all the way to the inside margin on page four. If the fold gets in the way, the ruled lines need to move.",
+    "next": "The pocket holds four slips. The top of the slip stays visible while the handwritten note is tucked inside.",
     "palette": [
       "#203D63",
       "#F2E8D5",
       "#A33A2D"
     ],
     "type": "Fraunces introduces the questions. DM Sans carries the little instructions and the details of the loan.",
-    "status": "A self-initiated booklet and reading slip. The printable note can change hands with the book.",
+    "status": "An independent publishing project for readers who pass their books along.",
     "outputs": [
       "Eight half-A4 pages",
       "Two-sheet A4 imposition",
@@ -67,8 +67,8 @@
       "Printable note composer"
     ],
     "demo": "Reading slip",
-    "scope": "The booklet, pocket and slips are print files. Handwriting space still needs checking on a folded copy.",
-    "visualDevelopment": "A sentence takes up more space when you copy it by hand. I gave the quotation its own page so the question across from it could wait.",
+    "scope": "The booklet and pocket are digital print proofs. Writing space still needs checking on a folded copy.",
+    "visualDevelopment": "I left most of page four for a handwritten quotation. Across the fold, the reader can leave a question about it.",
     "developmentContext": "The booklet fits on two sheets of A4. The note can travel on its own as a printable slip."
   },
   "artwork": [
@@ -219,22 +219,22 @@
       "bleedMm": 3
     }
   ],
-  "productionState": "The booklet, pocket and slips are print files. Handwriting space still needs checking on a folded copy.",
+  "productionState": "The booklet and pocket are digital print proofs. Writing space still needs checking on a folded copy.",
   "presentation": {
-    "card": "The book goes back. A thought stays.",
+    "card": "A note for the next reader.",
     "storyTitle": "What stays in the book?",
     "lead": "I like the thought of opening a library book and finding a sentence that somebody else wanted to remember. Where could they leave it without writing in the margins?",
     "story": [
-      "I moved the numbers onto red tabs. Watch the tab travel down the edge as you get closer to giving the book back.",
-      "A sentence takes up more space when you copy it by hand. I gave the quotation its own page so the question across from it could wait."
+      "I moved the page numbers onto red tabs. The tabs step down the edge as you read.",
+      "I left most of page four for a handwritten quotation. Across the fold, the reader can leave a question about it."
     ],
     "role": "I turned a library slip into an eight-page booklet with a loose note for the next borrower.",
     "heads": {
       "approach": "A library slip with a little more room",
       "gallery": "The left side of the middle spread",
       "system": "The red tab follows you through the book.",
-      "next": "Try a long sentence",
-      "process": "The walk from page two to page seven",
+      "next": "A pocket inside the cover",
+      "process": "From the loan record to the next reader",
       "production": "An eight-page booklet from two A4 sheets",
       "demo": "A note to leave between the pages"
     },
@@ -250,10 +250,10 @@
     "pdf": {
       "angle": "What stays in the book?",
       "summary": "I like the thought of opening a library book and finding a sentence that somebody else wanted to remember. Where could they leave it without writing in the margins?",
-      "useTitle": "I left most of page four empty.",
-      "useCaption": "A sentence takes up more space when you copy it by hand. I gave the quotation its own page so the question across from it could wait.",
-      "actionTitle": "For the next reader.",
-      "actionCopy": "Name the book. Leave one thing to look for, sign the slip and save it. The slip can go back with the book.",
+      "useTitle": "Space for a sentence",
+      "useCaption": "I left most of page four for a handwritten quotation. Across the fold, the reader can leave a question about it.",
+      "actionTitle": "A line to pass on",
+      "actionCopy": "The reading slip saves a book title, a line for the next reader and a signature as a printable SVG.",
       "productionNote": "Print both A4 sheets at actual size, double-sided, turning on the short edge. Nest the sheets with pages 4 and 5 facing up. Fold down the middle. Each page is half an A4 sheet."
     },
     "figures": {

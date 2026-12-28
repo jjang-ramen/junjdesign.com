@@ -16,31 +16,31 @@
     "short": "Room for Everyone",
     "kind": "experiment",
     "category": "print",
-    "deck": "Finding your way should feel ordinary.",
+    "deck": "Which way to the workshop?",
     "concept": "A set of signs for an imaginary community center.",
     "audience": "First-time visitors navigating a shared workshop and event space.",
     "question": "How far before the turn should I see the arrow?",
-    "idea": "Help someone find the turn in the corridor and confirm the room at the door.",
+    "idea": "The corridor sign shows where to turn. The door sign confirms the room.",
     "decisions": [
-      "Use one stroke width for the pictures.",
-      "Keep a dark panel for the arrow.",
-      "Write each destination beside or below its picture.",
-      "Compare a projecting sign with a flat one."
+      "All eight pictograms share a line weight.",
+      "The arrow has its own dark panel.",
+      "Each destination appears beside or below its picture.",
+      "The scale model compares flat and projecting signs."
     ],
     "process": [
-      "Start at the entrance. The first thing I need to know is whether the workshop is to my left or my right.",
-      "In the corridor I gave the arrow its own dark square. The room name and picture sit together beside it.",
+      "At a junction, several signs may point in different directions. I lined up the arrows so they can be read together.",
+      "In the corridor I gave the arrow its own dark panel. The room name and picture sit together beside it.",
       "At the door the square opens into a band across the top. That leaves room below for a longer name like Gathering room.",
-      "In the paper model you can turn the sign away from the wall. Check how early it comes into view as you approach."
+      "The sign in the scale model turns on a hinge. From one spot in the hall you can compare it flat against the wall and facing you."
     ],
-    "next": "I would need a full-size sign in the actual lighting and a local accessibility review before considering an installation.",
+    "next": "Reading distance and contrast need a full-size test in the intended lighting, followed by a local accessibility review.",
     "palette": [
       "#182C44",
       "#FFFFFF",
       "#D94732"
     ],
     "type": "Each pictogram has a written name in Atkinson Hyperlegible Next so a visitor can use either cue.",
-    "status": "A fictional community venue. The plan and model suggest where signs might go. They are not installation drawings.",
+    "status": "The eight pictograms cover destinations and services at a fictional community center.",
     "outputs": [
       "Eight pictograms",
       "Six A3 sign masters",
@@ -49,8 +49,8 @@
       "Working sign composer with SVG export"
     ],
     "demo": "Sign composer",
-    "scope": "The model shows sightlines. This study does not certify accessibility or document a built venue.",
-    "visualDevelopment": "I put the number and arrow in a band at the top. Underneath it, two figures sit together above the words Gathering room.",
+    "scope": "The venue is fictional. The model compares sightlines only.",
+    "visualDevelopment": "The number and arrow share the top band. I kept the two figures and the words Gathering room together so the symbol always has a label.",
     "developmentContext": "A wayfinding proposal for an imaginary community center, with a scale model of the corridor."
   },
   "artwork": [
@@ -221,24 +221,24 @@
       "bleedMm": 3
     }
   ],
-  "productionState": "The model shows sightlines. This study does not certify accessibility or document a built venue.",
+  "productionState": "The venue is fictional. The model compares sightlines only.",
   "presentation": {
-    "card": "You’re here. Let’s get you there.",
+    "card": "Which way to the workshop?",
     "storyTitle": "Where do I turn?",
-    "lead": "If I am late for a class, I want a sign before I reach the corner. Once I get to the door, I want to know that I have the right room.",
+    "lead": "From the entrance I need a direction. When I reach the door I need to know I have the right room. Each sign gives one of those answers more space.",
     "story": [
       "At the door the square opens into a band across the top. That leaves room below for a longer name like Gathering room.",
-      "I put the number and arrow in a band at the top. Underneath it, two figures sit together above the words Gathering room."
+      "The number and arrow share the top band. I kept the two figures and the words Gathering room together so the symbol always has a label."
     ],
-    "role": "I picked two places to give directions on the way to a workshop, just before the turn and at the door.",
+    "role": "I designed a set of signs for the turn in a corridor and the doorway beyond it.",
     "heads": {
-      "approach": "On the way to the workshop",
+      "approach": "The entrance",
       "gallery": "At the door of the gathering room",
       "system": "A route through the building",
-      "next": "What the model cannot tell me",
+      "next": "Before installation",
       "process": "What changes when you turn the corner?",
       "production": "One turn at two scales",
-      "demo": "Change signs without changing rooms."
+      "demo": "A sign in two formats"
     },
     "order": [
       "brief",
@@ -251,11 +251,11 @@
     ],
     "pdf": {
       "angle": "Where do I turn?",
-      "summary": "If I am late for a class, I want a sign before I reach the corner. Once I get to the door, I want to know that I have the right room.",
+      "summary": "From the entrance I need a direction. When I reach the door I need to know I have the right room. Each sign gives one of those answers more space.",
       "useTitle": "Room 02 is on your left.",
-      "useCaption": "I put the number and arrow in a band at the top. Underneath it, two figures sit together above the words Gathering room.",
-      "actionTitle": "Now turn right.",
-      "actionCopy": "Pick Workshop and point right. Change the tall sign to a horizontal blade. See which two things stay together as the arrow moves.",
+      "useCaption": "The number and arrow share the top band. I kept the two figures and the words Gathering room together so the symbol always has a label.",
+      "actionTitle": "Which way is room 02?",
+      "actionCopy": "In this preview the Gathering room is on the right. Switching to Horizontal blade moves the arrow from the top band to the left of the room name.",
       "productionNote": "The A4 plan locates the signs. A projecting blade measures 400 by 120 mm at full size. In the model it turns so you can compare the view down the corridor with the sign flat against the wall."
     },
     "figures": {
